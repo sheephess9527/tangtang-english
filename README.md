@@ -58,7 +58,7 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 | `manifest.json` | PWA 清单（名称、图标、`display: standalone`、主题色 `#6366f1`）。 |
 | `apple-touch-icon.png` (180²) | iOS 主屏幕图标。 |
 | `icon-192.png` / `icon-512.png` | PWA / Android 图标（`purpose: any maskable`）。 |
-| `sw.js` | **Service Worker**：预缓存页面、图标及本地 JS/CSS，本站网络优先、失败回退缓存；导航等待约 3 秒后也可回退到该网址的缓存或首页缓存，无缓存则继续等网络。保留有道音频与 Cloudflare Web Analytics 信标脚本直通；HTML 预缓存请求用 `cache: 'reload'` 和 `Accept: text/html`，避免把无信标版本写进 HTTP 缓存。更新资源时检查缓存版本与预缓存清单。 |
+| `sw.js` | **Service Worker**：预缓存页面、图标及本地 JS/CSS，本站网络优先、失败回退缓存；导航等待约 3 秒后也可回退到该网址的缓存或首页缓存，无缓存则继续等网络。跨域请求（有道音频、Cloudflare Web Analytics 信标脚本）一律直通不缓存；运行时缓存键去掉查询串，只存成功响应，预缓存以外最多 30 条，超出删最早写入的；HTML 预缓存请求用 `cache: 'reload'` 和 `Accept: text/html`，避免把无信标版本写进 HTTP 缓存。更新资源时检查缓存版本与预缓存清单。 |
 | `_headers` | Cloudflare 静态资源安全响应头：脚本和连接默认仅允许本站，另外只放行 Cloudflare Web Analytics（`script-src https://static.cloudflareinsights.com`、`connect-src https://cloudflareinsights.com`）；保留必要内联脚本/样式及有道音频，不允许动态代码求值。 |
 | `wrangler.jsonc` | Cloudflare 部署配置（`name: tangtang-english`，静态资源目录 `.`）。 |
 | `README.md` | 本交接文档。 |
@@ -163,7 +163,7 @@ git add src/app.jsx app.js tailwind.css README.md CLAUDE.md
 
 ### CI 与浏览器冒烟测试
 
-GitHub Actions 在每个 PR 和推送到 `main` 时使用 Node.js 22 运行：按锁文件安装依赖并构建，确认已提交的 `app.js` / `tailwind.css` 与构建结果一致，然后用 Chromium 验证首页、登录、今日任务及零控制台错误 / CSP 违规。测试只访问本地站点，使用仓库 `_headers` 中的安全响应头，不需要部署、线上账号资料或 CI 密钥。
+GitHub Actions 在每个 PR 和推送到 `main` 时使用 Node.js 22 运行：按锁文件安装依赖并构建，确认已提交的 `app.js` / `tailwind.css` 与构建结果一致，然后用 Chromium 验证首页、登录、今日任务及零控制台错误 / CSP 违规，并用 `npm run test:sw` 检查 Service Worker 缓存键不带查询串、运行时条目不超过上限且预缓存保留。测试只访问本地站点，使用仓库 `_headers` 中的安全响应头，不需要部署、线上账号资料或 CI 密钥。
 
 ```bash
 npm ci && npm run build
@@ -171,6 +171,7 @@ git ls-files --error-unmatch app.js tailwind.css
 git diff --exit-code HEAD -- app.js tailwind.css
 npx playwright install chromium
 npm run test:smoke
+npm run test:sw
 ```
 
 如果 Linux 缺少 Chromium 的系统依赖，使用 `npx playwright install --with-deps chromium`。如有意修改了构建产物，请将更新后的文件与源文件一起提交，再检查与提交内容是否一致。
@@ -265,6 +266,8 @@ npm run test:smoke
 > 开发者寄语："找准单词记忆、短语掌握、句型掌握、阅读找答案的诀窍，反复利用好网站，就能快速提分。" 请带着"帮一个真实的高一学生提分"的目标来做每一处改动。
 
 ## 15. 更新日志
+
+- **2026-11-30 · Service Worker 缓存上限与清理死代码**：此前 `sw.js` 按完整网址（含查询串）缓存每个同源响应，`?utm=…`、`?v=…` 会把同一文件存成无数份，404 等失败响应也会写入，缓存无上限；另有一段跨域"缓存优先"分支，在 CDN 移除后已不会命中（站点运行时的跨域请求只有已直通的有道音频和统计信标）。现在：跨域请求统一直通；缓存键为 `origin + pathname`；只缓存 `ok` 响应；预缓存清单以外的运行时条目上限 `RUNTIME_MAX_ENTRIES = 30`，超出删最早写入的；缓存版本升到 `tt-cache-v4-capped`，激活时删除旧缓存。`/robots.txt` 直通、HTML 预缓存的 `Accept: text/html`、导航约 3 秒回退不变。验证：`npm run build`、`npm run test:smoke`、新增 `npm run test:sw`（45 个不同同源资源后只剩最新 30 条、20 次 `/app.js?v=N` 只留一条无查询串键、预缓存保留；旧版 `sw.js` 下该测试失败）。
 
 - **2026-11-30 · 学习进度防丢失**：学习数据只在浏览器 `localStorage` 里，此前写入失败被静默吞掉，用户不知道进度没存上。现在：①启动时安全调用 `navigator.storage.persist()` 申请持久化存储；②`useLocalStorage` 写入失败时在底部导航上方固定浮出非阻断中文提示条（区分空间已满 / 无痕或隐私模式），可立即导出备份；③今日任务页在有学习记录且满 7 天未导出/未延后时提醒导出备份，可「7 天后再提醒」，状态存设备级 `tt_backup_meta_v1`。验证：`npm run build`；Playwright + Chromium 手机/桌面视口检查 `persist` 被调用、无数据不提醒、有数据提醒、延后与刷新后隐藏、8 天后重现、导出下载并隐藏；把 `Storage.prototype.setItem` 改成抛 `QuotaExceededError` / `SecurityError` 并删除 `navigator.storage` 后，提示条与文案正确、导出仍可下载、「知道了」可关闭、应用无报错照常使用。
 

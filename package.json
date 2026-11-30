@@ -2,9 +2,11 @@
   "name": "tangtang-english",
   "private": true,
   "scripts": {
-    "build": "esbuild src/main.js --bundle --minify --define:process.env.NODE_ENV=\\\"production\\\" --target=safari14.1 --outfile=app.js && tailwindcss -i src/tailwind.css -o tailwind.css --minify"
+    "build": "esbuild src/main.js --bundle --minify --define:process.env.NODE_ENV=\\\"production\\\" --target=safari14.1 --outfile=app.js && tailwindcss -i src/tailwind.css -o tailwind.css --minify",
+    "test:smoke": "playwright test tests/smoke.spec.js --workers=1"
   },
   "devDependencies": {
+    "@playwright/test": "1.65.1",
     "esbuild": "0.28.2",
     "tailwindcss": "3.4.16",
     "react": "18.3.1",

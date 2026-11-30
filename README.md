@@ -58,7 +58,7 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 | `manifest.json` | PWA 清单（名称、图标、`display: standalone`、主题色 `#6366f1`）。 |
 | `apple-touch-icon.png` (180²) | iOS 主屏幕图标。 |
 | `icon-192.png` / `icon-512.png` | PWA / Android 图标（`purpose: any maskable`）。 |
-| `sw.js` | **Service Worker**：预缓存页面、图标及本地 JS/CSS，本站网络优先、失败回退缓存；保留有道音频与 Cloudflare Web Analytics 信标脚本直通；预缓存请求用 `cache: 'reload'`，首页带 `Accept: text/html`，避免把无信标版本写进 HTTP 缓存。更新资源时检查缓存版本与预缓存清单。 |
+| `sw.js` | **Service Worker**：预缓存页面、图标及本地 JS/CSS，本站网络优先、失败回退缓存；导航等待约 3 秒后也可回退到该网址的缓存或首页缓存，无缓存则继续等网络。保留有道音频与 Cloudflare Web Analytics 信标脚本直通；HTML 预缓存请求用 `cache: 'reload'` 和 `Accept: text/html`，避免把无信标版本写进 HTTP 缓存。更新资源时检查缓存版本与预缓存清单。 |
 | `_headers` | Cloudflare 静态资源安全响应头：脚本和连接默认仅允许本站，另外只放行 Cloudflare Web Analytics（`script-src https://static.cloudflareinsights.com`、`connect-src https://cloudflareinsights.com`）；保留必要内联脚本/样式及有道音频，不允许动态代码求值。 |
 | `wrangler.jsonc` | Cloudflare 部署配置（`name: tangtang-english`，静态资源目录 `.`）。 |
 | `README.md` | 本交接文档。 |
@@ -259,6 +259,8 @@ npm run test:smoke
 > 开发者寄语："找准单词记忆、短语掌握、句型掌握、阅读找答案的诀窍，反复利用好网站，就能快速提分。" 请带着"帮一个真实的高一学生提分"的目标来做每一处改动。
 
 ## 15. 更新日志
+
+- **2026-11-30 · 弱网导航约 3 秒回退缓存**：本站导航仍优先取网络；约 3 秒未收到响应时，依次尝试该网址、`/`、`/index.html` 的缓存，均未命中则继续等网络。缓存命中若来自重定向，则以原正文与响应头构造可直接用于导航的响应。后台收到成功的导航响应后仍更新缓存，供下次访问使用。非导航资源策略、Cloudflare Web Analytics 信标直通及 HTML 预缓存不变。
 
 - **2026-11-30 · 搜索爬虫规则**：新增仓库管理的 `robots.txt`，允许搜索抓取并指向站点地图；Service Worker 对该路径直通，避免离线时返回首页。
 

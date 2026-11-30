@@ -218,3 +218,46 @@ test('missing optional units do not block core learning or locally saved mistake
   await expect(main.getByRole('alert')).toHaveCount(0);
   expect(errors).toEqual([]);
 });
+
+test('the daily route keeps overdue reviews pending until their unit becomes available', async ({ page, context }) => {
+  const unitPath = '/unit-data/S4-5.json';
+  unavailable.add(unitPath);
+  const word = reviewUnit.words.find(item => item.ex);
+  await page.addInitScript(word => {
+    const d = new Date();
+    const today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    localStorage.setItem('tt_all_users_v2', JSON.stringify({
+      baba: {
+        vocab: { ['S4-5::' + word]: { box: 1, seen: 1, due: 1 } },
+        checkins: {
+          [today]: { vocab: 5, grammarFill: 1, cards: 8, cloze: 1, seven: 1, reading: 1, listening: 1, writingTrain: 1, chunks: 1, summary: 1 },
+        },
+      },
+    }));
+  }, word.w);
+
+  await page.goto(origin);
+  await expect.poll(() => page.evaluate(() => Boolean(navigator.serviceWorker.controller))).toBe(true);
+  await context.setOffline(true);
+  await page.reload();
+  await page.getByPlaceholder('请输入密码').fill('9999');
+  await page.getByRole('button', { name: '进入学习' }).click();
+
+  const main = page.locator('main');
+  const review = main.locator('.card-lg').filter({ hasText: '复习 1 个到期旧词' });
+  const retry = review.getByRole('button', { name: '联网后重试' });
+  await expect(retry).toBeVisible();
+  await expect(review).toContainText('1 个词的单元尚未加载');
+  await expect(review).not.toContainText('今天无需做');
+  await expect(main.getByText('5 / 6', { exact: true })).toBeVisible();
+  await expect(main.getByRole('heading', { name: /今日学习路线全部完成/ })).toHaveCount(0);
+
+  unavailable.delete(unitPath);
+  await context.setOffline(false);
+  await retry.click();
+  await review.getByRole('button', { name: '去复习', exact: true }).click();
+  await main.getByRole('button', { name: word.m, exact: true }).click();
+  await main.getByRole('button', { name: '完成本组', exact: true }).click();
+  await page.locator('aside').getByRole('button', { name: '今日任务', exact: true }).click();
+  await expect(main.getByRole('heading', { name: /今日学习路线全部完成/ })).toBeVisible();
+});

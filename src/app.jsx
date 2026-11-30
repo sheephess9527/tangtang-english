@@ -10163,7 +10163,7 @@ Which option best expresses its meaning?`,
                             </div>
                             <h2 className="text-2xl font-bold mb-2 tracking-tight">{isGlobal ? '今日复习完成' : '本组完成'}</h2>
                             {roundDone > 0 && <div className="text-5xl font-bold text-violet-500 mb-2 tracking-tighter">{roundRight}<span className="text-xl text-slate-300 mx-1 font-medium">/</span>{roundDone}</div>}
-                            <p className="text-slate-500 font-medium mb-8">{isGlobal ? '到期的单词都过了一遍，记忆曲线已更新' : `本单元已掌握 ${masteredCount} / ${words.length} 个单词`}</p>
+                            <p className="text-slate-500 font-medium mb-8">{isGlobal ? '本组单词都过了一遍，记忆曲线已更新' : `本单元已掌握 ${masteredCount} / ${words.length} 个单词`}</p>
                             <button onClick={restart} className="w-full bg-gradient-to-r from-violet-500 to-indigo-500 text-white py-4 rounded-2xl font-bold active:scale-95 transition-transform mb-3">再来一组</button>
                         </div>
                     </div>
@@ -11383,6 +11383,7 @@ Which option best expresses its meaning?`,
 
         const useOptionalUnits = (units, tab) => {
             const request = unitKeys.filter(key => units.has(key)).join(',');
+            const [attempt, setAttempt] = useState(0);
             const [, renderLoadedUnit] = useState(0);
             useEffect(() => {
                 if (!request) return;
@@ -11393,7 +11394,8 @@ Which option best expresses its meaning?`,
                     }, () => {});
                 });
                 return () => { active = false; };
-            }, [request, tab]);
+            }, [request, tab, attempt]);
+            return () => setAttempt(n => n + 1);
         };
 
         const useUnitAction = (scope) => {
@@ -12562,10 +12564,9 @@ Which option best expresses its meaning?`,
             }
             requiredUnits.forEach(key => optionalUnits.delete(key));
             const unitLoadNotice = useRequiredUnits(requiredUnits);
-            useOptionalUnits(optionalUnits, tab);
+            const retryOptionalUnits = useOptionalUnits(optionalUnits, tab);
             const scheduledReview = unitLoadNotice ? [] : reviewWords(vocabData, reviewKeys, reviewDeadline);
             const dueReviewItems = scheduledReview.filter(w => (vocabData[vocabKey(w._uk, w.w)].due || 0) <= now);
-            const tomorrowDueCount = scheduledReview.length - dueReviewItems.length;
 
             if (!isLoggedIn) return <LoginScreen onLogin={(user) => { setCurrentUser(user); setIsLoggedIn(true); }} />;
 
@@ -12574,7 +12575,18 @@ Which option best expresses its meaning?`,
                 if (tab === 'today') {
                     // ── 每日自适应学习路线：到期旧词→新词→薄弱语法点→针对性练习→1分钟总结 ──
                     const reviewItems = dueReviewItems.slice(0, 5);
-                    const reviewIncomplete = reviewKeys.some(key => !getUnitData(key));
+                    const missingReviewKeys = new Set(reviewKeys.filter(key => !getUnitData(key)));
+                    let unavailableDueCount = 0;
+                    let tomorrowDueCount = scheduledReview.length - dueReviewItems.length;
+                    for (const [id, rec] of Object.entries(vocabData)) {
+                        if (!(rec?.seen > 0) || !missingReviewKeys.has(id.split('::')[0])) continue;
+                        const due = rec.due || 0;
+                        if (due <= now) unavailableDueCount++;
+                        else if (due <= reviewDeadline) tomorrowDueCount++;
+                    }
+                    const dueReviewCount = dueReviewItems.length + unavailableDueCount;
+                    const reviewNeedsConnection = dueReviewItems.length === 0 && unavailableDueCount > 0;
+                    const unavailableReviewMessage = `${unavailableDueCount} 个词的单元尚未加载，联网后可继续复习`;
                     const unitWords = dbData.words.filter(w => w.ex);
                     const newWordItems = unitWords.filter(w => !vocabData[vocabKey(unitKey, w.w)]).slice(0, 5);
                     const weakTarget = weakUnits[0] && getUnitData(weakUnits[0].key) ? weakUnits[0] : null;
@@ -12597,15 +12609,17 @@ Which option best expresses its meaning?`,
                         }] : []),
                         {
                             key: 'plan-review', color: 'amber', icon: <RotateCcw className="w-5 h-5" />,
-                            title: reviewItems.length > 0 ? `复习 ${reviewItems.length} 个到期旧词` : (reviewIncomplete ? '复习词暂不可用' : '到期旧词已清零'),
-                            desc: reviewItems.length > 0 ? reviewItems.map(w => w.w).join(' · ') : (reviewIncomplete ? '部分单元还未加载，可以先学新内容' : '按记忆曲线暂无到期词，先往下学新内容'),
+                            title: dueReviewCount > 0 ? `复习 ${unavailableDueCount ? dueReviewCount : reviewItems.length} 个到期旧词` : '到期旧词已清零',
+                            desc: unavailableDueCount > 0 ? unavailableReviewMessage : (reviewItems.length > 0 ? reviewItems.map(w => w.w).join(' · ') : '按记忆曲线暂无到期词，先往下学新内容'),
                             why: '这些词你之前学过，今天正好是记忆曲线安排"该复习"的日子——现在花1分钟过一遍，比忘了再重学省十倍时间。',
-                            need: dueReviewItems.length > 5 ? `${reviewIncomplete ? '可用到期词' : '到期词'}共 ${dueReviewItems.length} 个，今天先集中攻克最要紧的 5 个，别贪多` : (reviewItems.length > 0 ? '把词义和例句在脑子里过一遍，答对会自动排进更长的复习间隔' : (reviewIncomplete ? '先继续学新内容' : '继续保持，到期词随时清零')),
-                            impact: reviewItems.length > 0 ? '每答对一个，这个词的复习间隔会自动拉长（最长 15 天不用再见它），说明它已经记牢了' : (reviewIncomplete ? '未复习的单词保留原进度' : '词库健康，今天可以把时间留给新内容'),
-                            tomorrow: reviewIncomplete ? '缺失单元加载后会补上复习安排' : (tomorrowDueCount > 0 ? `明天预计有 ${tomorrowDueCount} 个词到期，系统会自动排进"今日复习"` : '明天大概率没有到期词，可以专心学新单元'),
+                            need: reviewNeedsConnection ? '先学新内容，联网后再复习这些词' : (dueReviewItems.length > 5 ? `可用到期词共 ${dueReviewItems.length} 个，今天先集中攻克最要紧的 5 个，别贪多` : (reviewItems.length > 0 ? '把词义和例句在脑子里过一遍，答对会自动排进更长的复习间隔' : '继续保持，到期词随时清零')),
+                            impact: reviewNeedsConnection ? '未复习的单词保留原进度' : (reviewItems.length > 0 ? '每答对一个，这个词的复习间隔会自动拉长（最长 15 天不用再见它），说明它已经记牢了' : '词库健康，今天可以把时间留给新内容'),
+                            tomorrow: tomorrowDueCount > 0 ? `明天预计有 ${tomorrowDueCount} 个词到期，系统会自动排进"今日复习"` : '预计没有新到期词',
                             // 没有到期词是"今天无需复习"，不是"今天完成了一次学习"——标记 noop 后不计入今日进度分母
-                            noop: dueReviewItems.length === 0,
-                            done: dueReviewItems.length === 0, action: () => setTab('review'), btn: '去复习',
+                            noop: dueReviewCount === 0,
+                            done: dueReviewCount === 0,
+                            action: reviewNeedsConnection ? retryOptionalUnits : () => setTab('review'),
+                            btn: reviewNeedsConnection ? '联网后重试' : '去复习',
                         },
                         {
                             key: 'plan-newwords', color: 'purple', icon: <Brain className="w-5 h-5" />,

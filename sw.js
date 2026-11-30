@@ -63,8 +63,12 @@ self.addEventListener('fetch', (event) => {
             return caches.open(CACHE).then((cache) => cache.put(req, copy));
         }).catch(() => {}));
 
-        const fallback = async () =>
-            (await caches.match(req)) || (await caches.match('/index.html'));
+        const fallback = async () => {
+            const hit = (await caches.match(req)) || (await caches.match('/')) || (await caches.match('/index.html'));
+            if (!hit?.redirected) return hit;
+            const { body, status, statusText, headers } = hit;
+            return new Response(body, { status, statusText, headers });
+        };
         let timer;
         const timeout = new Promise((resolve) => {
             timer = setTimeout(resolve, NAVIGATION_TIMEOUT);

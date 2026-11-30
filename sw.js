@@ -40,6 +40,8 @@ self.addEventListener('fetch', (event) => {
     if (req.method !== 'GET') return;
     const url = new URL(req.url);
 
+    if (url.origin === self.location.origin && url.pathname === '/robots.txt') return;
+
     // 在线发音（有道）不走 SW：音频常带 Range 请求，缓存整包响应会让 Safari 播不出来
     if (url.hostname === 'dict.youdao.com') return;
 

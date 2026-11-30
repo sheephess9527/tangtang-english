@@ -8,6 +8,7 @@ const assets = {
   '/tailwind.css': 'text/css',
   '/sw.js': 'text/javascript',
   '/manifest.json': 'application/manifest+json',
+  '/favicon.ico': 'image/x-icon',
   '/apple-touch-icon.png': 'image/png',
   '/icon-192.png': 'image/png',
   '/icon-512.png': 'image/png',

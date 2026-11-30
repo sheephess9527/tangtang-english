@@ -58,6 +58,7 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 | `manifest.json` | PWA 清单（名称、图标、`display: standalone`、主题色 `#6366f1`）。 |
 | `apple-touch-icon.png` (180²) | iOS 主屏幕图标。 |
 | `icon-192.png` / `icon-512.png` | PWA / Android 图标（`purpose: any maskable`）。 |
+| `favicon.ico` (16² / 32² / 48²) | 浏览器标签页图标，首页显式引用。 |
 | `sw.js` | **Service Worker**：预缓存页面、图标及本地 JS/CSS，本站网络优先、失败回退缓存；导航等待约 3 秒后也可回退到该网址的缓存或首页缓存，无缓存则继续等网络。保留有道音频与 Cloudflare Web Analytics 信标脚本直通；HTML 预缓存请求用 `cache: 'reload'` 和 `Accept: text/html`，避免把无信标版本写进 HTTP 缓存。更新资源时检查缓存版本与预缓存清单。 |
 | `_headers` | Cloudflare 静态资源安全响应头：脚本和连接默认仅允许本站，另外只放行 Cloudflare Web Analytics（`script-src https://static.cloudflareinsights.com`、`connect-src https://cloudflareinsights.com`）；保留必要内联脚本/样式及有道音频，不允许动态代码求值。 |
 | `wrangler.jsonc` | Cloudflare 部署配置（`name: tangtang-english`，静态资源目录 `.`）。 |
@@ -187,6 +188,7 @@ npm run test:smoke
 主屏幕图标用 **Python + Pillow** 程序化生成（高分辨率超采样后缩放）：深靛蓝→紫罗兰→暖玫红对角渐变 + 左上光源 + 暗角 + 顶部高光 + 立体圆角字母"T" + 投影 + 右上四角星 + 双层细圆环。全幅满版无透明（iOS 自己做圆角遮罩）。
 - 生成方式：`pip install Pillow`，渲染 master 2048px，导出 180/192/512。
 - 改图标后**文件名保持不变**（`apple-touch-icon.png`/`icon-192.png`/`icon-512.png`），这样 `index.html` 和 `manifest.json` 的引用不用动。
+- 更新 `icon-512.png` 后，用 Pillow 从它重新导出 16/32/48 像素的 `favicon.ico`（`bitmap_format="bmp"`），保留路径 `/favicon.ico`。
 - ⚠️ iOS 对已添加到主屏的图标缓存极强：用户需**删除旧图标→重新"添加到主屏幕"**才能看到新图标。
 
 ---
@@ -265,6 +267,8 @@ npm run test:smoke
 > 开发者寄语："找准单词记忆、短语掌握、句型掌握、阅读找答案的诀窍，反复利用好网站，就能快速提分。" 请带着"帮一个真实的高一学生提分"的目标来做每一处改动。
 
 ## 15. 更新日志
+
+- **2026-11-30 · 浏览器标签页图标**：从现有站点图标生成 `/favicon.ico`，避免浏览器请求该路径时收到 404；首页显式引用，Service Worker 将其加入预缓存，冒烟测试检查 HTTP 200、图标 MIME 类型与 ICO 文件签名。
 
 - **2026-11-30 · 学习进度防丢失**：学习数据只在浏览器 `localStorage` 里，此前写入失败被静默吞掉，用户不知道进度没存上。现在：①启动时安全调用 `navigator.storage.persist()` 申请持久化存储；②`useLocalStorage` 写入失败时在底部导航上方固定浮出非阻断中文提示条（区分空间已满 / 无痕或隐私模式），可立即导出备份；③今日任务页在有学习记录且满 7 天未导出/未延后时提醒导出备份，可「7 天后再提醒」，状态存设备级 `tt_backup_meta_v1`。验证：`npm run build`；Playwright + Chromium 手机/桌面视口检查 `persist` 被调用、无数据不提醒、有数据提醒、延后与刷新后隐藏、8 天后重现、导出下载并隐藏；把 `Storage.prototype.setItem` 改成抛 `QuotaExceededError` / `SecurityError` 并删除 `navigator.storage` 后，提示条与文案正确、导出仍可下载、「知道了」可关闭、应用无报错照常使用。
 

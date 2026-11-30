@@ -1,5 +1,5 @@
 // 糖糖提分通 Service Worker：离线可用 + 本地资源缓存
-const CACHE = 'tt-cache-v3-nav-timeout';
+const CACHE = 'tt-cache-v4-favicon';
 const NAVIGATION_TIMEOUT = 3000;
 
 // 预缓存清单：页面 + 图标 + 预编译脚本和样式
@@ -9,6 +9,7 @@ const PRECACHE = [
     '/app.js',
     '/tailwind.css',
     '/manifest.json',
+    '/favicon.ico',
     '/apple-touch-icon.png',
     '/icon-192.png',
     '/icon-512.png',

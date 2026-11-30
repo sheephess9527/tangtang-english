@@ -1,5 +1,6 @@
 # wrangler files
 node_modules/
+/test-results/
 .wrangler
 .dev.vars*
 !.dev.vars.example

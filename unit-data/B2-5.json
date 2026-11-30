@@ -1,0 +1,53 @@
+{
+  "title": "Music (音乐)",
+  "msg": "糖糖，跟着音乐的节奏放松一下！但别忘了“-ed作状语”的逻辑主语一致性原则，这是长难句切分的关键！",
+  "words": [
+    {"w":"performance","m":"n.表演","d":"perform v.","ex":"The orchestra gave a breathtaking performance at the opening ceremony.","exCn":"管弦乐团在开幕式上献上了一场令人叹为观止的演出。"},
+    {"w":"energy","m":"n.能量","d":"energetic adj.","ex":"The young dancer performed with incredible energy and passion.","exCn":"这位年轻的舞者以令人难以置信的活力和热情完成了表演。"},
+    {"w":"stage","m":"n.舞台","d":"on stage","ex":"Standing on stage for the first time made her hands shake with nerves.","exCn":"第一次站上舞台，她紧张得双手发抖。"},
+    {"w":"ordinary","m":"adj.普通的","d":"extraordinary","ex":"Behind his ordinary appearance hid an extraordinary musical talent.","exCn":"他普通的外表下隐藏着非凡的音乐天赋。"},
+    {"w":"talent","m":"n.天赋","d":"talented adj.","ex":"Her talent for singing was recognized by her teacher when she was just six.","exCn":"她的歌唱天赋在六岁时就被老师发现了。"},
+    {"w":"relief","m":"n.宽慰","d":"to one’s relief","ex":"She felt a great sense of relief after finishing her final exam.","exCn":"完成最后一场考试后，她感到如释重负。"},
+    {"w":"previous","m":"adj.先前的","d":"previously adv.","ex":"His previous experience as a guitarist made learning the violin easier.","exCn":"他之前学习吉他的经历让学小提琴变得更容易了。"},
+    {"w":"original","m":"adj.原创的","d":"origin n.","ex":"The musician stayed true to the original melody while adding new elements.","exCn":"这位音乐家在添加新元素的同时，忠实地保留了原有的旋律。"},
+    {"w":"equipment","m":"n.设备(不可数)","d":"equip v.","ex":"The school bought new recording equipment for the music studio.","exCn":"学校为音乐录音室购置了新的录音设备。"},
+    {"w":"react","m":"v.反应","d":"reaction n.","ex":"The audience reacted to the performance with a standing ovation.","exCn":"观众对这场演出报以起立鼓掌的热烈回应。"}
+  ],
+  "l2": [
+    {"w":"stage","m":"熟义:舞台；生义:策划/组织(v.)"},
+    {"w":"relief","m":"熟义:减轻；生义:救济(物资)"},
+    {"w":"confident","m":"派生: confidence(信心)"},
+    {"w":"various","m":"派生: variety(多样化)"}
+  ],
+  "grammar": [
+    {"t":"-ed 放在句首作状语","r":"看到空格在句首，后面有逗号。看主句的主语。如果主语是“被...”或“感到...”，就用 -ed。","p":"Moved by the music, the audience started to cry."},
+    {"t":"to one's + 情感名词","r":"固定结构，表示“令某人...的是”。如 to one's relief, to one's surprise。","p":"To our relief, the missing boy was found."},
+    {"t":"It occurs to sb that...","r":"某人突然想到...，It是形式主语，that引导真正的主语从句。","p":"It suddenly occurred to me that I had left my keys."}
+  ],
+  "sentences": [
+    {"e":"Music has the power to cross cultural boundaries.","z":"音乐具有跨越文化边界的力量。"},
+    {"e":"He lost himself in the beautiful melody.","z":"他陶醉在优美的旋律中。"}
+  ],
+  "questions": [
+    {"q":"___ by the beautiful music, the whole audience began to cry.","opts":["Moved","Move","Moving","To move"],"ans":0,"source":"AI生成","rat":"audience 与 move 是被动关系（被感动），用过去分词 Moved 作状语。Moving 表“令人感动”；Move、To move 形式错误。"},
+    {"q":"___ in deep thought, she didn't notice the teacher come in.","opts":["Lose","Lost","Losing","To lose"],"ans":1,"source":"AI生成","rat":"be lost in thought（陷入沉思）为被动/状态，逻辑主语 she 用过去分词 Lost 作状语。Losing 表主动；Lose、To lose 形式错误。"},
+    {"q":"___ from the high stage, the dancers looked truly graceful.","opts":["See","Seeing","Seen","To see"],"ans":2,"source":"AI生成","rat":"dancers 与 see 是被动关系（被看），用过去分词 Seen 作状语。Seeing 表主动；See、To see 形式错误。"},
+    {"q":"___ our great relief, the lost child was finally found safe.","opts":["For","In","At","To"],"ans":3,"source":"AI生成","rat":"固定结构 to one's relief（令某人宽慰的是）。For、In、At 均不构成该习惯表达。"},
+    {"q":"___ everyone's surprise, the new singer won the first prize.","opts":["To","For","In","On"],"ans":0,"source":"AI生成","rat":"固定结构 to one's surprise（令某人吃惊的是）。For、In、On 均不构成该习惯表达。"},
+    {"q":"It suddenly ___ to me that I had left my keys at home.","opts":["happened","occurred","thought","came"],"ans":1,"source":"AI生成","rat":"It occurs to sb that...（某人突然想到）为固定句式，与 to me 搭配用 occurred。happen 不接 to sb that 表“想到”；think、come 结构不符。"},
+    {"q":"It never ___ to him that his friend might be telling a lie.","opts":["happened","thought","occurred","reminded"],"ans":2,"source":"AI生成","rat":"It occurs to sb that...（某人想到）固定句式，用 occurred。happen 不接此结构；think、remind 不符 It...to sb that 句型。"},
+    {"q":"The music ___ in this studio is very expensive and modern.","opts":["equipments","an equipment","equipment are","equipment"],"ans":3,"source":"AI生成","rat":"equipment 是不可数名词，没有复数，也不加 a/an，谓语用单数。故只有 equipment 正确。"},
+    {"q":"Her ___ on the stage was so wonderful that everyone stood up to clap.","opts":["performance","energy","relief","talent"],"ans":0,"source":"AI生成","rat":"performance（表演）符合“舞台上的表演精彩”。energy 能量；relief 宽慰；talent 天赋，均不符“在舞台上的……很精彩”。"},
+    {"q":"The young singer is full of ___ and never seems tired on stage.","opts":["relief","energy","stage","equipment"],"ans":1,"source":"AI生成","rat":"be full of energy（精力充沛）符合“在舞台上不知疲倦”。relief 宽慰；stage 舞台；equipment 设备，均不符。"},
+    {"q":"He has a special ___ for singing and started performing at the age of five.","opts":["relief","stage","talent","energy"],"ans":2,"source":"AI生成","rat":"a talent for（在……方面的天赋）符合“五岁就开始表演”。relief 宽慰；stage 舞台；energy 能量，均不符。"},
+    {"q":"Unlike his ___ albums, this new one is full of fresh ideas.","opts":["original","ordinary","energetic","previous"],"ans":3,"source":"AI生成","rat":"previous（先前的）符合“与之前的专辑不同”。original 原创的；ordinary 普通的；energetic 精力充沛的，均不符“先前的”。"},
+    {"q":"The band wrote all the ___ songs themselves instead of copying others.","opts":["original","previous","ordinary","talented"],"ans":0,"source":"AI生成","rat":"original songs（原创歌曲）符合“没有抄袭”。previous 先前的；ordinary 普通的；talented 有才华的，均不符“原创”。"},
+    {"q":"Though born into an ___ family, she became a world-famous singer.","opts":["original","ordinary","previous","energetic"],"ans":1,"source":"AI生成","rat":"an ordinary family（普通家庭）与“成为世界级歌手”形成对比。original 原创的；previous 先前的；energetic 精力充沛的，均不符。"},
+    {"q":"The audience ___ warmly to the band's exciting performance.","opts":["relieved","performed","reacted","staged"],"ans":2,"source":"AI生成","rat":"react to（对……作出反应）符合“观众热烈回应”。relieve 减轻；perform 表演；stage 上演，均不符。"},
+    {"q":"The whole show was carefully ___ by a famous director.","opts":["relieved","reacted","performed","staged"],"ans":3,"source":"AI生成","rat":"stage 取“策划/组织/上演”的生义（熟义是“舞台”），be staged（被筹划上演）。relieve 减轻；react 反应；perform 演出（主被动语义稍异），均不如 staged 贴切。"},
+    {"q":"Food and ___ were quickly sent to the people hit by the flood.","opts":["relief","stage","talent","energy"],"ans":0,"source":"AI生成","rat":"relief 取“救济物资”的生义（熟义是“减轻/宽慰”），food and relief（食物和救济物资）。stage 舞台；talent 天赋；energy 能量，均不符。"},
+    {"q":"She sang with great ___ and won the love of the whole audience.","opts":["confident","confidence","confidently","confide"],"ans":1,"source":"AI生成","rat":"confidence（名词：信心）派生自 confident，with great confidence（满怀自信）。confident 形容词；confidently 副词；confide 动词，均不作名词。"},
+    {"q":"The festival offers a wide ___ of music styles for everyone to enjoy.","opts":["various","vary","variety","variously"],"ans":2,"source":"AI生成","rat":"variety（名词：多样化）派生自 various，a wide variety of（各种各样的）。various 形容词；vary 动词；variously 副词，均不作名词。"},
+    {"q":"___ with the result, the young pianist smiled and bowed to the crowd.","opts":["Satisfy","Satisfying","To satisfy","Satisfied"],"ans":3,"source":"AI生成","rat":"be satisfied with（对……满意）为被动，逻辑主语 pianist 用过去分词 Satisfied 作状语。Satisfying 表“令人满意”；Satisfy、To satisfy 形式错误。"}
+  ]
+}

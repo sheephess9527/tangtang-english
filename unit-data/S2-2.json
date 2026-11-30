@@ -1,0 +1,53 @@
+{
+  "title": "Bridging Cultures (跨越文化)",
+  "msg": "糖糖，跨越文化的桥梁！这一关我们要攻克的是“-ed作状语”的真假辨析，找对逻辑主语，一切迎刃而解！",
+  "words": [
+    {"w":"complex","m":"adj.复杂的","d":"complexity n.","ex":"The human brain is incredibly complex, with billions of connected cells.","exCn":"人类大脑极其复杂，拥有数以十亿计的相互连接的细胞。"},
+    {"w":"recall","m":"v.回忆起","d":"recall doing","ex":"I can still recall the first English song I ever learned by heart.","exCn":"我仍然记得我第一首背会的英文歌。"},
+    {"w":"qualify","m":"v.使具备资格","d":"qualification n.","ex":"She trained for three years to qualify as a professional nurse.","exCn":"她经过三年训练，取得了职业护士资格。"},
+    {"w":"ambitious","m":"adj.有雄心的","d":"ambition n.","ex":"He is very ambitious and dreams of becoming a world-renowned scientist.","exCn":"他雄心勃勃，梦想成为一名世界知名的科学家。"},
+    {"w":"adapt","m":"v.适应","d":"adapt to","ex":"It took her a few weeks to adapt to life in a new country.","exCn":"她花了几周时间才适应了在新国家的生活。"},
+    {"w":"comfort","m":"n.舒适","d":"comfortable adj.","ex":"A warm hug from a friend can bring great comfort when you are upset.","exCn":"当你难过时，朋友一个温暖的拥抱能给你带来极大的安慰。"},
+    {"w":"participate","m":"v.参加","d":"participation n.","ex":"All students are encouraged to participate in after-school activities.","exCn":"学校鼓励所有学生参加课外活动。"},
+    {"w":"enthusiastic","m":"adj.热情的","d":"enthusiasm n.","ex":"She is enthusiastic about learning new things and never stops asking questions.","exCn":"她热爱学习新事物，从不停止发问。"},
+    {"w":"motivate","m":"v.激发","d":"motivation n.","ex":"Good teachers know how to motivate their students to do their best.","exCn":"好老师懂得如何激励学生做到最好。"},
+    {"w":"engage","m":"v.参与","d":"engage in","ex":"The interactive lessons helped engage students who had lost interest in learning.","exCn":"互动课堂帮助重新吸引了那些对学习失去兴趣的学生。"}
+  ],
+  "l2": [
+    {"w":"settle","m":"熟义:定居；生义:解决/安静下来(settle in)"},
+    {"w":"overwhelming","m":"生义:巨大的/压倒性的"},
+    {"w":"homesick","m":"生义:想家的"},
+    {"w":"academic","m":"生义:学术的/学业的"}
+  ],
+  "grammar": [
+    {"t":"过去分词(-ed)作状语的傻瓜判断法","r":"找出主句主语，判断主语和动作的关系。主动用-ing，被动/完成用-ed。","p":"Faced with difficulties, she never gave up. (她被困境包围)"},
+    {"t":"adapt vs adopt (形近词大敌)","r":"adapt to (适应环境/改编)；adopt (采纳/收养)。","p":"He quickly adapted to the new environment."},
+    {"t":"participate in","r":"参加，相当于 take part in。","p":"Students are encouraged to participate in club activities."}
+  ],
+  "sentences": [
+    {"e":"By participating in the exchange program, I have gained a better understanding of foreign cultures.","z":"通过参加交流项目，我更好地了解了外国文化。"},
+    {"e":"Although faced with many challenges, she quickly adapted to the new environment.","z":"尽管面临许多挑战，她还是很快适应了新环境。"}
+  ],
+  "questions": [
+    {"q":"___ with so many difficulties, the young teacher never lost heart.","opts":["Faced","Face","Facing","To face"],"ans":0,"source":"AI生成","rat":"be faced with（面临）为被动，逻辑主语 teacher 用过去分词 Faced with。Facing 后不接 with（face sth 直接接宾语）；Face、To face 形式不符状语用法。"},
+    {"q":"___ in a foreign country, she felt homesick during the first few weeks.","opts":["Settle","Settling","Settled","To settle"],"ans":1,"source":"AI生成","rat":"settle 与逻辑主语 she 是主动关系（她安顿下来），用现在分词 Settling 作状语。Settle、Settled、To settle 不符主动状语用法。"},
+    {"q":"___ enough money, the student decided to study abroad next year.","opts":["Save","Saving","Having saved","Saved"],"ans":2,"source":"AI生成","rat":"攒钱发生在决定之前，且 student 主动攒钱，用完成式现在分词 Having saved 作状语。Save、Saving（不强调先后）、Saved（被动）均不如 Having saved 准确。"},
+    {"q":"It took the new student some time to ___ to life in a foreign country.","opts":["adopt","admit","adore","adapt"],"ans":3,"source":"AI生成","rat":"adapt to（适应）符合语境。adopt 采纳/收养；admit 承认；adore 喜爱，均不符“适应新生活”。"},
+    {"q":"The kind couple decided to ___ a child from the orphanage.","opts":["adopt","adapt","admit","adore"],"ans":0,"source":"AI生成","rat":"adopt（收养）符合“从孤儿院收养一个孩子”。adapt 适应；admit 承认；adore 喜爱，均不符。"},
+    {"q":"All the students are encouraged to ___ in various club activities.","opts":["attend","participate","join","devote"],"ans":1,"source":"AI生成","rat":"participate in（参加活动）中有 in，故选 participate。attend、join 后不接 in；devote 需接 to，均不符。"},
+    {"q":"She is very ___ about learning Chinese and practises it every day.","opts":["complex","ambitious","enthusiastic","comfortable"],"ans":2,"source":"AI生成","rat":"be enthusiastic about（对……热情）符合语境。complex 复杂；ambitious 有野心；comfortable 舒适，均不搭配此意。"},
+    {"q":"The math problem is so ___ that few students can work it out.","opts":["enthusiastic","ambitious","comfortable","complex"],"ans":3,"source":"AI生成","rat":"complex（复杂的）符合“题目太复杂少有人会做”。enthusiastic 热情的；ambitious 有野心的；comfortable 舒适的，均不符。"},
+    {"q":"Suddenly she ___ a happy afternoon she had spent with her grandma.","opts":["recalled","qualified","adapted","motivated"],"ans":0,"source":"AI生成","rat":"recall（回忆起）符合“突然回忆起与外婆度过的下午”。qualify 使具备资格；adapt 适应；motivate 激发，均不符。"},
+    {"q":"Years of training finally ___ her to work as a doctor in the hospital.","opts":["recalled","qualified","adapted","engaged"],"ans":1,"source":"AI生成","rat":"qualify sb to do（使某人具备资格）符合“多年培训使她有资格当医生”。recall 回忆；adapt 适应；engage 参与，均不符。"},
+    {"q":"He is an ___ young man who dreams of starting his own company.","opts":["complex","comfortable","ambitious","homesick"],"ans":2,"source":"AI生成","rat":"an ambitious young man（有雄心的年轻人）符合“梦想创办公司”。complex 复杂的；comfortable 舒适的；homesick 想家的，均不符。"},
+    {"q":"A good teacher knows how to ___ students to study harder.","opts":["recall","qualify","adapt","motivate"],"ans":3,"source":"AI生成","rat":"motivate sb to do（激励某人做）符合“激励学生更努力学习”。recall 回忆；qualify 使具备资格；adapt 适应，均不符。"},
+    {"q":"The interesting lessons fully ___ the students in learning English.","opts":["engaged","recalled","qualified","adapted"],"ans":0,"source":"AI生成","rat":"engage sb in（使某人参与/投入）符合“有趣的课让学生投入学习”。recall 回忆；qualify 使具备资格；adapt 适应，均不符。"},
+    {"q":"Living far from home, the new student often felt ___ at night.","opts":["ambitious","homesick","complex","enthusiastic"],"ans":1,"source":"AI生成","rat":"homesick（想家的）符合“远离家乡，夜里常想家”。ambitious 有野心的；complex 复杂的；enthusiastic 热情的，均不符。"},
+    {"q":"It took her a few weeks to ___ in to the busy city life.","opts":["recall","qualify","settle","motivate"],"ans":2,"source":"AI生成","rat":"settle in（安顿下来/适应）是固定搭配，符合“适应繁忙的城市生活”。recall 回忆；qualify 使具备资格；motivate 激发，均不符。"},
+    {"q":"The support from her classmates was simply ___; she felt deeply moved.","opts":["complex","ambitious","comfortable","overwhelming"],"ans":3,"source":"AI生成","rat":"overwhelming 取“巨大的/压倒性的”生义，符合“同学的支持让她深受感动”。complex 复杂的；ambitious 有野心的；comfortable 舒适的，均不符。"},
+    {"q":"Many students join the exchange program to improve their ___ skills.","opts":["academic","comfortable","homesick","overwhelming"],"ans":0,"source":"AI生成","rat":"academic 取“学术/学业的”生义，academic skills（学业技能）。comfortable 舒适的；homesick 想家的；overwhelming 巨大的，均不符。"},
+    {"q":"Although ___ with many challenges, she quickly adapted to the new place.","opts":["facing","faced","face","to face"],"ans":1,"source":"AI生成","rat":"be faced with（面临）为被动，省略句中用过去分词 faced。facing 后不接 with；face、to face 形式不符，均不符。"},
+    {"q":"Her warm ___ for teaching made every class lively and interesting.","opts":["enthusiastic","enthusiastically","enthusiasm","enthusiast"],"ans":2,"source":"AI生成","rat":"enthusiasm（名词：热情）派生自 enthusiastic，one's enthusiasm for（对……的热情）。enthusiastic 形容词；enthusiastically 副词；enthusiast 爱好者，均不作此名词。"},
+    {"q":"By ___ in the exchange program, she gained a better view of the world.","opts":["participate","participated","to participate","participating"],"ans":3,"source":"AI生成","rat":"介词 By 后接动名词 participating（通过参加）。participate 原形；participated 过去式；to participate 不定式，均不符“介词+doing”。"}
+  ]
+}

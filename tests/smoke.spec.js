@@ -1,6 +1,11 @@
 const { once } = require('node:events');
 const { test, expect } = require('@playwright/test');
 const { createSiteServer } = require('./site-server');
+const unitKeys = require('../unit-data/index.json');
+const firstUnit = require('../unit-data/B1-1.json');
+const secondUnit = require('../unit-data/B1-2.json');
+const thirdUnit = require('../unit-data/B1-3.json');
+const reviewUnit = require('../unit-data/S4-5.json');
 
 let server;
 let origin;
@@ -46,4 +51,92 @@ test('homepage login opens Today’s Tasks without console or CSP errors', async
   await expect(page.getByText('今日总结 · 明日预告', { exact: true })).toBeVisible();
   expect(await page.evaluate(() => window.smokeCspViolations), 'CSP violations').toEqual([]);
   expect(errors, 'Console and runtime errors').toEqual([]);
+});
+
+test.describe('with service workers disabled', () => {
+  test.use({ serviceWorkers: 'block' });
+
+  test('unit content is loaded only on demand and a failed request can be retried', async ({ page }) => {
+    const requests = [];
+    let fail = true;
+    await page.route('**/unit-data/*.json', (route) => {
+      const file = new URL(route.request().url()).pathname.split('/').pop();
+      requests.push(file);
+      if (file === 'B1-1.json' && fail) {
+        fail = false;
+        return route.fulfill({ status: 503 });
+      }
+      return route.continue();
+    });
+
+    await page.goto(origin);
+    await expect(page.getByRole('heading', { name: '糖糖提分通' })).toBeVisible();
+    expect(requests).toEqual([]);
+    await page.getByPlaceholder('请输入密码').fill('9999');
+    await page.getByRole('button', { name: '进入学习' }).click();
+    await expect(page.getByRole('alert')).toContainText('单元内容加载失败');
+    await page.getByRole('button', { name: '重试', exact: true }).click();
+    await expect(page.getByRole('heading', { name: '今天的自适应学习路线' })).toBeVisible();
+    expect(requests).toEqual(['B1-1.json', 'B1-1.json']);
+
+    const sidebar = page.locator('aside');
+    await sidebar.getByRole('button', { name: '核心笔记', exact: true }).click();
+    await expect(page.getByText(firstUnit.msg, { exact: true })).toBeVisible();
+    await sidebar.getByRole('combobox').nth(1).selectOption('2');
+    await expect(page.getByText(secondUnit.msg, { exact: true })).toBeVisible();
+    await sidebar.getByRole('combobox').nth(1).selectOption('1');
+    await expect(page.getByText(firstUnit.msg, { exact: true })).toBeVisible();
+    expect(requests).toEqual(['B1-1.json', 'B1-1.json', 'B1-2.json']);
+  });
+});
+
+test('unopened units, cross-unit review and original mistake options work offline', async ({ page, context }) => {
+  const srsWord = reviewUnit.words.find((word) => word.ex);
+  const question = secondUnit.questions[0];
+  await page.addInitScript(({ word, question }) => {
+    localStorage.setItem('tt_all_users_v2', JSON.stringify({
+      baba: {
+        vocab: { ['S4-5::' + word]: { box: 1, seen: 1, due: 1 } },
+        mistakes: [{
+          id: 1, unitKey: 'B1-2', q: question.q, rat: question.rat,
+          correctOpt: question.opts[question.ans], wrongOpt: question.opts[(question.ans + 1) % 4],
+        }],
+      },
+    }));
+  }, { word: srsWord.w, question });
+
+  await page.goto(origin);
+  await page.evaluate(() => navigator.serviceWorker.ready.then(() => true));
+  await expect.poll(() => page.evaluate(() => Boolean(navigator.serviceWorker.controller))).toBe(true);
+  const cachedUnits = await page.evaluate(async () => {
+    const all = await Promise.all((await caches.keys()).map(async key => (await caches.open(key)).keys()));
+    return all.flat().map(request => new URL(request.url).pathname).filter(path => path.startsWith('/unit-data/'));
+  });
+  expect(cachedUnits.sort()).toEqual(unitKeys.map(key => '/unit-data/' + key + '.json').sort());
+
+  await context.setOffline(true);
+  await page.reload();
+  await page.getByPlaceholder('请输入密码').fill('9999');
+  await page.getByRole('button', { name: '进入学习' }).click();
+  await expect(page.getByText('复习 1 个到期旧词')).toBeVisible();
+  await page.getByRole('button', { name: '去复习', exact: true }).click();
+  await expect(page.locator('main').getByText(srsWord.w, { exact: true })).toBeVisible();
+  await expect(page.locator('main').getByRole('button', { name: srsWord.m, exact: true })).toBeVisible();
+
+  await page.locator('aside').getByRole('button', { name: '今日任务', exact: true }).click();
+  await page.getByRole('button', { name: '去回炉', exact: true }).click();
+  await expect(page.getByText(question.q, { exact: true })).toBeVisible();
+  for (const option of question.opts) {
+    await expect(page.locator('main').getByRole('button', { name: option, exact: true })).toBeVisible();
+  }
+
+  const sidebar = page.locator('aside');
+  await sidebar.getByRole('button', { name: '语法填空', exact: true }).click();
+  await sidebar.getByRole('combobox').nth(1).selectOption('3');
+  await sidebar.getByRole('button', { name: '重点练习', exact: true }).click();
+  await page.getByRole('button', { name: '记住了，开始做题' }).click();
+  await expect(page.locator('main')).toContainText('1 / 20');
+  await expect(page.locator('main').getByText('AI生成', { exact: true })).toBeVisible();
+  await sidebar.getByRole('button', { name: '核心笔记', exact: true }).click();
+  await expect(page.getByText(thirdUnit.msg, { exact: true })).toBeVisible();
 });

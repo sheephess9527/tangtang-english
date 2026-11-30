@@ -1,0 +1,53 @@
+{
+  "title": "Environmental Protection (环境保护)",
+  "msg": "糖糖，保护环境从你我做起！学会一眼识别“It的强调句”，去掉皮囊看骨架，长难句再也难不倒你！",
+  "words": [
+    {"w":"comprehensive","m":"adj.全面的","d":"comprehend v.","ex":"The report provided a comprehensive analysis of the causes of climate change.","exCn":"该报告对气候变化的成因进行了全面分析。"},
+    {"w":"sustain","m":"v.维持","d":"sustainable adj.","ex":"We must find ways to sustain our natural resources for future generations.","exCn":"我们必须找到方法，为子孙后代维护我们的自然资源。"},
+    {"w":"emission","m":"n.排放","d":"emit v.","ex":"Many countries have pledged to cut carbon emissions by 2050.","exCn":"许多国家已承诺在2050年前减少碳排放。"},
+    {"w":"greenhouse","m":"n.温室","d":"greenhouse effect","ex":"The greenhouse effect causes the Earth's temperature to rise gradually.","exCn":"温室效应导致地球温度逐渐升高。"},
+    {"w":"fossil","m":"n.化石","d":"fossil fuels","ex":"Burning fossil fuels is the main cause of air pollution in many cities.","exCn":"燃烧化石燃料是许多城市空气污染的主要原因。"},
+    {"w":"trap","m":"v.吸收/困住","d":"be trapped in","ex":"Greenhouse gases trap heat in the atmosphere and warm the planet.","exCn":"温室气体将热量困在大气层中，使地球变暖。"},
+    {"w":"decade","m":"n.十年","d":"decades","ex":"Global temperatures have been rising steadily over the past few decades.","exCn":"过去几十年间，全球气温持续上升。"},
+    {"w":"catastrophe","m":"n.灾难","d":"catastrophic adj.","ex":"Scientists warn that unchecked climate change could be a global catastrophe.","exCn":"科学家警告说，如果气候变化得不到遏制，可能会成为一场全球性灾难。"},
+    {"w":"policy","m":"n.政策","d":"make policies","ex":"The new environmental policy aims to cut pollution by half.","exCn":"这项新的环境政策旨在将污染减半。"},
+    {"w":"ecology","m":"n.生态","d":"ecological adj.","ex":"Human activities have severely disrupted the natural ecology of many regions.","exCn":"人类活动严重破坏了许多地区的自然生态。"}
+  ],
+  "l2": [
+    {"w":"survey","m":"生义:调查/测绘"},
+    {"w":"average","m":"熟义:平均；生义:普通的/平庸的"},
+    {"w":"critical","m":"生义:极其重要的/关键的/批评的"},
+    {"w":"magnitude","m":"生义:巨大/重大/震级"}
+  ],
+  "grammar": [
+    {"t":"一眼识别 It is...that... 强调句","r":"去皮法：把 It is 和 that 拿掉。如果剩下的部分依然能凑成一个完整的句子，那就是强调句。否则是定从。","p":"It was the emission of CO2 that caused the warming."},
+    {"t":"find it adj to do","r":"it 作形式宾语。真正的宾语是 to do。","p":"We find it necessary to protect the environment."},
+    {"t":"result in vs result from","r":"result in 导致（接结果）；result from 起因于（接原因）。","p":"Global warming results in extreme weather."}
+  ],
+  "sentences": [
+    {"e":"It is widely acknowledged that global warming has a catastrophic impact.","z":"人们普遍认为全球变暖具有灾难性的影响。"},
+    {"e":"Only by taking comprehensive measures can we achieve sustainable development.","z":"只有采取全面措施，我们才能实现可持续发展。"}
+  ],
+  "questions": [
+    {"q":"Global warming will probably ___ more frequent extreme weather.","opts":["result in","result from","come from","date from"],"ans":0,"source":"AI生成","rat":"result in（导致，接结果）符合“变暖导致极端天气”。result from、come from 表“源于”（接原因）；date from 表“追溯到”，均不符。"},
+    {"q":"The serious flood ___ heavy rain that lasted for a whole week.","opts":["resulted in","resulted from","led to","caused"],"ans":1,"source":"AI生成","rat":"result from（起因于，接原因）符合“洪水起因于连续一周的大雨”。result in、led to 表“导致”（接结果）；caused 后接结果，均不符。"},
+    {"q":"Cutting down too many trees may ___ serious soil problems.","opts":["result from","come from","result in","date from"],"ans":2,"source":"AI生成","rat":"result in（导致，接结果）符合“砍树导致土壤问题”。result from、come from 接原因；date from 追溯到，均不符。"},
+    {"q":"We find ___ necessary to take immediate action against pollution.","opts":["that","this","what","it"],"ans":3,"source":"AI生成","rat":"find it + adj + to do 中 it 作形式宾语，真正宾语是不定式。that、this、what 不能作此形式宾语，均不符。"},
+    {"q":"The government considers ___ important to protect the environment.","opts":["it","that","this","what"],"ans":0,"source":"AI生成","rat":"consider it + adj + to do 中 it 作形式宾语，真正宾语是 to do。that、this、what 不能作此形式宾语，均不符。"},
+    {"q":"It was the burning of fossil fuels ___ caused the temperature to rise.","opts":["which","that","what","when"],"ans":1,"source":"AI生成","rat":"这是强调句 It was...that...，强调主语 the burning of fossil fuels，连接词用 that。which、what、when 不用于此强调结构，均不符。"},
+    {"q":"It is clean energy ___ will help us achieve sustainable development.","opts":["which","what","that","when"],"ans":2,"source":"AI生成","rat":"强调句 It is...that...，强调主语 clean energy，连接词用 that。which、what、when 不用于此强调结构，均不符。"},
+    {"q":"Countries must work together to reduce the ___ of greenhouse gases.","opts":["policy","decade","ecology","emission"],"ans":3,"source":"AI生成","rat":"emission of greenhouse gases（温室气体排放）符合语境。policy 政策；decade 十年；ecology 生态，均不符。"},
+    {"q":"Only by taking ___ measures can we truly solve the pollution problem.","opts":["comprehensive","critical","average","fossil"],"ans":0,"source":"AI生成","rat":"comprehensive measures（全面的措施）符合“真正解决污染问题”。critical 关键的；average 平均的；fossil 化石的，均不如 comprehensive 贴切。"},
+    {"q":"We must develop in a ___ way so that future generations can benefit.","opts":["comprehensive","sustainable","critical","average"],"ans":1,"source":"AI生成","rat":"in a sustainable way（以可持续的方式）符合“让子孙后代受益”。comprehensive 全面的；critical 关键的；average 平均的，均不符。"},
+    {"q":"Burning ___ fuels such as coal releases a lot of carbon dioxide.","opts":["critical","average","fossil","comprehensive"],"ans":2,"source":"AI生成","rat":"fossil fuels（化石燃料）是固定搭配，如煤炭。critical 关键的；average 平均的；comprehensive 全面的，均不符。"},
+    {"q":"These gases ___ heat in the air and make the earth warmer.","opts":["result","sustain","survey","trap"],"ans":3,"source":"AI生成","rat":"trap heat（吸收/留住热量）符合“使地球变暖”，trap 取“吸收/困住”义。result 导致；sustain 维持；survey 调查，均不符。"},
+    {"q":"Over the past ___, the average temperature has risen sharply.","opts":["decade","emission","policy","ecology"],"ans":0,"source":"AI生成","rat":"over the past decade（过去十年）符合“平均气温急剧上升”。emission 排放；policy 政策；ecology 生态，均不符。"},
+    {"q":"If we do nothing, the rising sea level may bring a ___ to coastal cities.","opts":["policy","catastrophe","decade","ecology"],"ans":1,"source":"AI生成","rat":"catastrophe（灾难）符合“海平面上升给沿海城市带来灾难”。policy 政策；decade 十年；ecology 生态，均不符。"},
+    {"q":"The government has made new ___ to protect the natural environment.","opts":["emissions","decades","policies","catastrophes"],"ans":2,"source":"AI生成","rat":"make policies（制定政策）符合“保护自然环境”。emissions 排放；decades 十年；catastrophes 灾难，均不符。"},
+    {"q":"Cutting down forests has badly damaged the local ___.","opts":["policy","decade","emission","ecology"],"ans":3,"source":"AI生成","rat":"ecology（生态）符合“砍伐森林破坏了当地生态”。policy 政策；decade 十年；emission 排放，均不符。"},
+    {"q":"Scientists carried out a ___ to find out how people feel about pollution.","opts":["survey","policy","decade","emission"],"ans":0,"source":"AI生成","rat":"survey 取“调查”的生义，carry out a survey（开展调查）。policy 政策；decade 十年；emission 排放，均不符。"},
+    {"q":"Protecting the environment is a ___ task that no country can ignore.","opts":["average","critical","fossil","sustainable"],"ans":1,"source":"AI生成","rat":"critical 取“极其重要的/关键的”生义，a critical task（关键任务）。average 平均的；fossil 化石的；sustainable 可持续的，均不如 critical 贴切。"},
+    {"q":"Heavy traffic in big cities often ___ serious air pollution.","opts":["results from","comes from","results in","dates from"],"ans":2,"source":"AI生成","rat":"result in（导致，接结果）符合“交通拥堵导致空气污染”。results from、comes from 接原因；dates from 追溯到，均不符。"},
+    {"q":"It is people's careless habits ___ have caused much of the pollution.","opts":["which","what","when","that"],"ans":3,"source":"AI生成","rat":"强调句 It is...that...，强调主语 people's careless habits，连接词用 that。which、what、when 不用于此强调结构，均不符。"}
+  ]
+}

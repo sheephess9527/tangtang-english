@@ -1,0 +1,53 @@
+{
+  "title": "Sports and Fitness (体育与健康)",
+  "msg": "糖糖，运动不仅强身健体，还能提分！记住情态动词的“大哥原则”，像郎平一样，用决心和汗水拿下这一局！",
+  "words": [
+    {"w":"fitness","m":"n.健康","d":"physical fitness","ex":"Running every morning is a great way to improve your fitness.","exCn":"每天早晨跑步是提高身体健康水平的好方法。"},
+    {"w":"determination","m":"n.决心","d":"determine v.","ex":"Her determination to win the race pushed her through the pain.","exCn":"她想赢得比赛的决心让她克服了疼痛坚持下去。"},
+    {"w":"failure","m":"n.失败","d":"fail v.","ex":"Every failure teaches you something that success cannot.","exCn":"每一次失败都能教给你成功所无法给予的东西。"},
+    {"w":"positive","m":"adj.积极的","d":"negative 反义","ex":"Try to stay positive even when things do not go your way.","exCn":"即使事情不顺心，也要尽量保持积极的心态。"},
+    {"w":"diet","m":"n.饮食","d":"balanced diet","ex":"A balanced diet is essential for staying healthy and energetic.","exCn":"均衡的饮食对保持健康和精力充沛至关重要。"},
+    {"w":"strength","m":"n.力量","d":"strengthen v.","ex":"He built up his strength by training in the gym every day.","exCn":"他每天在健身房训练，逐渐增强了体力。"},
+    {"w":"sweat","m":"n.汗水","d":"sweat rolling down","ex":"She was covered in sweat after the long-distance race.","exCn":"长跑结束后，她浑身大汗淋漓。"},
+    {"w":"cheer","m":"v.欢呼","d":"cheer up","ex":"The crowd began to cheer loudly when the team scored the first goal.","exCn":"球队打进第一球时，观众们爆发出响亮的欢呼声。"},
+    {"w":"track","m":"n.跑道","d":"track and field","ex":"The athletes warmed up on the running track before the race began.","exCn":"比赛开始前，运动员们在跑道上热身。"},
+    {"w":"legend","m":"n.传奇","d":"legendary adj.","ex":"Michael Jordan is a legend in the history of basketball.","exCn":"迈克尔·乔丹是篮球历史上的传奇人物。"}
+  ],
+  "l2": [
+    {"w":"fit","m":"熟义:合适的；生义:健壮的"},
+    {"w":"match","m":"熟义:火柴；生义:比赛/匹配"},
+    {"w":"determination","m":"派生: determine(决定)"},
+    {"w":"compete","m":"派生: competition(比赛) / competitor(竞争者)"}
+  ],
+  "grammar": [
+    {"t":"情态动词的大哥原则","r":"情态动词 (can, could, should, must, may) 后面必须接“动词原形”。","p":"You should balance your diet to stay healthy."},
+    {"t":"情态动词的被动语态","r":"如果要表达“应该被做”，结构为：情态动词 + be + 过去分词 (done)。","p":"Your homework must be finished on time."},
+    {"t":"What 引导主语从句","r":"What 在从句作主语或宾语，意为“...的事情”。","p":"What matters is how you play the game."}
+  ],
+  "sentences": [
+    {"e":"Success requires strong determination and hard work.","z":"成功需要坚定的决心和艰苦的努力。"},
+    {"e":"He pushed through the pain to finish the race.","z":"他强忍疼痛完成了比赛。"}
+  ],
+  "questions": [
+    {"q":"All the homework must ___ before the class begins.","opts":["be finished","finish","finished","finishing"],"ans":0,"source":"AI生成","rat":"情态动词被动结构为 must + be + 过去分词；homework 是被完成，选 be finished。finish 为主动、finished 仅过去分词缺 be、finishing 为动名词，均不符。"},
+    {"q":"The new rules must ___ by every member of the club.","opts":["obey","be obeyed","obeyed","obeying"],"ans":1,"source":"AI生成","rat":"rules 是被遵守，情态动词被动 must be + 过去分词，选 be obeyed。obey 主动；obeyed 缺 be；obeying 动名词，均不符。"},
+    {"q":"Your room should ___ clean and tidy all the time.","opts":["keep","kept","be kept","keeping"],"ans":2,"source":"AI生成","rat":"room 是被保持整洁（被动），should be + 过去分词，选 be kept。keep 主动；kept 缺 be；keeping 动名词，均不符。"},
+    {"q":"Athletes ___ keep a balanced diet in order to stay healthy.","opts":["should to","shoulds","should being","should"],"ans":3,"source":"AI生成","rat":"情态动词 should 后接动词原形 keep，故 should keep。should to、shoulds、should being 均为错误结构。"},
+    {"q":"___ matters most is how hard you try, not the result.","opts":["What","That","Which","It"],"ans":0,"source":"AI生成","rat":"主语从句中 matters 缺主语，用 What（……的事物）作主语。That 引导从句时不作成分；Which 不引导此结构；It 需 that 配合，均不符。"},
+    {"q":"___ he said at the meeting greatly encouraged the whole team.","opts":["That","What","Which","Who"],"ans":1,"source":"AI生成","rat":"主语从句中 said 缺宾语，用 What（他所说的话）。That 从句不缺成分；Which、Who 不引导此类主语从句，均不符。"},
+    {"q":"You should ___ your diet if you want to keep fit.","opts":["balances","balancing","balance","to balance"],"ans":2,"source":"AI生成","rat":"情态动词 should 后接动词原形 balance。balances 第三人称单数；balancing 动名词；to balance 不定式，均不符 should + 原形。"},
+    {"q":"Great success usually requires strong ___ and hard work.","opts":["failure","diet","track","determination"],"ans":3,"source":"AI生成","rat":"determination（决心）与“成功、努力”最为搭配。failure 失败；diet 饮食；track 跑道，均不符。"},
+    {"q":"She showed great ___ during the hardest moments of her recovery.","opts":["determination","failure","sweat","legend"],"ans":0,"source":"AI生成","rat":"determination（决心）最符合“最艰难时刻展现出的意志”。failure 失败；sweat 汗水；legend 传奇，均不贴切。"},
+    {"q":"The young athlete built up his ___ by lifting weights every morning.","opts":["fitness","strength","failure","diet"],"ans":1,"source":"AI生成","rat":"build up one's strength（增强力量）符合“举重”的目的。fitness 整体健康（不与 build up 这样搭配）；failure 失败；diet 饮食，均不符。"},
+    {"q":"He is ___ fit because he exercises every single day.","opts":["positively","perfectly","physically","partially"],"ans":2,"source":"AI生成","rat":"physically fit（身体健壮的）是固定搭配，physically 修饰 fit。positively 积极地；perfectly 完全地（语义偏弱）；partially 部分地（与 fit 矛盾），均不符。"},
+    {"q":"The crowd began to ___ loudly when the home team scored.","opts":["sweat","track","struggle","cheer"],"ans":3,"source":"AI生成","rat":"cheer（欢呼）符合“进球时观众的反应”。sweat 出汗；track 追踪/跑道；struggle 挣扎，均不符。"},
+    {"q":"She is a ___ in Chinese swimming, having broken five world records.","opts":["legend","track","diet","sweat"],"ans":0,"source":"AI生成","rat":"legend（传奇人物）符合“打破五项世界纪录”。track 跑道；diet 饮食；sweat 汗水，均不符。"},
+    {"q":"In a close ___, our team finally won by two points.","opts":["fit","match","suit","sweat"],"ans":1,"source":"AI生成","rat":"match 取“比赛”的生义（熟义是“火柴”），a close match（势均力敌的比赛）。fit 健壮（形容词）；suit 适合（动词）；sweat 汗水，均不符。"},
+    {"q":"He keeps very ___; you can always rely on him in a hard game.","opts":["positive","legendary","fit","confused"],"ans":2,"source":"AI生成","rat":"fit 作形容词取“健壮的/状态好的”生义（熟义是“合适的”），keep fit。positive 积极的；legendary 传奇的；confused 困惑的，均不贴“身体状态好”。"},
+    {"q":"The competition brought out the fierce ___ in every young player.","opts":["competition","compete","competitive","competitor"],"ans":3,"source":"AI生成","rat":"competitor（竞争者）是 compete 的派生名词，bring out the competitor in sb（激发某人的竞争本能）。competition 赛事；compete 动词；competitive 形容词，均不符此名词语境。"},
+    {"q":"She decided to ___ in the national swimming championship this year.","opts":["compete","complete","comply","command"],"ans":0,"source":"AI生成","rat":"compete in（参加比赛）是固定搭配。complete 完成；comply 遵守；command 命令，均不符“参加比赛”。"},
+    {"q":"Good ___ habits and regular exercise form the basis of a healthy life.","opts":["determination","diet","strength","legend"],"ans":1,"source":"AI生成","rat":"diet habits（饮食习惯）符合“良好饮食习惯是健康基础”。determination 决心；strength 力量；legend 传奇，均不与 habits 搭配此意。"},
+    {"q":"He pushed through the pain, with ___ rolling down his face, to finish the race.","opts":["cheer","track","sweat","diet"],"ans":2,"source":"AI生成","rat":"sweat（汗水）符合“汗水顺着脸往下流”。cheer 欢呼；track 跑道；diet 饮食，均不符。"},
+    {"q":"He trained day and night out of a strong ___ to become a champion.","opts":["failure","sweat","cheer","determination"],"ans":3,"source":"AI生成","rat":"determination（决心）符合“强烈意志成为冠军”。failure 失败；sweat 汗水；cheer 欢呼，均不与“强烈的……成为冠军”搭配。"}
+  ]
+}

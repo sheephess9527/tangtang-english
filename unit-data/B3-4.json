@@ -1,0 +1,53 @@
+{
+  "title": "Space Exploration (太空探索)",
+  "msg": "糖糖，向太空进发！记住情态动词表推测的用法，用“must have done”大胆推断出正确的答案吧！",
+  "words": [
+    {"w":"universe","m":"n.宇宙","d":"universal adj.","ex":"Scientists are still trying to understand the origin of the universe.","exCn":"科学家们仍在努力探索宇宙的起源。"},
+    {"w":"satellite","m":"n.卫星","d":"artificial satellite","ex":"China launched its first artificial satellite in 1970.","exCn":"中国于1970年发射了第一颗人造卫星。"},
+    {"w":"launch","m":"v.发射","d":"launch a rocket","ex":"The rocket was successfully launched and entered orbit on schedule.","exCn":"火箭成功发射并按计划进入了轨道。"},
+    {"w":"orbit","m":"n.轨道","d":"in orbit","ex":"The space station orbits the Earth about 16 times every day.","exCn":"空间站每天绕地球运行约16圈。"},
+    {"w":"mystery","m":"n.神秘","d":"mysterious adj.","ex":"How the universe began is still a mystery to scientists.","exCn":"宇宙如何起源对科学家来说仍是一个谜。"},
+    {"w":"gravity","m":"n.重力","d":"zero gravity","ex":"Without gravity, objects would simply float away into space.","exCn":"没有重力，物体就会飘浮进入太空。"},
+    {"w":"oxygen","m":"n.氧气","d":"lack of oxygen","ex":"Astronauts carry oxygen tanks with them when they go on space walks.","exCn":"宇航员进行太空行走时会随身携带氧气瓶。"},
+    {"w":"resource","m":"n.资源","d":"natural resources","ex":"Scientists are exploring the moon for useful natural resources.","exCn":"科学家们正在探索月球上的有用自然资源。"},
+    {"w":"attach","m":"v.附上","d":"attach to","ex":"The equipment was carefully attached to the outside of the spacecraft.","exCn":"设备被小心地安装在航天器外部。"},
+    {"w":"signal","m":"n.信号","d":"send a signal","ex":"The satellite sends a signal back to Earth every few seconds.","exCn":"卫星每隔几秒钟就会向地球发回一个信号。"}
+  ],
+  "l2": [
+    {"w":"board","m":"熟义:木板；生义:上(船/机/车)(v.)"},
+    {"w":"last","m":"熟义:最后的；生义:持续(v.)"},
+    {"w":"explore","m":"派生: exploration(探索)"},
+    {"w":"astronomy","m":"派生: astronomer(天文学家)"}
+  ],
+  "grammar": [
+    {"t":"情态动词表推测 (对过去的推测)","r":"must have done (一定做了); can't have done (不可能做); should have done (本该做却没做)。","p":"The ground is wet. It must have rained last night."},
+    {"t":"attach importance to","r":"to 是介词，后面接名词或 doing。","p":"We should attach great importance to environmental protection."},
+    {"t":"be to do","r":"表示按计划或安排将要发生的事。","p":"The new rocket is to be launched next week."}
+  ],
+  "sentences": [
+    {"e":"With the development of space technology, more mysteries will be uncovered.","z":"随着太空技术发展，更多谜团将被揭开。"},
+    {"e":"Space exploration requires a great deal of courage and wisdom.","z":"太空探索需要极大的勇气和智慧。"}
+  ],
+  "questions": [
+    {"q":"The ground is all wet. It ___ heavily last night.","opts":["must have rained","must rain","must be raining","may rain"],"ans":0,"source":"AI生成","rat":"对过去情况的肯定推测用 must have done，选 must have rained。must rain、must be raining 指现在；由“地面湿透”的确凿证据看，may rain 把握不足，不如 must。"},
+    {"q":"Nobody answered the door. They ___ out when I called.","opts":["must go","must have gone","must be going","can go"],"ans":1,"source":"AI生成","rat":"对过去的肯定推测用 must have done，选 must have gone（一定出去了）。must go、must be going 指现在或将来；can go 不表推测，均不符。"},
+    {"q":"She looks tired. She ___ well last night.","opts":["can't sleep","mustn't sleep","can't have slept","needn't sleep"],"ans":2,"source":"AI生成","rat":"对过去的否定推测用 can't have done，选 can't have slept（昨晚不可能睡好）。can't sleep 指现在；mustn't、needn't 不表推测，均不符。"},
+    {"q":"We should attach great importance ___ protecting the environment.","opts":["of","for","on","to"],"ans":3,"source":"AI生成","rat":"attach importance to 中 to 是介词，后接动名词。of、for、on 均不与该短语搭配。"},
+    {"q":"Scientists attach great importance ___ studying the deep ocean.","opts":["to","of","for","with"],"ans":0,"source":"AI生成","rat":"attach importance to 中 to 是介词，后接动名词 studying。of、for、with 均不与该短语搭配。"},
+    {"q":"A new rocket ___ into space next month according to the plan.","opts":["is to launch","is to be launched","launches","has launched"],"ans":1,"source":"AI生成","rat":"be to do 表按计划将发生；rocket 是被发射，用被动 is to be launched。is to launch 主动；launches 一般现在；has launched 完成时，均不符。"},
+    {"q":"The astronauts ___ the spaceship at nine o'clock tomorrow morning.","opts":["are to be boarded","board","are to board","have boarded"],"ans":2,"source":"AI生成","rat":"be to do 表按计划安排；astronauts 主动登上飞船，用主动 are to board。are to be boarded 被动（主语应主动）；board 一般现在；have boarded 完成时，均不符。"},
+    {"q":"China plans to ___ another satellite into orbit this year.","opts":["attach","orbit","signal","launch"],"ans":3,"source":"AI生成","rat":"launch a satellite（发射卫星）为固定搭配。attach 附上；orbit 绕轨运行；signal 发信号，均不符。"},
+    {"q":"Human beings have long been curious about the vast ___.","opts":["universe","satellite","gravity","signal"],"ans":0,"source":"AI生成","rat":"the vast universe（广阔的宇宙）符合“人类对宇宙好奇”。satellite 卫星；gravity 重力；signal 信号，均不符。"},
+    {"q":"The spaceship is now travelling in ___ around the Earth.","opts":["universe","orbit","oxygen","mystery"],"ans":1,"source":"AI生成","rat":"in orbit（在轨道上）符合“绕地球运行”。universe 宇宙；oxygen 氧气；mystery 神秘，均不符。"},
+    {"q":"Without ___, human beings cannot survive on the moon.","opts":["orbit","signal","oxygen","satellite"],"ans":2,"source":"AI生成","rat":"oxygen（氧气）符合“没有氧气无法在月球生存”。orbit 轨道；signal 信号；satellite 卫星，均不符。"},
+    {"q":"In space, astronauts float around because there is almost no ___.","opts":["oxygen","signal","resource","gravity"],"ans":3,"source":"AI生成","rat":"gravity（重力）符合“几乎没有重力所以漂浮”。oxygen 氧气；signal 信号；resource 资源，均不符。"},
+    {"q":"The deep ocean is still full of ___ that scientists hope to solve.","opts":["mysteries","satellites","orbits","signals"],"ans":0,"source":"AI生成","rat":"mysteries（谜团）符合“科学家希望解开的谜”。satellites 卫星；orbits 轨道；signals 信号，均不符。"},
+    {"q":"The Earth provides us with rich natural ___ such as water and coal.","opts":["mysteries","resources","signals","orbits"],"ans":1,"source":"AI生成","rat":"natural resources（自然资源）符合“水和煤等”。mysteries 谜团；signals 信号；orbits 轨道，均不符。"},
+    {"q":"The space station sent a clear ___ back to the control centre on Earth.","opts":["gravity","orbit","signal","resource"],"ans":2,"source":"AI生成","rat":"send a signal（发送信号）符合“向地面控制中心发回信号”。gravity 重力；orbit 轨道；resource 资源，均不符。"},
+    {"q":"Please ___ the file to the email before you send it to the teacher.","opts":["launch","orbit","signal","attach"],"ans":3,"source":"AI生成","rat":"attach...to（把……附加到）符合“把文件附在邮件里”。launch 发射；orbit 绕轨；signal 发信号，均不符。"},
+    {"q":"When the bell rang, all the students hurried to ___ the school bus.","opts":["board","launch","attach","orbit"],"ans":0,"source":"AI生成","rat":"board 取“上（车/船/机）”的生义（熟义是“木板”），board the bus（上校车）。launch 发射；attach 附上；orbit 绕轨，均不符。"},
+    {"q":"The exciting football match ___ for nearly two hours last night.","opts":["launched","lasted","attached","orbited"],"ans":1,"source":"AI生成","rat":"last 取“持续”的生义（熟义是“最后的”），lasted for two hours（持续两小时）。launch 发射；attach 附上；orbit 绕轨，均不符。"},
+    {"q":"The famous ___ spent his whole life studying distant stars and planets.","opts":["astronomy","astronomical","astronomer","astronaut"],"ans":2,"source":"AI生成","rat":"astronomer（天文学家，人）派生自 astronomy，符合“研究遥远星球”。astronomy 天文学（学科）；astronomical 形容词；astronaut 宇航员（语义偏，研究星星的是天文学家），均不如 astronomer 贴切。"},
+    {"q":"With the development of technology, more space ___ will be uncovered.","opts":["resources","signals","orbits","mysteries"],"ans":3,"source":"AI生成","rat":"space mysteries（太空之谜）符合“更多谜团将被揭开”。resources 资源；signals 信号；orbits 轨道，均不符“被揭开的谜”。"}
+  ]
+}

@@ -1,6 +1,8 @@
 // 糖糖提分通 Service Worker：离线可用 + 本地资源缓存
-const CACHE = 'tt-cache-v3-nav-timeout';
+const CACHE = 'tt-cache-v4-unit-data';
 const NAVIGATION_TIMEOUT = 3000;
+const UNIT_INDEX = '/unit-data/index.json';
+const UNIT_FILE = /^\/unit-data\/[BS][1-4]-[1-5]\.json$/;
 
 // 预缓存清单：页面 + 图标 + 预编译脚本和样式
 const PRECACHE = [
@@ -19,11 +21,22 @@ const precacheRequest = (u) => new Request(u, {
     cache: 'reload',
     headers: (u === '/' || u.endsWith('.html')) ? { Accept: 'text/html' } : {},
 });
+
+async function precacheUnits(cache) {
+    const response = await fetch(precacheRequest(UNIT_INDEX));
+    if (!response.ok) return;
+    const files = (await response.json()).map(key => '/unit-data/' + key + '.json').filter(path => UNIT_FILE.test(path));
+    for (let i = 0; i < files.length; i += 5) {
+        await Promise.allSettled(files.slice(i, i + 5).map(path => cache.add(precacheRequest(path))));
+    }
+}
+
 self.addEventListener('install', (event) => {
     event.waitUntil(
-        caches.open(CACHE).then((cache) => Promise.allSettled([
-            ...PRECACHE.map((u) => cache.add(precacheRequest(u))),
-        ])).then(() => self.skipWaiting())
+        caches.open(CACHE).then(async (cache) => {
+            await Promise.allSettled(PRECACHE.map((u) => cache.add(precacheRequest(u))));
+            await precacheUnits(cache).catch(() => {});
+        }).then(() => self.skipWaiting())
     );
 });
 
@@ -81,6 +94,17 @@ self.addEventListener('fetch', (event) => {
                 .catch(async () => (await fallback()) || Response.error())
                 .finally(() => clearTimeout(timer))
         );
+    } else if (UNIT_FILE.test(url.pathname)) {
+        event.respondWith((async () => {
+            const cache = await caches.open(CACHE);
+            const hit = await cache.match(req);
+            if (hit) return hit;
+            const response = await fetch(req);
+            if (response.ok && response.headers.get('Content-Type')?.includes('application/json')) {
+                await cache.put(req, response.clone()).catch(() => {});
+            }
+            return response;
+        })());
     } else {
         // 本站其他资源：网络优先（保证更新及时），失败回退缓存
         event.respondWith(

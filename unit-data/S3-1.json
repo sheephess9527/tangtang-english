@@ -1,0 +1,53 @@
+{
+  "title": "Art (艺术)",
+  "msg": "糖糖，艺术需要想象力，虚拟语气更需要！记住“对现在虚拟退一步”，用你的智慧去鉴赏这些美丽的画作吧！",
+  "words": [
+    {"w":"realistic","m":"adj.逼真的","d":"real adj.","ex":"Set realistic goals so you can actually achieve them within your timeframe.","exCn":"设定切实可行的目标，这样你才能在规定时间内实现它们。"},
+    {"w":"sculpture","m":"n.雕塑","d":"sculptor n.","ex":"The bronze sculpture in the park was created by a famous local artist.","exCn":"公园里的铜雕是由当地一位著名艺术家创作的。"},
+    {"w":"perspective","m":"n.透视法","d":"from my perspective","ex":"Looking at a problem from a different perspective can lead to creative solutions.","exCn":"从不同的角度看待问题，往往能找到创造性的解决方案。"},
+    {"w":"reputation","m":"n.名誉","d":"earn a reputation","ex":"The school has an excellent reputation for its science and maths programmes.","exCn":"这所学校的理科和数学课程享有极高的声誉。"},
+    {"w":"civilisation","m":"n.文明","d":"civilize v.","ex":"Ancient Chinese civilisation has a history stretching back over five thousand years.","exCn":"中华古代文明拥有超过五千年的历史。"},
+    {"w":"visual","m":"adj.视觉的","d":"visual arts","ex":"The artist used bold colours to create a powerful visual impact.","exCn":"这位艺术家用大胆的色彩创造出了强烈的视觉冲击力。"},
+    {"w":"technique","m":"n.技法","d":"technical adj.","ex":"The painter mastered a new technique that made her work instantly recognisable.","exCn":"这位画家掌握了一种新技巧，使她的作品一眼就能辨认出来。"},
+    {"w":"influential","m":"adj.有影响力的","d":"influence n.","ex":"Picasso is one of the most influential artists in the history of Western art.","exCn":"毕加索是西方艺术史上最具影响力的艺术家之一。"},
+    {"w":"coincidence","m":"n.巧合","d":"by coincidence","ex":"It was a remarkable coincidence that they both chose the same painting.","exCn":"他们俩都选了同一幅画，这真是一个奇妙的巧合。"},
+    {"w":"rank","m":"v.排名","d":"rank first","ex":"This museum ranks among the top ten most visited art galleries in the world.","exCn":"这家博物馆跻身全球参观人数最多的十大美术馆之列。"}
+  ],
+  "l2": [
+    {"w":"convention","m":"熟义:会议；生义:习俗/惯例/传统做法"},
+    {"w":"adopt","m":"熟义:收养；生义:采用/采纳"},
+    {"w":"possess","m":"生义:拥有/具有 (possession)"},
+    {"w":"permanent","m":"生义:永久的 (反义temporary)"}
+  ],
+  "grammar": [
+    {"t":"虚拟语气的“时间退步法”","r":"与事实相反，时态降级。对现在虚拟(did/were)，对过去虚拟(had done)。","p":"If I were you, I would study hard."},
+    {"t":"wish 从句的心愿","r":"wish + 过去式 (对现在的愿望)；wish + had done (对过去的遗憾)。","p":"I wish I had studied harder."},
+    {"t":"be worthy of","r":"值得...的。注意接 doing 时的被动。","p":"The painting is worthy of being preserved."}
+  ],
+  "sentences": [
+    {"e":"Art plays a crucial role, helping us see the world from different perspectives.","z":"艺术起着至关重要的作用，帮助我们从不同的角度看待世界。"},
+    {"e":"If it had not been for his help, I couldn’t have finished the masterpiece.","z":"如果不是他的帮助，我不可能完成这幅杰作。"}
+  ],
+  "questions": [
+    {"q":"If I ___ you, I would spend more time appreciating great paintings.","opts":["were","am","was","be"],"ans":0,"source":"AI生成","rat":"与现在事实相反的虚拟条件句，be 动词用 were（考试规范用法，各人称都用 were）。am、was、be 均不符虚拟语气。"},
+    {"q":"If he ___ harder, he could become a famous artist one day.","opts":["tries","tried","try","has tried"],"ans":1,"source":"AI生成","rat":"与现在/将来事实相反的虚拟条件句，从句用一般过去时 tried，主句用 could do。tries、try、has tried 均不符虚拟语气。"},
+    {"q":"If the artist ___ alive today, he would be amazed by modern art.","opts":["is","was","were","be"],"ans":2,"source":"AI生成","rat":"与现在事实相反的虚拟条件句，be 动词用 were。is、was、be 均不符虚拟语气。"},
+    {"q":"I wish I ___ harder on my drawing skills when I was young.","opts":["study","studied","have studied","had studied"],"ans":3,"source":"AI生成","rat":"wish 后表示对过去的遗憾用过去完成时 had studied。studied 表对现在愿望；study、have studied 时态不符。"},
+    {"q":"She wishes she ___ paint as beautifully as her famous teacher.","opts":["could","can","will","has"],"ans":0,"source":"AI生成","rat":"wish 后表示对现在难以实现的愿望，情态动词用过去式 could。can、will、has 均不符虚拟语气。"},
+    {"q":"If it had not been for his guidance, I ___ this masterpiece.","opts":["couldn't finish","couldn't have finished","can't finish","didn't finish"],"ans":1,"source":"AI生成","rat":"与过去事实相反的虚拟条件句，主句用 would/could have done，故 couldn't have finished。其余时态不符。"},
+    {"q":"Had I known the gallery was closed, I ___ there yesterday.","opts":["wouldn't go","won't go","wouldn't have gone","didn't go"],"ans":2,"source":"AI生成","rat":"Had I known 是与过去相反的虚拟倒装，主句用 would have done，故 wouldn't have gone。其余时态不符。"},
+    {"q":"The painting is so ___ that the apples in it look almost real.","opts":["visual","influential","ancient","realistic"],"ans":3,"source":"AI生成","rat":"realistic（逼真的）符合“画中苹果看起来几乎是真的”。visual 视觉的；influential 有影响力的；ancient 古老的，均不符。"},
+    {"q":"This museum keeps a fine marble ___ made over two thousand years ago.","opts":["sculpture","perspective","reputation","coincidence"],"ans":0,"source":"AI生成","rat":"a marble sculpture（大理石雕塑）符合“两千多年前制作”。perspective 透视/视角；reputation 名誉；coincidence 巧合，均不符。"},
+    {"q":"From my ___, art helps us understand ourselves and the world better.","opts":["sculpture","perspective","reputation","coincidence"],"ans":1,"source":"AI生成","rat":"from my perspective（从我的角度看）是固定搭配。sculpture 雕塑；reputation 名誉；coincidence 巧合，均不符。"},
+    {"q":"The young painter soon earned a good ___ for his original works.","opts":["perspective","sculpture","reputation","coincidence"],"ans":2,"source":"AI生成","rat":"earn a reputation（赢得名声）符合“因原创作品赢得好名声”。perspective 视角；sculpture 雕塑；coincidence 巧合，均不符。"},
+    {"q":"Ancient Chinese paintings are an important part of human ___.","opts":["perspective","coincidence","reputation","civilisation"],"ans":3,"source":"AI生成","rat":"human civilisation（人类文明）符合“中国古画是人类文明的重要部分”。perspective 视角；coincidence 巧合；reputation 名誉，均不符。"},
+    {"q":"Painting and sculpture both belong to the ___ arts.","opts":["visual","realistic","influential","permanent"],"ans":0,"source":"AI生成","rat":"visual arts（视觉艺术）是固定搭配，符合“绘画和雕塑都属于视觉艺术”。realistic 逼真的；influential 有影响力的；permanent 永久的，均不符。"},
+    {"q":"The artist used a special ___ to make the painting look more lively.","opts":["reputation","technique","coincidence","perspective"],"ans":1,"source":"AI生成","rat":"a special technique（特殊技法）符合“让画显得更生动”。reputation 名誉；coincidence 巧合；perspective 视角，均不符。"},
+    {"q":"Picasso was one of the most ___ artists of the twentieth century.","opts":["realistic","visual","influential","permanent"],"ans":2,"source":"AI生成","rat":"influential（有影响力的）符合“20世纪最有影响力的艺术家之一”。realistic 逼真的；visual 视觉的；permanent 永久的，均不符。"},
+    {"q":"By a strange ___, the two artists were born on the very same day.","opts":["reputation","perspective","sculpture","coincidence"],"ans":3,"source":"AI生成","rat":"by a strange coincidence（凑巧/巧合）符合“两位艺术家同一天出生”。reputation 名誉；perspective 视角；sculpture 雕塑，均不符。"},
+    {"q":"This painting ___ first among all the works in the exhibition.","opts":["ranks","reputes","sculptures","coincides"],"ans":0,"source":"AI生成","rat":"rank first（排名第一）符合“在展览所有作品中排第一”。reputes、sculptures、coincides 均非此语境正确用词。"},
+    {"q":"It is the ___ of this town to hold a grand art show every spring.","opts":["sculpture","convention","reputation","perspective"],"ans":1,"source":"AI生成","rat":"convention 取“习俗/惯例”的生义（熟义是“会议”），the convention of（……的惯例）。sculpture 雕塑；reputation 名誉；perspective 视角，均不符。"},
+    {"q":"Many modern artists ___ new ideas from traditional Chinese painting.","opts":["rank","repute","adopt","coincide"],"ans":2,"source":"AI生成","rat":"adopt 取“采用/采纳”的生义（熟义是“收养”），adopt new ideas（采纳新理念）。rank 排名；repute；coincide 巧合，均不符。"},
+    {"q":"Art plays a crucial role in helping us see the world from different ___.","opts":["reputations","coincidences","sculptures","perspectives"],"ans":3,"source":"AI生成","rat":"from different perspectives（从不同角度）符合“帮我们从不同角度看世界”。reputations 名誉；coincidences 巧合；sculptures 雕塑，均不符。"}
+  ]
+}

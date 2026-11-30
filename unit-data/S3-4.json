@@ -1,0 +1,53 @@
+{
+  "title": "Adversity and Courage (逆境与勇气)",
+  "msg": "糖糖，面对逆境绝不放弃！这一关我们要攻克不定式省略to的陷阱，像探险家一样勇敢地闯过去！",
+  "words": [
+    {"w":"endure","m":"v.忍受","d":"endurance n.","ex":"The explorers had to endure freezing temperatures and strong winds during the expedition.","exCn":"探险者在探险途中不得不忍受冰冻的气温和强风。"},
+    {"w":"persevere","m":"v.坚持不懈","d":"perseverance n.","ex":"Even when things got tough, she chose to persevere and keep moving forward.","exCn":"即使事情变得艰难，她也选择了坚持，继续前行。"},
+    {"w":"resolution","m":"n.决心","d":"resolve v.","ex":"He made a firm resolution to exercise every day at the start of the new year.","exCn":"在新年伊始，他下定决心每天坚持锻炼。"},
+    {"w":"expedition","m":"n.探险","d":"explorer n.","ex":"The team set off on a month-long expedition to explore the rainforest.","exCn":"团队出发，开始了为期一个月的雨林探险之旅。"},
+    {"w":"qualification","m":"n.资格","d":"qualify v.","ex":"You need the right qualifications to apply for a place in a medical school.","exCn":"申请医学院需要具备相应的资质。"},
+    {"w":"assign","m":"v.分配","d":"assignment n.","ex":"The teacher assigned each student a different topic to research.","exCn":"老师给每位学生分配了不同的研究课题。"},
+    {"w":"abandon","m":"v.放弃","d":"abandoned adj.","ex":"Despite the difficulties, they refused to abandon their mission halfway.","exCn":"尽管困难重重，他们拒绝半途而废地放弃任务。"},
+    {"w":"crush","m":"v.压碎","d":"crushing adj.","ex":"The heavy snowfall crushed the roof of the old building.","exCn":"大雪压垮了那栋老建筑的屋顶。"},
+    {"w":"survival","m":"n.生存","d":"survive v.","ex":"The team's survival in the desert depended on finding water quickly.","exCn":"团队在沙漠中的生存取决于能否迅速找到水源。"},
+    {"w":"candidate","m":"n.候选人","d":"apply for candidate","ex":"She was the strongest candidate for the position of student council president.","exCn":"她是学生会主席一职中最有力的候选人。"}
+  ],
+  "l2": [
+    {"w":"board","m":"生义:上(船/飞机/车)"},
+    {"w":"manage","m":"熟义:管理；生义:设法做到"},
+    {"w":"hardship","m":"生义:艰难/困苦"},
+    {"w":"miserable","m":"生义:痛苦的/惨淡的"}
+  ],
+  "grammar": [
+    {"t":"不定式的权力边界（省略 to）","r":"一感(feel)二听(hear,listen)三让(make,let,have)四看(see,watch,notice,observe)半帮(help)。主动省to，被动还原to！","p":"He was seen to go out. (被动必须带to)"},
+    {"t":"manage to do vs try to do","r":"manage to do (设法做成了，结果成功)；try to do (努力去做，不一定成功)。","p":"They managed to survive against all odds."},
+    {"t":"turn out","r":"结果是，证明是。注意：这个短语 没有被动语态 ！","p":"It turned out that he was right."}
+  ],
+  "sentences": [
+    {"e":"Success requires us to have a strong resolution and face adversity bravely.","z":"成功需要我们有坚定的决心，勇敢地面对逆境。"},
+    {"e":"Never give up, because perseverance leads to ultimate survival.","z":"永远不要放弃，因为坚持不懈能带来最终的生存。"}
+  ],
+  "questions": [
+    {"q":"The little boy was seen ___ into the old house alone.","opts":["to go","go","gone","goes"],"ans":0,"source":"AI生成","rat":"see sb do 变为被动语态时，省略的 to 要还原，故 was seen to go。go、gone、goes 在被动结构中均不符。"},
+    {"q":"The thief was heard ___ down the back stairs in a hurry.","opts":["run","to run","running","ran"],"ans":1,"source":"AI生成","rat":"hear sb do 变被动时省略的 to 要还原，故 was heard to run。run、ran 不符被动；running 虽可表正在进行，但此处强调整个动作，to run 更准确，均不如 to run。"},
+    {"q":"The old teacher often makes us ___ the text aloud in the morning.","opts":["to read","reading","read","reads"],"ans":2,"source":"AI生成","rat":"make sb do sth（使役动词主动省 to），用原形 read。to read、reading、reads 均不符使役结构。"},
+    {"q":"Nothing could make the brave explorer ___ his dangerous plan.","opts":["to give up","giving up","gives up","give up"],"ans":3,"source":"AI生成","rat":"make sb do（使役动词主动省 to），用原形 give up。to give up、giving up、gives up 均不符使役结构。"},
+    {"q":"Against all odds, the explorers finally ___ to survive in the desert.","opts":["managed","tried","wanted","hoped"],"ans":0,"source":"AI生成","需复核":true,"rat":"由“finally...survive”知最终成功，manage to do 强调“设法做成”，选 managed。tried to do 仅表“努力”不一定成功；wanted/hoped 不含“做成”。【需复核】若命题侧重“努力过程”而非“结果”，tried 亦有可成立的解读，建议结合上下文确认。"},
+    {"q":"No matter how hard life is, never ___ your dream.","opts":["assign","abandon","endure","crush"],"ans":1,"source":"AI生成","rat":"abandon one's dream（放弃梦想）符合“永不放弃”。assign 分配；endure 忍受；crush 压碎，均不符。"},
+    {"q":"The brave soldiers had to ___ great hardship in the cold mountains.","opts":["abandon","assign","endure","crush"],"ans":2,"source":"AI生成","rat":"endure hardship（忍受艰难）符合“在寒冷山区忍受艰苦”。abandon 放弃；assign 分配；crush 压碎，均不符。"},
+    {"q":"With great ___, he kept training and finally reached the mountain top.","opts":["qualification","expedition","candidate","perseverance"],"ans":3,"source":"AI生成","rat":"perseverance（坚持不懈）符合“坚持训练终登顶”。qualification 资格；expedition 探险；candidate 候选人，均不符。"},
+    {"q":"He showed great ___ and refused to give in to the difficulties.","opts":["resolution","qualification","expedition","candidate"],"ans":0,"source":"AI生成","rat":"resolution（决心）符合“拒绝向困难屈服”。qualification 资格；expedition 探险；candidate 候选人，均不符。"},
+    {"q":"The team set off on a dangerous ___ to the South Pole.","opts":["resolution","expedition","qualification","candidate"],"ans":1,"source":"AI生成","rat":"an expedition（探险）符合“前往南极的危险探险”。resolution 决心；qualification 资格；candidate 候选人，均不符。"},
+    {"q":"Only those with the right ___ can apply for this difficult job.","opts":["resolutions","expeditions","qualifications","candidates"],"ans":2,"source":"AI生成","rat":"qualifications（资格）符合“只有具备相应资格者才能申请”。resolutions 决心；expeditions 探险；candidates 候选人，均不符。"},
+    {"q":"The teacher ___ each student a different part of the project.","opts":["endured","abandoned","crushed","assigned"],"ans":3,"source":"AI生成","rat":"assign sb sth（给某人分配某物）符合“给每个学生分配不同任务”。endure 忍受；abandon 放弃；crush 压碎，均不符。"},
+    {"q":"The heavy box almost ___ his fingers when it fell down.","opts":["crushed","endured","assigned","abandoned"],"ans":0,"source":"AI生成","rat":"crush（压碎/压伤）符合“重箱子掉下几乎压伤手指”。endure 忍受；assign 分配；abandon 放弃，均不符。"},
+    {"q":"Their ___ in the wild depended on finding clean water quickly.","opts":["resolution","survival","expedition","candidate"],"ans":1,"source":"AI生成","rat":"survival（生存）符合“野外生存取决于尽快找到水”。resolution 决心；expedition 探险；candidate 候选人，均不符。"},
+    {"q":"She is one of the strongest ___ for the position of team leader.","opts":["resolutions","expeditions","candidates","qualifications"],"ans":2,"source":"AI生成","rat":"candidates（候选人）符合“队长一职最有力的候选人之一”。resolutions 决心；expeditions 探险；qualifications 资格，均不符。"},
+    {"q":"When the bell rang, the passengers hurried to ___ the morning train.","opts":["endure","assign","crush","board"],"ans":3,"source":"AI生成","rat":"board 取“上（车/船/飞机）”的生义，board the train（上火车）。endure 忍受；assign 分配；crush 压碎，均不符。"},
+    {"q":"Despite many dangers, they ___ to reach the lost city at last.","opts":["managed","abandoned","assigned","crushed"],"ans":0,"source":"AI生成","rat":"manage to do 取“设法做到”的生义（熟义是“管理”），符合“历经危险终于到达失落之城”。abandon 放弃；assign 分配；crush 压碎，均不符。"},
+    {"q":"The explorers went through great ___ before they were finally rescued.","opts":["resolution","hardship","expedition","candidate"],"ans":1,"source":"AI生成","rat":"hardship（艰难/困苦）符合“探险者历经艰苦终获救”。resolution 决心；expedition 探险；candidate 候选人，均不符。"},
+    {"q":"Lost in the desert, the travellers felt cold, hungry and ___.","opts":["qualified","assigned","miserable","boarded"],"ans":2,"source":"AI生成","rat":"miserable（痛苦的/凄惨的）符合“迷失沙漠，又冷又饿又凄惨”。qualified 合格的；assigned 被分配的；boarded 登上的，均不符。"},
+    {"q":"The captain was seen ___ the last passenger off the sinking ship.","opts":["help","helping","helped","to help"],"ans":3,"source":"AI生成","rat":"see sb do 变被动时省略的 to 要还原，故 was seen to help。help、helped 不符被动；helping 虽可表进行，但强调完整动作时 to help 更准确，均不如 to help。"}
+  ]
+}

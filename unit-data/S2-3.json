@@ -1,0 +1,53 @@
+{
+  "title": "Food and Culture (食物与文化)",
+  "msg": "糖糖，美食不仅能解馋，还能涨知识！牢记“consist of”绝对无被动的霸道属性，别在这个坑里跌倒哦！",
+  "words": [
+    {"w":"cuisine","m":"n.烹饪/菜肴","d":"French cuisine","ex":"Chinese cuisine is famous worldwide for its rich variety of flavours.","exCn":"中国菜肴以其丰富多样的口味而闻名世界。"},
+    {"w":"consist","m":"v.由...组成","d":"consistent adj.","ex":"A balanced meal should consist of protein, vegetables, and whole grains.","exCn":"均衡的一餐应包含蛋白质、蔬菜和全谷物。"},
+    {"w":"elegant","m":"adj.高雅的","d":"elegance n.","ex":"The restaurant had an elegant interior with soft lighting and beautiful decor.","exCn":"这家餐厅装饰优雅，灯光柔和，布置精美。"},
+    {"w":"stuff","m":"v.塞满","d":"stuffed toy","ex":"She stuffed her bag with textbooks, notebooks, and snacks for the long trip.","exCn":"她把书包里塞满了课本、笔记本和长途旅行要吃的零食。"},
+    {"w":"exceptional","m":"adj.卓越的","d":"exception n.","ex":"The chef's exceptional skills earned him a three-star rating.","exCn":"这位厨师出色的厨艺为他赢得了三星评级。"},
+    {"w":"priority","m":"n.优先","d":"prior adj.","ex":"For most students, studying for exams is the top priority in their final year.","exCn":"对大多数学生来说，备考是最后一年的首要任务。"},
+    {"w":"minimum","m":"n.最小量","d":"maximum 反义","ex":"The restaurant requires a minimum order of two dishes per person.","exCn":"这家餐厅每人至少需要点两道菜。"},
+    {"w":"modest","m":"adj.谦虚的","d":"modesty n.","ex":"Despite his great success, he remained modest and never boasted about his achievements.","exCn":"尽管取得了巨大成功，他依然谦虚，从不炫耀自己的成就。"},
+    {"w":"trick","m":"n.诀窍","d":"play a trick on","ex":"The trick to making perfect dumplings is getting the right thickness of dough.","exCn":"包出完美饺子的诀窍是把面皮擀到合适的厚度。"},
+    {"w":"consume","m":"v.消耗/吃喝","d":"consumer n.","ex":"People in this city consume a huge amount of coffee every day.","exCn":"这座城市的人们每天消耗大量的咖啡。"}
+  ],
+  "l2": [
+    {"w":"slice","m":"熟义:薄片；生义:切成片(v.)"},
+    {"w":"stable","m":"熟义:马厩；生义:稳定的(adj.)"},
+    {"w":"association","m":"派生: associate (be associated with)"},
+    {"w":"consume","m":"生义:消耗/吃/喝"}
+  ],
+  "grammar": [
+    {"t":"consist of 的霸道属性","r":"意为“由...组成”。绝对没有被动语态！没有进行时！不能用 is consisted of。","p":"The team consists of ten members."},
+    {"t":"be associated with","r":"与……有关联；想到……。比 have a connection with 更地道。","p":"Fast food is often associated with obesity."},
+    {"t":"a minimum of","r":"至少。反义词 a maximum of。","p":"You need a minimum of 8 hours of sleep."}
+  ],
+  "sentences": [
+    {"e":"Traditional Chinese food is well-known for its exceptional taste and healthy ingredients.","z":"中国传统食物以卓越的口味和健康的食材闻名。"},
+    {"e":"Dumplings, which consist of meat and vegetables, are highly popular.","z":"由肉和蔬菜组成的饺子非常受欢迎。"}
+  ],
+  "questions": [
+    {"q":"Our research team ___ of ten experienced scientists.","opts":["consists","is consisted","is consisting","has been consisted"],"ans":0,"source":"AI生成","rat":"consist of 没有被动语态，也没有进行时，用一般现在时 consists。is consisted、is consisting、has been consisted 均违反该规则。"},
+    {"q":"This traditional dish ___ of rice, eggs and fresh vegetables.","opts":["is consisted","consists","is consisting","has been consisted"],"ans":1,"source":"AI生成","rat":"consist of 无被动、无进行，用一般现在时 consists。is consisted、is consisting、has been consisted 均违反“consist 无被动无进行”规则。"},
+    {"q":"In many people's minds, fast food is often ___ with health problems.","opts":["consisted","consumed","associated","stuffed"],"ans":2,"source":"AI生成","rat":"be associated with（与……有关联）符合语境。consist 不这样用；consume 消耗；stuff 塞满，均不符。"},
+    {"q":"The smell of this cake is closely ___ with my happy childhood.","opts":["consisted","consumed","sliced","associated"],"ans":3,"source":"AI生成","rat":"be associated with（与……联系在一起）符合“让我想起快乐的童年”。consist 组成；consume 消耗；slice 切片，均不符。"},
+    {"q":"Large air conditioners ___ a great amount of electricity in summer.","opts":["consume","consist","stuff","trick"],"ans":0,"source":"AI生成","rat":"consume（消耗）与 electricity 搭配。consist 组成；stuff 填塞；trick 欺骗，均不符。"},
+    {"q":"Doctors say you need ___ of eight hours' sleep every night.","opts":["a maximum","a minimum","a number","a couple"],"ans":1,"source":"AI生成","rat":"a minimum of（至少）符合“需要充足睡眠”的建议。a maximum of 是“至多”与建议相悖；a number of、a couple of 不表“最低限度”，均不符。"},
+    {"q":"To stay safe, drivers should keep their speed to ___ in foggy weather.","opts":["a maximum","a number","a minimum","a series"],"ans":2,"source":"AI生成","rat":"keep...to a minimum（把……降到最低）符合“雾天为安全降低车速”。a maximum 至多；a number、a series 不表“最低”，均不符。"},
+    {"q":"French ___ is famous all over the world for its delicate taste.","opts":["priority","minimum","trick","cuisine"],"ans":3,"source":"AI生成","rat":"French cuisine（法国菜肴）符合“以精致口味闻名”。priority 优先；minimum 最小量；trick 诀窍，均不符。"},
+    {"q":"She wore an ___ dress to the dinner and looked very graceful.","opts":["elegant","exceptional","modest","stable"],"ans":0,"source":"AI生成","rat":"an elegant dress（优雅的裙装）符合“显得很优雅”。exceptional 卓越的；modest 谦虚的；stable 稳定的，均不符。"},
+    {"q":"The chef ___ the green peppers with meat and cheese.","opts":["consumed","stuffed","sliced","tricked"],"ans":1,"source":"AI生成","rat":"stuff...with（把……塞满）符合“把青椒塞满肉和奶酪”。consume 消耗；slice 切片；trick 欺骗，均不符。"},
+    {"q":"Her cooking skill is truly ___; everyone praises her dishes.","opts":["modest","stable","exceptional","minimum"],"ans":2,"source":"AI生成","rat":"exceptional（卓越的）符合“厨艺出众，人人称赞”。modest 谦虚的；stable 稳定的；minimum 最小的，均不符。"},
+    {"q":"Health should always be our top ___ when choosing food.","opts":["cuisine","minimum","trick","priority"],"ans":3,"source":"AI生成","rat":"top priority（首要任务/重中之重）符合“选食物时健康最重要”。cuisine 菜肴；minimum 最小量；trick 诀窍，均不符。"},
+    {"q":"Though very famous, the cook remained ___ about his success.","opts":["modest","elegant","exceptional","stable"],"ans":0,"source":"AI生成","rat":"modest（谦虚的）符合“虽然出名却对成功很谦虚”。elegant 优雅的；exceptional 卓越的；stable 稳定的，均不符。"},
+    {"q":"There is a useful ___ to keep vegetables fresh for a longer time.","opts":["priority","trick","cuisine","minimum"],"ans":1,"source":"AI生成","rat":"a useful trick（有用的诀窍）符合“让蔬菜保鲜更久”。priority 优先；cuisine 菜肴；minimum 最小量，均不符。"},
+    {"q":"Please ___ the bread into thin pieces before putting on the cheese.","opts":["stuff","consume","slice","associate"],"ans":2,"source":"AI生成","rat":"slice 取“切成片”的生义（熟义是“薄片”），slice the bread（把面包切片）。stuff 塞满；consume 消耗；associate 联系，均不符。"},
+    {"q":"Prices of food have stayed ___ over the past few months.","opts":["elegant","exceptional","modest","stable"],"ans":3,"source":"AI生成","rat":"stable 取“稳定的”生义（熟义是“马厩”），stay stable（保持稳定）。elegant 优雅的；exceptional 卓越的；modest 谦虚的，均不符。"},
+    {"q":"Eating too much sugar is closely linked to the ___ of fizzy drinks.","opts":["consumption","consume","consumed","consuming"],"ans":0,"source":"AI生成","rat":"consumption（名词：消耗/食用）派生自 consume，the consumption of（……的消费量）。consume 动词；consumed 过去分词；consuming 分词，均不作此名词。"},
+    {"q":"There is a close ___ between healthy food and a long life.","opts":["associate","association","associated","associating"],"ans":1,"source":"AI生成","rat":"association（名词：关联）派生自 associate，a close association between（……之间的密切关联）。associate 动词；associated 过去分词；associating 分词，均不作此名词。"},
+    {"q":"This dish ___ mainly of fresh fish and a little salt.","opts":["is consisted","is consisting","consists","has consisted"],"ans":2,"source":"AI生成","rat":"consist of 无被动、无进行，用一般现在时 consists。is consisted、is consisting 违反规则；has consisted 完成时此处也不自然，均不符。"},
+    {"q":"Traditional Chinese food is well known for its ___ taste and healthy ingredients.","opts":["stable","minimum","slippery","exceptional"],"ans":3,"source":"AI生成","rat":"exceptional taste（卓越的口味）符合“中国传统食物以美味和健康食材著称”。stable 稳定的；minimum 最小的；slippery 滑的，均不符。"}
+  ]
+}

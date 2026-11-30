@@ -1,0 +1,53 @@
+{
+  "title": "Poems (诗歌)",
+  "msg": "糖糖，诗歌是语言的精华。这一单元我们要彻底搞定同位语从句和定语从句的区别，别让that的身份把你搞晕啦！",
+  "words": [
+    {"w":"convey","m":"v.传达","d":"convey emotions","ex":"A great poem can convey complex emotions that are hard to put into words.","exCn":"一首优秀的诗歌能够传达难以用言语表达的复杂情感。"},
+    {"w":"emotion","m":"n.情感","d":"emotional adj.","ex":"Music has a unique power to stir deep emotions in listeners.","exCn":"音乐拥有一种独特的力量，能在听众心中激起深沉的情感。"},
+    {"w":"rhyme","m":"v./n.押韵","d":"rhyme with","ex":"Children love poems that rhyme because they are easy to remember.","exCn":"孩子们喜欢押韵的诗歌，因为这类诗容易记忆。"},
+    {"w":"flexible","m":"adj.灵活的","d":"flexibility n.","ex":"A good writer should be flexible and willing to adapt their style.","exCn":"一位优秀的作家应该灵活变通，愿意调整自己的写作风格。"},
+    {"w":"concrete","m":"adj.具体的","d":"abstract 反义","ex":"Give concrete examples to support your argument rather than vague statements.","exCn":"用具体的例子来支撑你的论点，而不是模糊的陈述。"},
+    {"w":"repetition","m":"n.重复","d":"repeat v.","ex":"The repetition of key phrases in a speech can make your message more powerful.","exCn":"在演讲中重复关键短语可以使你的信息更有力量。"},
+    {"w":"format","m":"n.格式","d":"form n.","ex":"Always check the required format before you submit a written assignment.","exCn":"提交书面作业之前，务必检查所要求的格式。"},
+    {"w":"rhythmic","m":"adj.有节奏的","d":"rhythm n.","ex":"The rhythmic beat of the drum gave the poem a musical quality.","exCn":"鼓声有节奏的节拍赋予了这首诗音乐般的韵律感。"},
+    {"w":"minimum","m":"n.最小量","d":"maximum 反义","ex":"The essay requires a minimum of 250 words to receive a passing score.","exCn":"这篇作文至少需要250个单词才能及格。"},
+    {"w":"translate","m":"v.翻译","d":"translation n.","ex":"It is often difficult to translate poetry because so much depends on sound and rhythm.","exCn":"翻译诗歌往往很困难，因为很多东西依赖于声音和节奏。"}
+  ],
+  "l2": [
+    {"w":"pattern","m":"熟义:图案；生义:模式/格律"},
+    {"w":"verse","m":"生义:诗节/韵文"},
+    {"w":"transform","m":"生义:彻底改变/使改观"},
+    {"w":"reproduce","m":"生义:复制/再现"}
+  ],
+  "grammar": [
+    {"t":"同位语从句 vs 定语从句终极辨析","r":"同位语从句解释名词内容，that 不干活；定语从句修饰名词，that 要在从句中充当主语或宾语。","p":"The idea that we should read more poems is wonderful. (同位)"},
+    {"t":"convey vs express","r":"convey 侧重于将抽象的信息、感情“传达”给受众；express 侧重于表达出来。","p":"The poem conveys deep emotions."},
+    {"t":"by no means 倒装","r":"决不。放在句首时，主句要部分倒装。","p":"By no means is writing a poem easy."}
+  ],
+  "sentences": [
+    {"e":"I am writing to share a beautiful poem, which conveys deep emotions.","z":"我写信是为了分享一首美丽的诗，它传达了深深的情感。"},
+    {"e":"Poetry is a unique format of literature that touches our hearts.","z":"诗歌是一种触动我们心灵的独特的文学形式。"}
+  ],
+  "questions": [
+    {"q":"The idea ___ we should protect traditional poetry is widely accepted.","opts":["that","which","what","where"],"ans":0,"source":"AI生成","rat":"idea 后的同位语从句用 that 引导，且 that 不作成分。which、what 需作成分；where 表地点，均不符。"},
+    {"q":"The fact ___ poetry can touch our hearts is known to everyone.","opts":["which","that","what","how"],"ans":1,"source":"AI生成","rat":"fact 后的同位语从句用 that 引导，不作成分。which、what 需作成分；how 表方式，均不符。"},
+    {"q":"Poetry is a special form of literature ___ touches people's hearts deeply.","opts":["what","it","that","where"],"ans":2,"source":"AI生成","rat":"定语从句中关系词作主语，先行词为物，用 that（或 which）。what、it 不引导定语从句；where 作状语，均不符。"},
+    {"q":"This is the poem ___ the poet wrote for his beloved hometown.","opts":["what","where","when","that"],"ans":3,"source":"AI生成","rat":"定语从句中关系词作 wrote 的宾语，先行词为物，用 that（或 which）。what 不引导定从；where、when 作状语，均不符。"},
+    {"q":"By no means ___ easy to write a poem that truly moves readers.","opts":["is it","it is","it was","does it"],"ans":0,"source":"AI生成","rat":"否定词组 By no means 置于句首，主句部分倒装，故 is it。it is、it was 未倒装；does it 助动词搭配不当，均不符。"},
+    {"q":"Not only ___ beautiful language, but it also expresses deep feelings.","opts":["the poem has","does the poem have","has the poem","the poem does have"],"ans":1,"source":"AI生成","rat":"Not only 置于句首，主句部分倒装，需借助助动词，故 does the poem have。the poem has、the poem does have 未倒装；has the poem 倒装但缺少助动词逻辑（实义动词 have 此处用 does 倒装更规范），均不如 B。"},
+    {"q":"The short poem vividly ___ the poet's deep love for his homeland.","opts":["translates","rhymes","conveys","repeats"],"ans":2,"source":"AI生成","rat":"convey（传达情感）符合“生动传达诗人对故乡的爱”。translate 翻译；rhyme 押韵；repeat 重复，均不符。"},
+    {"q":"Good poems can ___ deep emotions in just a few simple words.","opts":["rhyme","translate","repeat","convey"],"ans":3,"source":"AI生成","rat":"convey emotions（传达情感）符合“用简单文字传达深情”。rhyme 押韵；translate 翻译；repeat 重复，均不符。"},
+    {"q":"In this poem, the last word of each line ___ with the next one.","opts":["rhymes","conveys","translates","repeats"],"ans":0,"source":"AI生成","rat":"rhyme with（与……押韵）符合“每行最后一个词押韵”。convey 传达；translate 翻译；repeat 重复，均不符。"},
+    {"q":"Chinese poetry is often very hard to ___ into other languages.","opts":["convey","translate","rhyme","repeat"],"ans":1,"source":"AI生成","rat":"translate...into（翻译成）符合“中文诗很难译成别的语言”。convey 传达；rhyme 押韵；repeat 重复，均不符。"},
+    {"q":"Poetry allows us to express our feelings in a ___ and creative way.","opts":["concrete","rhythmic","flexible","minimum"],"ans":2,"source":"AI生成","rat":"a flexible way（灵活的方式）符合“以灵活而有创意的方式表达情感”。concrete 具体的；rhythmic 有节奏的；minimum 最小的，均不如 flexible 贴切。"},
+    {"q":"Unlike abstract ideas, this poem uses very ___ images like rivers and hills.","opts":["flexible","rhythmic","minimum","concrete"],"ans":3,"source":"AI生成","rat":"concrete images（具体的意象）与 abstract（抽象）相对，符合“河流和山丘等具体意象”。flexible 灵活的；rhythmic 有节奏的；minimum 最小的，均不符。"},
+    {"q":"The clever use of ___ makes the poem easy to remember and recite.","opts":["repetition","format","minimum","reputation"],"ans":0,"source":"AI生成","rat":"repetition（重复）符合“巧妙的重复让诗易记易诵”。format 格式；minimum 最小量；reputation 名誉，均不符。"},
+    {"q":"This kind of poem follows a fixed ___ of five words in each line.","opts":["repetition","format","minimum","reputation"],"ans":1,"source":"AI生成","rat":"a fixed format（固定的格式）符合“每行五个字的固定格式”。repetition 重复；minimum 最小量；reputation 名誉，均不符。"},
+    {"q":"The drums gave the song a strong and lively ___ beat.","opts":["flexible","concrete","rhythmic","minimum"],"ans":2,"source":"AI生成","rat":"a rhythmic beat（有节奏的节拍）符合“鼓声给歌曲强烈而活泼的节奏”。flexible 灵活的；concrete 具体的；minimum 最小的，均不符。"},
+    {"q":"A good poem can express rich meaning with a ___ of words.","opts":["maximum","format","repetition","minimum"],"ans":3,"source":"AI生成","rat":"with a minimum of words（用最少的字）符合“好诗以最少的字表达丰富含义”。maximum 至多；format 格式；repetition 重复，均不符。"},
+    {"q":"Each ___ of this long poem describes a different season of the year.","opts":["verse","format","minimum","reputation"],"ans":0,"source":"AI生成","rat":"verse 取“诗节/韵文”的生义，each verse（每一诗节）。format 格式；minimum 最小量；reputation 名誉，均不符。"},
+    {"q":"Repeated lines form a clear ___ that runs through the whole poem.","opts":["format","pattern","minimum","reputation"],"ans":1,"source":"AI生成","rat":"pattern 取“模式/格律”的生义（熟义是“图案”），a clear pattern（清晰的格律）。format 格式（语义近但 pattern 更指贯穿全诗的规律）；minimum 最小；reputation 名誉，均不符。"},
+    {"q":"A skilled poet can ___ ordinary words into beautiful lines.","opts":["rhyme","repeat","transform","translate"],"ans":2,"source":"AI生成","rat":"transform 取“彻底改变/使改观”的生义，transform...into（把……变成）。rhyme 押韵；repeat 重复；translate 翻译，均不符。"},
+    {"q":"Never before ___ such a moving poem about ordinary people's lives.","opts":["I have read","I read","read I","have I read"],"ans":3,"source":"AI生成","rat":"否定副词 Never before 置于句首，主句部分倒装，故 have I read。I have read、I read 未倒装；read I 完全倒装不符。"}
+  ]
+}

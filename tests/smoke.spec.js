@@ -9,9 +9,10 @@ const reviewUnit = require('../unit-data/S4-5.json');
 
 let server;
 let origin;
+const unavailable = new Set();
 
 test.beforeAll(async () => {
-  server = createSiteServer();
+  server = createSiteServer(path => unavailable.has(path));
   server.listen(0, '127.0.0.1');
   await once(server, 'listening');
   origin = 'http://127.0.0.1:' + server.address().port;
@@ -22,6 +23,8 @@ test.afterAll(async () => {
     await new Promise((resolve) => server.close(resolve));
   }
 });
+
+test.afterEach(() => unavailable.clear());
 
 test('homepage login opens Today’s Tasks without console or CSP errors', async ({ page, context }) => {
   const errors = [];
@@ -110,7 +113,7 @@ test('unopened units, cross-unit review and original mistake options work offlin
   await expect.poll(() => page.evaluate(() => Boolean(navigator.serviceWorker.controller))).toBe(true);
   const cachedUnits = await page.evaluate(async () => {
     const all = await Promise.all((await caches.keys()).map(async key => (await caches.open(key)).keys()));
-    return all.flat().map(request => new URL(request.url).pathname).filter(path => path.startsWith('/unit-data/'));
+    return all.flat().map(request => new URL(request.url).pathname).filter(path => path.startsWith('/unit-data/') && !path.endsWith('/index.json'));
   });
   expect(cachedUnits.sort()).toEqual(unitKeys.map(key => '/unit-data/' + key + '.json').sort());
 
@@ -138,5 +141,28 @@ test('unopened units, cross-unit review and original mistake options work offlin
   await expect(page.locator('main')).toContainText('1 / 20');
   await expect(page.locator('main').getByText('AI生成', { exact: true })).toBeVisible();
   await sidebar.getByRole('button', { name: '核心笔记', exact: true }).click();
+  await expect(page.getByText(thirdUnit.msg, { exact: true })).toBeVisible();
+});
+
+test('an online navigation repairs a missed precache before the unopened unit is used offline', async ({ page, context }) => {
+  const unitPath = '/unit-data/B1-3.json';
+  const cached = () => page.evaluate(async path => Boolean(await caches.match(path)), unitPath);
+  unavailable.add(unitPath);
+
+  await page.goto(origin);
+  await expect.poll(() => page.evaluate(() => Boolean(navigator.serviceWorker.controller))).toBe(true);
+  expect(await cached()).toBe(false);
+
+  unavailable.delete(unitPath);
+  await page.reload();
+  await expect.poll(cached).toBe(true);
+
+  await context.setOffline(true);
+  await page.reload();
+  await page.getByPlaceholder('请输入密码').fill('9999');
+  await page.getByRole('button', { name: '进入学习' }).click();
+  const sidebar = page.locator('aside');
+  await sidebar.getByRole('button', { name: '核心笔记', exact: true }).click();
+  await sidebar.getByRole('combobox').nth(1).selectOption('3');
   await expect(page.getByText(thirdUnit.msg, { exact: true })).toBeVisible();
 });

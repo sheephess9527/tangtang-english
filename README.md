@@ -59,7 +59,7 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 | `manifest.json` | PWA 清单（名称、图标、`display: standalone`、主题色 `#6366f1`）。 |
 | `apple-touch-icon.png` (180²) | iOS 主屏幕图标。 |
 | `icon-192.png` / `icon-512.png` | PWA / Android 图标（`purpose: any maskable`）。 |
-| `sw.js` | **Service Worker**：安装时先预缓存页面、图标及本地 JS/CSS，再分批预缓存单元 JSON；单元数据缓存优先，未命中时联网并回填。其他本站资源网络优先，失败回退缓存；导航约 3 秒后也可回退到该网址的缓存或首页缓存，无缓存则继续等网络。保留有道音频和统计信标脚本直通；HTML 预缓存保留 `cache: 'reload'` 和 `Accept: text/html`。 |
+| `sw.js` | **Service Worker**：安装时先预缓存页面、图标及本地 JS/CSS，再分批预缓存单元 JSON；后续在线导航成功时在后台只补下载缺失的单元。单元数据缓存优先，未命中时联网并回填。其他本站资源网络优先，失败回退缓存；导航约 3 秒后也可回退到该网址的缓存或首页缓存，无缓存则继续等网络。保留有道音频和统计信标脚本直通；HTML 预缓存保留 `cache: 'reload'` 和 `Accept: text/html`。 |
 | `_headers` | Cloudflare 静态资源安全响应头：脚本和连接默认仅允许本站，另外只放行 Cloudflare Web Analytics（`script-src https://static.cloudflareinsights.com`、`connect-src https://cloudflareinsights.com`）；保留必要内联脚本/样式及有道音频，不允许动态代码求值。 |
 | `wrangler.jsonc` | Cloudflare 部署配置（`name: tangtang-english`，静态资源目录 `.`）。 |
 | `README.md` | 本交接文档。 |

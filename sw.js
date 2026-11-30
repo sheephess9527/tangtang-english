@@ -1,5 +1,5 @@
 // 糖糖提分通 Service Worker：离线可用 + 本地资源缓存
-const CACHE = 'tt-cache-v4-unit-data';
+const CACHE = 'tt-cache-v5-unit-data';
 const NAVIGATION_TIMEOUT = 3000;
 const UNIT_INDEX = '/unit-data/index.json';
 const UNIT_FILE = /^\/unit-data\/[BS][1-4]-[1-5]\.json$/;
@@ -22,13 +22,35 @@ const precacheRequest = (u) => new Request(u, {
     headers: (u === '/' || u.endsWith('.html')) ? { Accept: 'text/html' } : {},
 });
 
-async function precacheUnits(cache) {
-    const response = await fetch(precacheRequest(UNIT_INDEX));
-    if (!response.ok) return;
-    const files = (await response.json()).map(key => '/unit-data/' + key + '.json').filter(path => UNIT_FILE.test(path));
-    for (let i = 0; i < files.length; i += 5) {
-        await Promise.allSettled(files.slice(i, i + 5).map(path => cache.add(precacheRequest(path))));
+let unitFill;
+function precacheUnits(cache) {
+    if (!unitFill) {
+        unitFill = fillMissingUnits(cache).finally(() => { unitFill = null; });
     }
+    return unitFill;
+}
+
+async function fillMissingUnits(cache) {
+    const cachedIndex = await cache.match(UNIT_INDEX);
+    const response = cachedIndex || await fetch(precacheRequest(UNIT_INDEX));
+    if (!response.ok) return;
+    const keys = await response.clone().json();
+    if (!Array.isArray(keys)) return;
+    if (!cachedIndex) await cache.put(UNIT_INDEX, response);
+    const cached = new Set((await cache.keys()).map(request => new URL(request.url).pathname));
+    const missing = keys.map(key => '/unit-data/' + key + '.json')
+        .filter(path => UNIT_FILE.test(path) && !cached.has(path));
+    for (let i = 0; i < missing.length; i += 5) {
+        await Promise.allSettled(missing.slice(i, i + 5).map(path => fetchUnit(cache, precacheRequest(path))));
+    }
+}
+
+async function fetchUnit(cache, request) {
+    const response = await fetch(request);
+    if (response.ok && response.headers.get('Content-Type')?.includes('application/json')) {
+        await cache.put(request, response.clone()).catch(() => {});
+    }
+    return response;
 }
 
 self.addEventListener('install', (event) => {
@@ -75,7 +97,10 @@ self.addEventListener('fetch', (event) => {
         event.waitUntil(network.then((res) => {
             if (!res.ok) return;
             const copy = res.clone();
-            return caches.open(CACHE).then((cache) => cache.put(req, copy));
+            return caches.open(CACHE).then((cache) => Promise.allSettled([
+                cache.put(req, copy),
+                precacheUnits(cache),
+            ]));
         }).catch(() => {}));
 
         const fallback = async () => {
@@ -99,11 +124,7 @@ self.addEventListener('fetch', (event) => {
             const cache = await caches.open(CACHE);
             const hit = await cache.match(req);
             if (hit) return hit;
-            const response = await fetch(req);
-            if (response.ok && response.headers.get('Content-Type')?.includes('application/json')) {
-                await cache.put(req, response.clone()).catch(() => {});
-            }
-            return response;
+            return fetchUnit(cache, req);
         })());
     } else {
         // 本站其他资源：网络优先（保证更新及时），失败回退缓存

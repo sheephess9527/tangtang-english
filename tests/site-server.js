@@ -11,6 +11,10 @@ const assets = {
   '/apple-touch-icon.png': 'image/png',
   '/icon-192.png': 'image/png',
   '/icon-512.png': 'image/png',
+  '/icon-maskable-192.png': 'image/png',
+  '/icon-maskable-512.png': 'image/png',
+  '/screenshot-mobile.webp': 'image/webp',
+  '/screenshot-desktop.webp': 'image/webp',
 };
 
 function createSiteServer() {

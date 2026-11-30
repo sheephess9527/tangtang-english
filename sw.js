@@ -1,5 +1,5 @@
 // 糖糖提分通 Service Worker：离线可用 + 本地资源缓存
-const CACHE = 'tt-cache-v3-nav-timeout';
+const CACHE = 'tt-cache-v4-pwa-icons';
 const NAVIGATION_TIMEOUT = 3000;
 
 // 预缓存清单：页面 + 图标 + 预编译脚本和样式
@@ -12,6 +12,8 @@ const PRECACHE = [
     '/apple-touch-icon.png',
     '/icon-192.png',
     '/icon-512.png',
+    '/icon-maskable-192.png',
+    '/icon-maskable-512.png',
 ];
 // 预缓存绕过并刷新 HTTP 缓存，页面按导航的 Accept 取：Cloudflare 只给 Accept 含 text/html 的请求注入统计信标，
 // 两种响应 ETag 相同，默认 Accept 的预缓存请求会把 HTTP 缓存里的首页换成无信标版本，之后刷新 304 也拿不到信标

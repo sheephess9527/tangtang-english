@@ -18,6 +18,34 @@ test.afterAll(async () => {
   }
 });
 
+test('PWA manifest declares a stable identity and serves install images', async ({ request }) => {
+  const response = await request.get(origin + '/manifest.json');
+  expect(response.status()).toBe(200);
+  expect(response.headers()['content-type']).toBe('application/manifest+json');
+  const manifest = await response.json();
+
+  expect(manifest.id).toBe('/');
+  expect(manifest.start_url).toBe('/');
+  expect(manifest.icons.map(({ purpose, sizes }) => purpose + ' ' + sizes).sort()).toEqual([
+    'any 192x192', 'any 512x512', 'maskable 192x192', 'maskable 512x512',
+  ]);
+  expect(new Set(manifest.icons.map(({ src }) => src)).size).toBe(manifest.icons.length);
+  expect(manifest.screenshots.map(({ form_factor }) => form_factor).sort()).toEqual(['narrow', 'wide']);
+  for (const screenshot of manifest.screenshots) {
+    expect(screenshot.label.trim()).not.toBe('');
+  }
+
+  const start = await request.get(new URL(manifest.start_url, response.url()).href);
+  expect(start.status()).toBe(200);
+  for (const { src, type } of [...manifest.icons, ...manifest.screenshots]) {
+    const url = new URL(src, response.url());
+    expect(url.origin).toBe(origin);
+    const asset = await request.get(url.href, { maxRedirects: 0 });
+    expect(asset.status(), src).toBe(200);
+    expect(asset.headers()['content-type'], src).toBe(type);
+  }
+});
+
 test('homepage login opens Today’s Tasks without console or CSP errors', async ({ page, context }) => {
   const errors = [];
   page.on('console', (message) => {

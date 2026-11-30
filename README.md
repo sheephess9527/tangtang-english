@@ -134,7 +134,7 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 
 ### 🛡️ 学习进度防丢失（2026-11-30）
 - **持久化存储**：`App` 挂载时调用 `requestPersistentStorage()`，若浏览器支持 `navigator.storage.persist()` 则申请持久化（已持久化则跳过），使空间紧张时浏览器不会自动清掉本站数据；不支持或被拒绝时静默跳过，不影响使用。
-- **写入失败提示**：`useLocalStorage` 返回第三个值 `storageError`（`null` 或 `{kind:'quota'|'denied', at}`）。`setItem` 抛错时不再静默吞掉，页面顶部显示红色提示条（空间已满 / 无痕或隐私模式两种中文文案），带「立即导出备份」和「知道了」。提示不阻断学习；点「知道了」后本轮不再弹，直到某次写入成功、之后再失败才重新出现。
+- **写入失败提示**：`useLocalStorage` 返回第三个值 `storageError`（`null` 或 `{kind:'quota'|'denied', at}`）。`setItem` 抛错时不再静默吞掉，页面底部（导航上方）固定浮出红色提示条（空间已满 / 无痕或隐私模式两种中文文案），带「立即导出备份」和「知道了」。提示不阻断学习；点「知道了」后本轮不再弹，直到某次写入成功、之后再失败才重新出现。
 - **定期备份提醒**：设备级 key **`tt_backup_meta_v1`** = `{lastExportAt, snoozedAt}`（不进导出文件）。只要本设备有任一用户的打卡记录，且距上次导出或上次「7 天后再提醒」满 7 天，今日任务页顶部出现琥珀色提醒卡，可一键导出（复用 `exportUserData`，导出后记录 `lastExportAt`）或延后 7 天。
 
 ### ⚠️ `useLocalStorage` 的闭包陷阱（已修，别改回去）
@@ -250,7 +250,7 @@ git add src/app.jsx app.js tailwind.css README.md CLAUDE.md
 
 ## 15. 更新日志
 
-- **2026-11-30 · 学习进度防丢失**：学习数据只在浏览器 `localStorage` 里，此前写入失败被静默吞掉，用户不知道进度没存上。现在：①启动时安全调用 `navigator.storage.persist()` 申请持久化存储；②`useLocalStorage` 写入失败时页面顶部显示非阻断中文提示条（区分空间已满 / 无痕或隐私模式），可立即导出备份；③今日任务页在有学习记录且满 7 天未导出/未延后时提醒导出备份，可「7 天后再提醒」，状态存设备级 `tt_backup_meta_v1`。验证：`npm run build`；Playwright + Chromium 手机/桌面视口检查 `persist` 被调用、无数据不提醒、有数据提醒、延后与刷新后隐藏、8 天后重现、导出下载并隐藏；把 `Storage.prototype.setItem` 改成抛 `QuotaExceededError` / `SecurityError` 并删除 `navigator.storage` 后，提示条与文案正确、导出仍可下载、「知道了」可关闭、应用无报错照常使用。
+- **2026-11-30 · 学习进度防丢失**：学习数据只在浏览器 `localStorage` 里，此前写入失败被静默吞掉，用户不知道进度没存上。现在：①启动时安全调用 `navigator.storage.persist()` 申请持久化存储；②`useLocalStorage` 写入失败时在底部导航上方固定浮出非阻断中文提示条（区分空间已满 / 无痕或隐私模式），可立即导出备份；③今日任务页在有学习记录且满 7 天未导出/未延后时提醒导出备份，可「7 天后再提醒」，状态存设备级 `tt_backup_meta_v1`。验证：`npm run build`；Playwright + Chromium 手机/桌面视口检查 `persist` 被调用、无数据不提醒、有数据提醒、延后与刷新后隐藏、8 天后重现、导出下载并隐藏；把 `Storage.prototype.setItem` 改成抛 `QuotaExceededError` / `SecurityError` 并删除 `navigator.storage` 后，提示条与文案正确、导出仍可下载、「知道了」可关闭、应用无报错照常使用。
 
 - **2026-11-23 · 搜索摘要与分享卡片**：首页增加中文描述、规范网址 `https://www.tangguo.us/`、Open Graph 与 Twitter 大图卡片。两种卡片共用本站的 `og-image.jpg`，无需调整 CSP、SW 预缓存或静态资源排除规则。预览环境验证时直接检查预览站的 `/og-image.jpg`；元数据仍指向正式域名。
 

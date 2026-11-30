@@ -14625,8 +14625,10 @@ Which option best expresses its meaning?`,
                                     )}
                                 </div>
 
+                                <main className="pb-28 lg:pb-10"><div key={tab} className="page-enter">{renderMainContent()}</div></main>
+                                {/* 写入失败提示：固定浮在底部导航上方，滚到页面任何位置都能看到 */}
                                 {storageError && !storageWarnHidden && (
-                                    <div className="mb-4 p-4 rounded-2xl bg-rose-50 border border-rose-200 shadow-sm" role="alert">
+                                    <div className="fixed bottom-24 lg:bottom-8 left-1/2 -translate-x-1/2 z-[75] w-[92vw] md:max-w-md p-4 rounded-2xl bg-rose-50 border border-rose-200 shadow-xl" role="alert">
                                         <p className="text-[13px] font-bold text-rose-700">⚠️ 学习记录没能保存到本设备</p>
                                         <p className="text-[12px] text-rose-700/80 font-medium mt-1 leading-relaxed">
                                             {storageError.kind === 'quota'
@@ -14639,7 +14641,6 @@ Which option best expresses its meaning?`,
                                         </div>
                                     </div>
                                 )}
-                                <main className="pb-28 lg:pb-10"><div key={tab} className="page-enter">{renderMainContent()}</div></main>
                                 {audioTip && (
                                     <div onClick={() => setAudioTip(null)} className="fixed bottom-24 lg:bottom-8 left-1/2 -translate-x-1/2 z-[70] px-4 py-3 rounded-2xl bg-slate-900/95 text-white text-[12px] font-bold shadow-xl max-w-[90vw] md:max-w-md leading-relaxed cursor-pointer">
                                         🔇 {audioTip}

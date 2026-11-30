@@ -134,7 +134,7 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 
 ### 🛡️ 学习进度防丢失（2026-11-30）
 - **持久化存储**：`App` 挂载时调用 `requestPersistentStorage()`，若浏览器支持 `navigator.storage.persist()` 则申请持久化（已持久化则跳过），使空间紧张时浏览器不会自动清掉本站数据；不支持或被拒绝时静默跳过，不影响使用。
-- **写入失败提示**：`useLocalStorage` 返回第三个值 `storageError`（`null` 或 `{kind:'quota'|'denied', at}`）。`setItem` 抛错时不再静默吞掉，页面底部（导航上方）固定浮出红色提示条（空间已满 / 无痕或隐私模式两种中文文案），带「立即导出备份」和「知道了」。提示不阻断学习；点「知道了」后本轮不再弹，直到某次写入成功、之后再失败才重新出现。
+- **写入失败提示**：`useLocalStorage` 返回第三个值 `storageError`（`null` 或 `{kind:'quota'|'denied', at}`）。`setItem` 抛错时不再静默吞掉，页面底部（导航上方）固定浮出红色提示条（显示期间 `<main>` 底部留白加大，最后的按钮仍可滚到浮条上方点击）（空间已满 / 无痕或隐私模式两种中文文案），带「立即导出备份」和「知道了」。提示不阻断学习；点「知道了」后本轮不再弹，直到某次写入成功、之后再失败才重新出现。
 - **定期备份提醒**：设备级 key **`tt_backup_meta_v1`** = `{lastExportAt, snoozedAt}`（不进导出文件）。只要本设备有任一用户的打卡记录，且距上次导出或上次「7 天后再提醒」满 7 天，今日任务页顶部出现琥珀色提醒卡，可一键导出（复用 `exportUserData`，导出后记录 `lastExportAt`）或延后 7 天。
 
 ### ⚠️ `useLocalStorage` 的闭包陷阱（已修，别改回去）

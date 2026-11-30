@@ -14625,7 +14625,7 @@ Which option best expresses its meaning?`,
                                     )}
                                 </div>
 
-                                <main className="pb-28 lg:pb-10"><div key={tab} className="page-enter">{renderMainContent()}</div></main>
+                                <main className={storageError && !storageWarnHidden ? 'pb-72 lg:pb-52' : 'pb-28 lg:pb-10'}><div key={tab} className="page-enter">{renderMainContent()}</div></main>
                                 {/* 写入失败提示：固定浮在底部导航上方，滚到页面任何位置都能看到 */}
                                 {storageError && !storageWarnHidden && (
                                     <div className="fixed bottom-24 lg:bottom-8 left-1/2 -translate-x-1/2 z-[75] w-[92vw] md:max-w-md p-4 rounded-2xl bg-rose-50 border border-rose-200 shadow-xl" role="alert">

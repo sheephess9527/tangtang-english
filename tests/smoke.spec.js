@@ -166,3 +166,55 @@ test('an online navigation repairs a missed precache before the unopened unit is
   await sidebar.getByRole('combobox').nth(1).selectOption('3');
   await expect(page.getByText(thirdUnit.msg, { exact: true })).toBeVisible();
 });
+
+test('missing optional units do not block core learning or locally saved mistakes offline', async ({ page, context }) => {
+  unavailable.add('/unit-data/S4-5.json');
+  unavailable.add('/unit-data/B1-3.json');
+  const word = reviewUnit.words.find(item => item.ex).w;
+  const activeQuestion = reviewUnit.questions[0];
+  const clearedQuestion = thirdUnit.questions[0];
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.addInitScript(({ word, activeQuestion, clearedQuestion }) => {
+    const mistake = (id, unitKey, question, cleared) => ({
+      id, unitKey, cleared, q: question.q, rat: question.rat,
+      correctOpt: question.opts[question.ans], wrongOpt: question.opts[(question.ans + 1) % 4],
+    });
+    localStorage.setItem('tt_all_users_v2', JSON.stringify({
+      baba: {
+        vocab: { ['S4-5::' + word]: { box: 1, seen: 1, due: 1 } },
+        mistakes: [
+          mistake(1, 'S4-5', activeQuestion, false),
+          mistake(2, 'B1-3', clearedQuestion, true),
+        ],
+      },
+    }));
+  }, { word, activeQuestion, clearedQuestion });
+
+  await page.goto(origin);
+  await expect.poll(() => page.evaluate(() => Boolean(navigator.serviceWorker.controller))).toBe(true);
+  await context.setOffline(true);
+  await page.reload();
+  await page.getByPlaceholder('请输入密码').fill('9999');
+  await page.getByRole('button', { name: '进入学习' }).click();
+  await expect(page.getByRole('heading', { name: '今天的自适应学习路线' })).toBeVisible();
+
+  const sidebar = page.locator('aside');
+  const main = page.locator('main');
+  await sidebar.getByRole('button', { name: '核心笔记', exact: true }).click();
+  await expect(main.getByText(firstUnit.msg, { exact: true })).toBeVisible();
+  await sidebar.getByRole('button', { name: '单词闯关', exact: true }).click();
+  await expect(main.getByText('记忆等级', { exact: true })).toBeVisible();
+
+  await sidebar.getByRole('button', { name: '进度', exact: true }).click();
+  await expect(main.getByRole('heading', { name: '学习进度' })).toBeVisible();
+  await sidebar.getByRole('button', { name: '错题库', exact: true }).click();
+  await expect(main.getByRole('heading', { name: '错题库' })).toBeVisible();
+  await expect(main.getByText(clearedQuestion.q, { exact: true })).toBeVisible();
+  await sidebar.getByRole('combobox').nth(1).selectOption('3');
+  await main.getByRole('button', { name: /练到期错题/ }).click();
+  await expect(main.getByText(activeQuestion.q, { exact: true })).toBeVisible();
+  await expect(main.getByRole('button', { name: activeQuestion.opts[activeQuestion.ans], exact: true })).toBeVisible();
+  await expect(main.getByRole('alert')).toHaveCount(0);
+  expect(errors).toEqual([]);
+});

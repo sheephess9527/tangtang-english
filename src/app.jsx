@@ -11381,6 +11381,21 @@ Which option best expresses its meaning?`,
             return ready ? null : <UnitLoadNotice retry={failed ? () => retry(n => n + 1) : null} />;
         };
 
+        const useOptionalUnits = (units, tab) => {
+            const request = unitKeys.filter(key => units.has(key)).join(',');
+            const [, renderLoadedUnit] = useState(0);
+            useEffect(() => {
+                if (!request) return;
+                let active = true;
+                request.split(',').filter(key => !getUnitData(key)).forEach(key => {
+                    loadUnits([key]).then(() => {
+                        if (active) renderLoadedUnit(n => n + 1);
+                    }, () => {});
+                });
+                return () => { active = false; };
+            }, [request, tab]);
+        };
+
         const useUnitAction = (scope) => {
             const current = useRef(null);
             const [notice, setNotice] = useState(null);
@@ -11388,7 +11403,7 @@ Which option best expresses its meaning?`,
                 setNotice(null);
                 return () => { current.current = null; };
             }, [scope]);
-            const run = (keys, action) => {
+            const run = (keys, action, fallback) => {
                 const required = [...new Set(keys.map(resolveUnitKey))];
                 const token = {};
                 current.current = token;
@@ -11403,7 +11418,13 @@ Which option best expresses its meaning?`,
                     setNotice(null);
                     action();
                 }, () => {
-                    if (current.current === token) setNotice(<UnitLoadNotice retry={() => run(keys, action)} />);
+                    if (current.current !== token) return;
+                    if (fallback) {
+                        setNotice(null);
+                        fallback();
+                    } else {
+                        setNotice(<UnitLoadNotice retry={() => run(keys, action)} />);
+                    }
                 });
             };
             return [run, notice];
@@ -11990,7 +12011,7 @@ Which option best expresses its meaning?`,
 
             const startDueMistakePractice = () => {
                 if (dueMistakes.length === 0) return;
-                withUnitData(dueMistakes.map(m => m.unitKey), () => launchMistakeQuiz(shuffle(buildMistakeQuiz(dueMistakes))));
+                startMistakeQuiz(dueMistakes);
             };
 
             // ── 弱点诊断：综合错题/语法填空/练习正确率，找出最薄弱的单元（今日任务和进度页共用）──
@@ -12145,7 +12166,7 @@ Which option best expresses its meaning?`,
                         if (point.data.z) lines.push(`     中文：${point.data.z}`);
                     } else if (point.kind === 'unit') {
                         const ud = getUnitData(point.unitKey);
-                        lines.push(`   ◆ 单元：${ud.title || point.unitKey}${(ud.grammar || []).length ? `，本单元考点：${ud.grammar.map(g => g.t).join('、')}` : ''}`);
+                        lines.push(`   ◆ 单元：${ud?.title || point.unitKey}${ud?.grammar.length ? `，本单元考点：${ud.grammar.map(g => g.t).join('、')}` : ''}`);
                     }
                     ms.forEach((m, i) => {
                         lines.push(`   ${i + 1}) ${(m.q || '').replace(/\s*\n\s*/g, ' ')}`);
@@ -12202,11 +12223,16 @@ Which option best expresses its meaning?`,
 
             const startMistakePractice = () => {
                 if (activeMistakes.length === 0) return;
-                withUnitData(activeMistakes.map(m => m.unitKey), () => launchMistakeQuiz(shuffle(buildMistakeQuiz(activeMistakes))));
+                startMistakeQuiz(activeMistakes);
             };
 
             const startSingleMistakePractice = (m) => {
-                withUnitData([m.unitKey], () => launchMistakeQuiz(buildMistakeQuiz([m])));
+                startMistakeQuiz([m]);
+            };
+
+            const startMistakeQuiz = (mistakes) => {
+                const launch = () => launchMistakeQuiz(shuffle(buildMistakeQuiz(mistakes)));
+                withUnitData(mistakes.map(m => m.unitKey), launch, launch);
             };
 
             // ── 防背答案验证：用刚练过的错题的考点现场生成"变式新题"，答对变式才算真懂 ──
@@ -12253,7 +12279,7 @@ Which option best expresses its meaning?`,
                 const ratLow = (m.rat || '').toLowerCase();
                 const ansLow = `${m.correctOpt || ''} ${m.wrongOpt || ''}`.toLowerCase();
                 const qLow = (m.q || '').toLowerCase();
-                const words = (ud.words || []).filter(w => w.w && w.w.length >= 3);
+                const words = (ud?.words || []).filter(w => w.w && w.w.length >= 3);
                 const findWordIn = (hay) => words.find(w => hay.includes(w.w.toLowerCase()));
                 // ① 固定搭配：解析明说"搭配"且能定位到具体词
                 if (/搭配/.test(m.rat || '')) {
@@ -12262,7 +12288,7 @@ Which option best expresses its meaning?`,
                 }
                 // ② 语法点：单元语法标题 & 语法填空 tag 的关键词，与解析文本比对打分
                 let best = null;
-                (ud.grammar || []).forEach(g => {
+                (ud?.grammar || []).forEach(g => {
                     const toks = pointTokens(g.t);
                     const score = scoreTokens(toks, ratLow);
                     if (score >= 2 && (!best || score > best.score)) best = { label: g.t, sub: g.r || '', data: g, toks, score };
@@ -12283,7 +12309,7 @@ Which option best expresses its meaning?`,
                 // ③ 词汇：选项里出现的单元词最可信，其次解析，最后题干
                 const w = findWordIn(ansLow) || findWordIn(ratLow) || findWordIn(qLow);
                 if (w) return { kind: 'word', key: `词义::${w.w}`, label: w.w, sub: w.m || '', unitKey: m.unitKey, data: w };
-                return { kind: 'unit', key: `待归类::${m.unitKey}`, label: `${m.unitKey} 待归类`, sub: ud.title || '', unitKey: m.unitKey, data: null };
+                return { kind: 'unit', key: `待归类::${m.unitKey}`, label: `${m.unitKey} 待归类`, sub: ud?.title || '', unitKey: m.unitKey, data: null };
             };
 
             // ── 举一反三题组：同一考点的"没见过的新题"（语法优先用语法填空真句改造）──
@@ -12316,7 +12342,7 @@ Which option best expresses its meaning?`,
                 const qs = pointVariantQs(point);
                 if (qs.length === 0) {
                     // 待归类/生成失败：退回重练这组错题原题
-                    if (groupMistakes && groupMistakes.length) launchMistakeQuiz(shuffle(buildMistakeQuiz(groupMistakes)));
+                    if (groupMistakes && groupMistakes.length) startMistakeQuiz(groupMistakes);
                     return;
                 }
                 setQuizArr(shuffle(qs).slice(0, 4));
@@ -12518,22 +12544,25 @@ Which option best expresses its meaning?`,
             const needsReview = isLoggedIn && ['today', 'notes', 'vocab', 'review'].includes(tab);
             const reviewDeadline = tab === 'today' ? now + SRS_DAY : now;
             const reviewKeys = needsReview ? reviewUnitKeys(vocabData, reviewDeadline) : [];
-            const grammarUnitKey = weakUnits[0]?.key || unitKey;
-            const requiredUnits = new Set(reviewKeys);
+            const requiredUnits = new Set();
+            const optionalUnits = new Set(reviewKeys);
             if (isLoggedIn) {
-                if (['today', 'notes', 'vocab', 'chunks', 'listening', 'cards', 'quiz', 'gaokaoquiz'].includes(tab)) {
+                const isUnitQuiz = tab === 'gaokaoquiz' || (tab === 'quiz' && !isMistakePractice && !isReinforcement);
+                if (isUnitQuiz || ['today', 'notes', 'vocab', 'chunks', 'listening', 'cards'].includes(tab)) {
                     requiredUnits.add(resolveUnitKey(unitKey));
                 }
-                if (tab === 'today') requiredUnits.add(grammarUnitKey);
-                if (tab === 'mistakes') mistakeBank.forEach(m => requiredUnits.add(resolveUnitKey(m.unitKey)));
+                if (tab === 'today' && weakUnits[0]) optionalUnits.add(weakUnits[0].key);
+                if (tab === 'mistakes') activeMistakes.forEach(m => optionalUnits.add(resolveUnitKey(m.unitKey)));
                 if (tab === 'mastery') {
-                    unitKeys.filter(key => key.startsWith(activeBookId + '-')).forEach(key => requiredUnits.add(key));
-                    weakUnits.forEach(({ key }) => requiredUnits.add(key));
+                    unitKeys.filter(key => key.startsWith(activeBookId + '-')).forEach(key => optionalUnits.add(key));
+                    weakUnits.forEach(({ key }) => optionalUnits.add(key));
                     const reportUsers = currentUser === 'admin' ? ['tangtang', 'mama', 'baba'] : currentUser === 'mama' ? ['tangtang'] : [];
-                    reportUsers.forEach(user => reviewUnitKeys(allUsersData[user]?.vocab, now).forEach(key => requiredUnits.add(key)));
+                    reportUsers.forEach(user => reviewUnitKeys(allUsersData[user]?.vocab, now).forEach(key => optionalUnits.add(key)));
                 }
             }
+            requiredUnits.forEach(key => optionalUnits.delete(key));
             const unitLoadNotice = useRequiredUnits(requiredUnits);
+            useOptionalUnits(optionalUnits, tab);
             const scheduledReview = unitLoadNotice ? [] : reviewWords(vocabData, reviewKeys, reviewDeadline);
             const dueReviewItems = scheduledReview.filter(w => (vocabData[vocabKey(w._uk, w.w)].due || 0) <= now);
             const tomorrowDueCount = scheduledReview.length - dueReviewItems.length;
@@ -12545,10 +12574,12 @@ Which option best expresses its meaning?`,
                 if (tab === 'today') {
                     // ── 每日自适应学习路线：到期旧词→新词→薄弱语法点→针对性练习→1分钟总结 ──
                     const reviewItems = dueReviewItems.slice(0, 5);
+                    const reviewIncomplete = reviewKeys.some(key => !getUnitData(key));
                     const unitWords = dbData.words.filter(w => w.ex);
                     const newWordItems = unitWords.filter(w => !vocabData[vocabKey(unitKey, w.w)]).slice(0, 5);
-                    const weakTarget = weakUnits[0] || null;
-                    const grammarUnit = getUnitData(grammarUnitKey);
+                    const weakTarget = weakUnits[0] && getUnitData(weakUnits[0].key) ? weakUnits[0] : null;
+                    const grammarUnitKey = weakTarget?.key || unitKey;
+                    const grammarUnit = weakTarget ? getUnitData(weakTarget.key) : dbData;
                     const weakGrammar = grammarUnit.grammar[0] || null;
                     const practiceIsMistakes = dueMistakes.length > 0;
                     const colorMap = { amber: 'bg-amber-50 text-amber-600', purple: 'bg-purple-50 text-purple-600', indigo: 'bg-indigo-50 text-indigo-500', rose: 'bg-rose-50 text-rose-600', cyan: 'bg-cyan-50 text-cyan-600', teal: 'bg-teal-50 text-teal-600' };
@@ -12566,12 +12597,12 @@ Which option best expresses its meaning?`,
                         }] : []),
                         {
                             key: 'plan-review', color: 'amber', icon: <RotateCcw className="w-5 h-5" />,
-                            title: reviewItems.length > 0 ? `复习 ${reviewItems.length} 个到期旧词` : '到期旧词已清零',
-                            desc: reviewItems.length > 0 ? reviewItems.map(w => w.w).join(' · ') : '按记忆曲线暂无到期词，先往下学新内容',
+                            title: reviewItems.length > 0 ? `复习 ${reviewItems.length} 个到期旧词` : (reviewIncomplete ? '复习词暂不可用' : '到期旧词已清零'),
+                            desc: reviewItems.length > 0 ? reviewItems.map(w => w.w).join(' · ') : (reviewIncomplete ? '部分单元还未加载，可以先学新内容' : '按记忆曲线暂无到期词，先往下学新内容'),
                             why: '这些词你之前学过，今天正好是记忆曲线安排"该复习"的日子——现在花1分钟过一遍，比忘了再重学省十倍时间。',
-                            need: dueReviewItems.length > 5 ? `到期词共 ${dueReviewItems.length} 个，今天先集中攻克最要紧的 5 个，别贪多` : (reviewItems.length > 0 ? '把词义和例句在脑子里过一遍，答对会自动排进更长的复习间隔' : '继续保持，到期词随时清零'),
-                            impact: reviewItems.length > 0 ? '每答对一个，这个词的复习间隔会自动拉长（最长 15 天不用再见它），说明它已经记牢了' : '词库健康，今天可以把时间留给新内容',
-                            tomorrow: tomorrowDueCount > 0 ? `明天预计有 ${tomorrowDueCount} 个词到期，系统会自动排进"今日复习"` : '明天大概率没有到期词，可以专心学新单元',
+                            need: dueReviewItems.length > 5 ? `${reviewIncomplete ? '可用到期词' : '到期词'}共 ${dueReviewItems.length} 个，今天先集中攻克最要紧的 5 个，别贪多` : (reviewItems.length > 0 ? '把词义和例句在脑子里过一遍，答对会自动排进更长的复习间隔' : (reviewIncomplete ? '先继续学新内容' : '继续保持，到期词随时清零')),
+                            impact: reviewItems.length > 0 ? '每答对一个，这个词的复习间隔会自动拉长（最长 15 天不用再见它），说明它已经记牢了' : (reviewIncomplete ? '未复习的单词保留原进度' : '词库健康，今天可以把时间留给新内容'),
+                            tomorrow: reviewIncomplete ? '缺失单元加载后会补上复习安排' : (tomorrowDueCount > 0 ? `明天预计有 ${tomorrowDueCount} 个词到期，系统会自动排进"今日复习"` : '明天大概率没有到期词，可以专心学新单元'),
                             // 没有到期词是"今天无需复习"，不是"今天完成了一次学习"——标记 noop 后不计入今日进度分母
                             noop: dueReviewItems.length === 0,
                             done: dueReviewItems.length === 0, action: () => setTab('review'), btn: '去复习',
@@ -12590,7 +12621,7 @@ Which option best expresses its meaning?`,
                             key: 'plan-grammar', color: 'indigo', icon: <Lightbulb className="w-5 h-5" />,
                             title: weakGrammar ? `补语法点：${weakGrammar.t}` : '语法基础状态良好',
                             desc: `${grammarUnitKey} · ${grammarUnit.title}${weakTarget ? `（${weakTarget.reasons.join(' · ')}）` : ''}`,
-                            why: weakTarget ? `这个单元最近${weakTarget.reasons.join('、')}，说明这个语法点还没吃透，今天优先补它，比继续往前学更划算。` : '目前没有明显薄弱单元，巩固当前单元的语法点即可。',
+                            why: weakTarget ? `这个单元最近${weakTarget.reasons.join('、')}，说明这个语法点还没吃透，今天优先补它，比继续往前学更划算。` : (weakUnits.length > 0 ? '薄弱单元的笔记暂不可用，先巩固当前单元的语法点。' : '目前没有明显薄弱单元，巩固当前单元的语法点即可。'),
                             need: weakGrammar ? `重点看：${weakGrammar.r}` : '继续保持当前节奏',
                             impact: '看完笔记再去做对应的语法填空，理解 + 练习结合，记得更牢',
                             tomorrow: '明天系统会重新诊断薄弱单元，今天补上了的话，明天大概率会换一个新的薄弱点',
@@ -13379,7 +13410,8 @@ Which option best expresses its meaning?`,
                         Object.values(tp).forEach(r => { if (r && typeof r === 'object') { answered += r.totalAnswered || 0; correct += r.totalCorrect || 0; } });
                         const openMistakes = (uData.mistakes || []).filter(m => !m.cleared).length;
                         const vocab = uData.vocab || {};
-                        const ttDue = reviewWords(vocab, reviewUnitKeys(vocab, now), now).length;
+                        const keys = reviewUnitKeys(vocab, now);
+                        const ttDue = keys.every(getUnitData) ? reviewWords(vocab, keys, now).length : '—';
                         const todayDone = !!tc[todayStr()];
                         const totalDays = Object.keys(tc).length;
                         return { weekDays, ttStreak, answered, acc: answered ? Math.round(correct / answered * 100) : null, openMistakes, ttDue, todayDone, totalDays };
@@ -13497,14 +13529,14 @@ Which option best expresses its meaning?`,
                                                 <div key={w.key} className="p-4 bg-rose-50/50 border border-rose-100 rounded-2xl">
                                                     <div className="flex items-center gap-2 flex-wrap mb-2">
                                                         <span className="w-5 h-5 rounded-full bg-rose-500 text-white text-[11px] font-bold flex items-center justify-center shrink-0">{i + 1}</span>
-                                                        <span className="font-bold text-slate-800 text-[14px]">{w.key} · {getUnitData(w.key).title}</span>
+                                                        <span className="font-bold text-slate-800 text-[14px]">{w.key}{getUnitData(w.key) ? ` · ${getUnitData(w.key).title}` : ''}</span>
                                                     </div>
                                                     <p className="text-[12px] font-semibold text-rose-600 mb-1.5 ml-7">{w.reasons.join(' · ')}</p>
-                                                    <p className="text-[11px] text-slate-500 mb-3 ml-7">本单元考点：{getUnitData(w.key).grammar.map(g => g.t).join('、')}</p>
+                                                    {getUnitData(w.key) && <p className="text-[11px] text-slate-500 mb-3 ml-7">本单元考点：{getUnitData(w.key).grammar.map(g => g.t).join('、')}</p>}
                                                     <div className="flex gap-2 ml-7 flex-wrap">
                                                         <button onClick={() => gotoUnit(w.key, 'notes')} className="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-[12px] font-bold text-slate-600 active:bg-slate-50">重学笔记</button>
                                                         <button onClick={() => gotoUnit(w.key, 'grammarfill')} className="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-[12px] font-bold text-slate-600 active:bg-slate-50">重做语法填空</button>
-                                                        {activeMistakes.some(m => m.unitKey === w.key) && <button onClick={() => launchMistakeQuiz(shuffle(buildMistakeQuiz(activeMistakes.filter(m => m.unitKey === w.key))))} className="px-3 py-1.5 rounded-lg bg-rose-500 text-white text-[12px] font-bold active:scale-95">练该单元错题</button>}
+                                                        {activeMistakes.some(m => m.unitKey === w.key) && <button onClick={() => startMistakeQuiz(activeMistakes.filter(m => m.unitKey === w.key))} className="px-3 py-1.5 rounded-lg bg-rose-500 text-white text-[12px] font-bold active:scale-95">练该单元错题</button>}
                                                     </div>
                                                 </div>
                                             ))}
@@ -13545,7 +13577,8 @@ Which option best expresses its meaning?`,
                                     {bookUnits.map(({ unit, key, progress, cards }) => {
                                         const accuracy = progress.totalAnswered ? Math.round(progress.totalCorrect / progress.totalAnswered * 100) : 0;
                                         const cardMastered = cards.masteredIds?.length || 0;
-                                        const cardTotal = cards.totalBaseCards || buildInitialCardQueue(getUnitData(key), key, mistakeBank).length;
+                                        const unitData = getUnitData(key);
+                                        const cardTotal = cards.totalBaseCards || (unitData ? buildInitialCardQueue(unitData, key, mistakeBank).length : null);
                                         const cardPercent = cardTotal ? Math.round(cardMastered / cardTotal * 100) : 0;
                                         const quizPercent = progress.currentSessionTotal ? Math.round(progress.currentSessionAnswered / progress.currentSessionTotal * 100) : (progress.attempts > 0 ? 100 : 0);
                                         const overallBar = Math.max(progress.bestScore, cardPercent, (progress.totalAnswered > 0 || cards.reviewed > 0) ? 8 : 0);
@@ -13581,7 +13614,7 @@ Which option best expresses its meaning?`,
                                                     </div>
                                                     <div className="stat-chip px-3 py-2">
                                                         <div className="text-slate-400 text-xs">卡片掌握</div>
-                                                        <div className="font-bold text-slate-700 mt-1">{cardMastered}/{cardTotal}</div>
+                                                        <div className="font-bold text-slate-700 mt-1">{cardMastered}/{cardTotal ?? '—'}</div>
                                                     </div>
                                                 </div>
 
@@ -13599,7 +13632,7 @@ Which option best expresses its meaning?`,
                                                     <div className="bg-emerald-50 rounded-xl px-4 py-3">
                                                         <div className="flex justify-between text-xs text-emerald-500 mb-2">
                                                             <span>互动卡片进度</span>
-                                                            <span>{cardPercent}%</span>
+                                                            <span>{cardTotal === null ? '—' : `${cardPercent}%`}</span>
                                                         </div>
                                                         <div className="w-full h-2 bg-emerald-100 rounded-full overflow-hidden mb-2">
                                                             <div className="h-full bg-emerald-500" style={{ width: `${cardPercent}%` }} />
@@ -13610,14 +13643,14 @@ Which option best expresses its meaning?`,
 
                                                 {(() => {
                                                     // ── 单元掌握清单：词/语法点/句型逐项打勾 + 掌握度 + 通关测入口 ──
+                                                    if (!unitData) return null;
                                                     const mp = unitMasteryPercent(key);
                                                     const cert = unitCertData[key] || {};
-                                                    const unit = getUnitData(key);
-                                                    const uws = unit.words.filter(w => w.ex);
+                                                    const uws = unitData.words.filter(w => w.ex);
                                                     const watch = keyWatchWords(key);
                                                     const boxCls = (b) => b >= 4 ? 'bg-emerald-100 text-emerald-700' : b >= 3 ? 'bg-blue-100 text-blue-700' : b >= 1 ? 'bg-amber-100 text-amber-700' : 'bg-slate-100 text-slate-400';
                                                     const gf = grammarFillData[key];
-                                                    const gpoints = unit.grammar.map(g => {
+                                                    const gpoints = unitData.grammar.map(g => {
                                                         const hasMistake = activeMistakes.some(m => m.unitKey === key && m.meta?.type === 'grammar' && m.meta.data?.t === g.t);
                                                         const practiced = (gf && gf.attempts > 0) || getUnitProgress(key).totalAnswered > 0;
                                                         const solid = practiced && !hasMistake && (gf?.best || 0) >= 8;

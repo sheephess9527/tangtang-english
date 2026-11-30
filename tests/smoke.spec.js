@@ -256,7 +256,11 @@ test('the daily route keeps overdue reviews pending until their unit becomes ava
   await context.setOffline(false);
   await retry.click();
   await review.getByRole('button', { name: '去复习', exact: true }).click();
-  await main.getByRole('button', { name: word.m, exact: true }).click();
+  await main.getByRole('button', { name: '拼写', exact: true }).click();
+  const answer = main.getByPlaceholder('在这里输入单词…');
+  await answer.fill(word.w);
+  await answer.press('Enter');
+  await expect(main.getByText('Correct', { exact: true })).toBeVisible();
   await main.getByRole('button', { name: '完成本组', exact: true }).click();
   await page.locator('aside').getByRole('button', { name: '今日任务', exact: true }).click();
   await expect(main.getByRole('heading', { name: /今日学习路线全部完成/ })).toBeVisible();

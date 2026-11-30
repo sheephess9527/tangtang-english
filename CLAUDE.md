@@ -17,7 +17,8 @@
 - 因此：不要在文案里承诺提分幅度；不要把旧年份的命题习惯当作未来考试规律；"浙江卷"相关表述应可核对（浙江省教育考试院 https://www.zjzs.net/col/col17/ ）。
 
 ## 功能全景（当前网站做了什么，按用户动线）
-- **搜索与分享**：首页 `index.html` 的 `<head>` 提供中文搜索摘要、规范网址及 Open Graph / Twitter 大图卡片；卡片图 `og-image.jpg` 仅供分享抓取，不参与首屏加载或 SW 预缓存。
+- **弱网与离线打开**：首次成功加载后，页面可离线打开；导航优先用网络，等待约 3 秒后可回退到该网址或首页的缓存，没有缓存则继续等网络。
+- **搜索与分享**：首页 `index.html` 的 `<head>` 提供中文搜索摘要、规范网址及 Open Graph / Twitter 大图卡片；卡片图 `og-image.jpg` 仅供分享抓取，不参与首屏加载或 SW 预缓存。仓库根目录的 `robots.txt` 允许常规搜索爬虫（包括 Baiduspider、PetalBot），并声明 `Sitemap: https://www.tangguo.us/sitemap.xml`。
 - **登录（4 账号，数据各自隔离）**：`0825`糖糖（主用户）· `0315`妈妈（督学报告）· `9999`爸爸（独立试用）· `0000`管理员（全账户总览）。
 - **预编译静态资源**：React 与应用打包为本地 `app.js`，Tailwind CLI 生成 `tailwind.css`；手机不再执行 Babel 或下载 React/Tailwind CDN 脚本，学习功能和账号保持不变。本地移动 Lighthouse 三次中位数 90 分（旧 main 28、线上旧版 27），测量口径与完整指标见 README §15，不等同于线上部署后的保证值。
 - **持续集成**：PR 与推送到 `main` 时检查提交的构建产物是否最新，并用 Chromium 对首页、登录和今日任务执行冒烟测试。
@@ -41,6 +42,7 @@
 - **用户明确批准预编译（2026-11-23）**：无后端；`src/app.jsx` 保留原应用，`src/main.js` 先导入 `src/globals.js` 设置 React/ReactDOM 全局，再导入应用。
 - `npm ci && npm run build`：esbuild 打包生产 React 18.3.1，目标 Safari 14.1；Tailwind 3.4.16 CLI 扫描 `index.html` 和 `src/**/*.jsx`，数据映射类名在 `tailwind.config.js` 中额外 safelist。共享内联样式保持在 HTML，Tailwind 样式表在其后，维持旧 CDN 的覆盖顺序。
 - **Cloudflare 不执行构建**（`assets.directory: "."`）：必须提交 `app.js`、`tailwind.css` 和锁文件；`.assetsignore` 排除源码、依赖、构建配置。CSP 不再允许 CDN 或 unsafe-eval，唯一例外是 Cloudflare 边缘注入的 Web Analytics 信标（`script-src https://static.cloudflareinsights.com`、`connect-src https://cloudflareinsights.com`，`sw.js` 对其直通）；SW 预缓存本地构建产物。
+- **爬虫规则**：`/robots.txt` 由 Cloudflare 以纯文本服务，`sw.js` 对其直通。AI Crawl Control / Managed robots.txt 可在文件前插入托管规则；若线上结果与仓库不同，检查控制台设置（包括 Baiduspider、PetalBot 的访问策略）。
 - **修改 `src/app.jsx` 后，必须重新构建并提交 `app.js` / `tailwind.css`**：编辑源码 → `npm ci && npm run build` → 浏览器检查 → 同一提交包含源码、生成产物和文档。Cloudflare 不替你构建，无需付费服务或构建分钟数。
 
 ## 改完必做：生产构建校验（否则线上白屏）
@@ -65,7 +67,7 @@ npm run build
 - **今日题型轮换 `WEEK_ROTATION`**（模块级常量，紧跟 `MISTAKE_CAUSES`）：7 条按 `day`(0=周日) 排的板块，字段 `tab/kind/need/label/emoji/why/todo/gain`，可选 `sec` 用于深链写作宝典子页。`rotationOfToday()` 取当天那条；完成态 = `todayAct[kind] >= need`。**设计意图：糖糖只跟今日路线走，抽屉里的模块她不会主动点开——轮换是让已建成模块真正到达她的唯一通道，别把这一步从路线里去掉。** 深链用 `writingInitSec` state → `WritingView` 的 `initialSec` prop，离开 writing tab 时自动清空（否则会一直被顶到续写训练）。
 - 今日任务页 = 自适应路线（温故卡→到期词→新词→薄弱语法点→针对性练习→今日题型轮换→总结）+ 成长面板（含本周板块覆盖 7 格）；完成态由 `checkins[今天]` 分类计数驱动（kind：quiz/cards/vocab/grammarFill/mistakes/reading/cloze/seven/chunks/listening/writingTrain/summary/unitCert，`stampCheckin` 累加；只打卡不动数据用 `stampOnlyCheckin`）。
 - 发音三层：`speakText(text, rate)` 唯一入口 → ①系统语音合成（**优先 localService 本地语音**——Chrome 的 Google 网络语音在国内静默无声；忽略 canceled/interrupted 伪错误；规避 cancel/speak 竞态）→ ②失败自动切有道在线发音 `playFallbackAudio`（dict.youdao.com/dictvoice，`_headers` CSP 的 media-src 已白名单、sw.js 对该域直通不缓存，失败过一次本会话直走此通道）→ ③都不行才弹 audioTip。`playAudio` 是 0.85 速薄封装。**不要**回退成"cancel 后立即 speak"或"不分本地/网络随便挑语音"的写法。
-- 35 单元 = 7 册×5：key 形如 `B1-1`…`S4-5`。`sw.js` 离线缓存页面、本地 JS/CSS 和图标；资源变更时检查预缓存清单与缓存版本。预缓存必须走 `precacheRequest`（`cache: 'reload'`，HTML 带 `Accept: text/html`），否则会把无统计信标的首页写进 HTTP 缓存。
+- 35 单元 = 7 册×5：key 形如 `B1-1`…`S4-5`。`sw.js` 离线缓存页面、本地 JS/CSS 和图标；导航回退缓存后，`event.waitUntil` 仍让成功的网络响应更新缓存。资源变更时检查预缓存清单与缓存版本。预缓存必须走 `precacheRequest`（`cache: 'reload'`，HTML 带 `Accept: text/html`），否则会把无统计信标的首页写进 HTTP 缓存。
 
 ## 状态/存储坑
 - 学习数据单一 localStorage key `tt_all_users_v2`；另有设备级 `tt_backup_meta_v1` = `{lastExportAt, snoozedAt}` 只管备份提醒，不进导出文件；按用户分桶 `{progress,cardLoop,mistakes,vocab,mastery,checkins,grammarFill,reading,cloze,seven,listening,mySentences,unitCert}`。
@@ -144,6 +146,10 @@ npm run build
 > 格式：`提交简述 —— 做了什么 / 为什么`。这是给下一个 AI 的记忆，别省。
 
 - **11-30 学习进度防丢失** —— 启动时安全申请 `navigator.storage.persist()`；`useLocalStorage` 写入失败不再静默，返回 `storageError` 并在底部导航上方固定浮出非阻断中文提示条（滚到哪都看得见）（可立即导出备份）；今日任务页按 `tt_backup_meta_v1` 每 7 天提醒导出备份，可延后 7 天 / 学习数据只在本设备浏览器，空间满、无痕模式或浏览器清理都会让进度悄悄丢失，需要让用户知道并养成备份习惯。验证见 README §15。
+
+- **11-30 弱网导航约 3 秒回退缓存** —— 本站导航保持网络优先；约 3 秒未收到响应时依次尝试该网址、`/`、`/index.html` 的缓存，避免弱网下长时间白屏。Cloudflare 会将 `/index.html` 重定向到 `/`，若缓存命中带重定向标记，则重新构造响应供导航使用。无缓存则继续等网络，迟到的成功响应仍会更新缓存；统计信标直通、HTML 预缓存与非导航策略不变。
+
+- **11-30 搜索爬虫规则** —— 新增允许抓取并声明站点地图的 `robots.txt`；该路径不走 Service Worker，避免被离线首页替代。
 
 - **11-30 GitHub Actions CI 与冒烟测试** —— 构建并对比已提交的静态产物，用 Chromium 检查首页、登录、今日任务及控制台/CSP，避免过时文件或启动回归进入主分支。
 

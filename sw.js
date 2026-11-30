@@ -1,5 +1,6 @@
 // 糖糖提分通 Service Worker：离线可用 + 本地资源缓存
-const CACHE = 'tt-cache-v2-precompiled';
+const CACHE = 'tt-cache-v3-nav-timeout';
+const NAVIGATION_TIMEOUT = 3000;
 
 // 预缓存清单：页面 + 图标 + 预编译脚本和样式
 const PRECACHE = [
@@ -39,6 +40,8 @@ self.addEventListener('fetch', (event) => {
     if (req.method !== 'GET') return;
     const url = new URL(req.url);
 
+    if (url.origin === self.location.origin && url.pathname === '/robots.txt') return;
+
     // 在线发音（有道）不走 SW：音频常带 Range 请求，缓存整包响应会让 Safari 播不出来
     if (url.hostname === 'dict.youdao.com') return;
 
@@ -54,15 +57,39 @@ self.addEventListener('fetch', (event) => {
                 return res;
             }))
         );
+    } else if (req.mode === 'navigate') {
+        const network = fetch(req);
+        event.waitUntil(network.then((res) => {
+            if (!res.ok) return;
+            const copy = res.clone();
+            return caches.open(CACHE).then((cache) => cache.put(req, copy));
+        }).catch(() => {}));
+
+        const fallback = async () => {
+            const hit = (await caches.match(req)) || (await caches.match('/')) || (await caches.match('/index.html'));
+            if (!hit?.redirected) return hit;
+            const { body, status, statusText, headers } = hit;
+            return new Response(body, { status, statusText, headers });
+        };
+        let timer;
+        const timeout = new Promise((resolve) => {
+            timer = setTimeout(resolve, NAVIGATION_TIMEOUT);
+        }).then(async () => (await fallback()) || network);
+
+        event.respondWith(
+            Promise.race([network, timeout])
+                .catch(async () => (await fallback()) || Response.error())
+                .finally(() => clearTimeout(timer))
+        );
     } else {
-        // 本站资源：网络优先（保证更新及时），失败回退缓存；导航请求最终兜底到首页
+        // 本站其他资源：网络优先（保证更新及时），失败回退缓存
         event.respondWith(
             fetch(req).then((res) => {
                 const copy = res.clone();
                 caches.open(CACHE).then((c) => c.put(req, copy));
                 return res;
             }).catch(() =>
-                caches.match(req).then((hit) => hit || (req.mode === 'navigate' ? caches.match('/index.html') : Response.error()))
+                caches.match(req).then((hit) => hit || Response.error())
             )
         );
     }

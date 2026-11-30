@@ -48,6 +48,7 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 |---|---|
 | `index.html` | 页面壳、中文搜索摘要、规范网址、社交分享元数据、共享内联样式、静态资源引用和 SW 注册。 |
 | `og-image.jpg` | 社交分享卡片用图（1200 × 630），不参与首屏加载或 SW 预缓存。 |
+| `robots.txt` / `sitemap.xml` | 搜索爬虫规则与站点地图，由 Cloudflare 直接服务。 |
 | `src/app.jsx` | 应用数据、组件与学习逻辑的编辑入口。 |
 | `src/main.js` / `src/globals.js` | 打包入口与 React 全局初始化。 |
 | `src/tailwind.css` / `tailwind.config.js` | 样式生成入口、扫描范围和 safelist。 |
@@ -57,7 +58,7 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 | `manifest.json` | PWA 清单（名称、图标、`display: standalone`、主题色 `#6366f1`）。 |
 | `apple-touch-icon.png` (180²) | iOS 主屏幕图标。 |
 | `icon-192.png` / `icon-512.png` | PWA / Android 图标（`purpose: any maskable`）。 |
-| `sw.js` | **Service Worker**：预缓存页面、图标及本地 JS/CSS，本站网络优先、失败回退缓存；保留有道音频与 Cloudflare Web Analytics 信标脚本直通；预缓存请求用 `cache: 'reload'`，首页带 `Accept: text/html`，避免把无信标版本写进 HTTP 缓存。更新资源时检查缓存版本与预缓存清单。 |
+| `sw.js` | **Service Worker**：预缓存页面、图标及本地 JS/CSS，本站网络优先、失败回退缓存；导航等待约 3 秒后也可回退到该网址的缓存或首页缓存，无缓存则继续等网络。保留有道音频与 Cloudflare Web Analytics 信标脚本直通；HTML 预缓存请求用 `cache: 'reload'` 和 `Accept: text/html`，避免把无信标版本写进 HTTP 缓存。更新资源时检查缓存版本与预缓存清单。 |
 | `_headers` | Cloudflare 静态资源安全响应头：脚本和连接默认仅允许本站，另外只放行 Cloudflare Web Analytics（`script-src https://static.cloudflareinsights.com`、`connect-src https://cloudflareinsights.com`）；保留必要内联脚本/样式及有道音频，不允许动态代码求值。 |
 | `wrangler.jsonc` | Cloudflare 部署配置（`name: tangtang-english`，静态资源目录 `.`）。 |
 | `README.md` | 本交接文档。 |
@@ -193,6 +194,7 @@ npm run test:smoke
 ## 10. 部署
 
 - 目标平台：**Cloudflare Workers 静态资源**，配置见 `wrangler.jsonc`（静态资源目录 = 仓库根 `.`）。
+- 根目录 `robots.txt` 以 `text/plain` 提供，Service Worker 不拦截。仓库规则 `User-agent: *` / `Allow: /` 允许常规搜索爬虫（包括 Baiduspider、PetalBot），并声明 `Sitemap: https://www.tangguo.us/sitemap.xml`。Cloudflare 的 AI Crawl Control / Managed robots.txt 可在仓库内容前插入更具体的规则；当前线上托管规则禁止这两个爬虫，通配允许无法覆盖它们。如线上内容与仓库不同，请在 Cloudflare 控制台检查托管规则及这两个爬虫的访问策略。
 - **先本地 `npm ci && npm run build`，提交 `app.js` 和 `tailwind.css`，再按用户确认的 Git 流程部署到 main。** Cloudflare 直接服务已提交文件，不运行构建，不需要付费服务或构建分钟数。
 - `.assetsignore` 排除源码、node_modules、包清单和 Tailwind 配置；`_headers` 提供安全响应头。运行时无需远程框架脚本；新增资源须与 CSP 和 SW 缓存策略一致。Cloudflare 在边缘为线上页面注入 Web Analytics 信标（`static.cloudflareinsights.com/beacon.min.js`，免费功能），仓库 HTML 里没有这段脚本；CSP 只为它放行上述两个域名，`sw.js` 对信标脚本直通不缓存。本站实测信标数据 POST 到同源 `/cdn-cgi/rum`（`'self'` 已允许），`cloudflareinsights.com` 是 Cloudflare 文档要求的默认上报地址。
 
@@ -265,6 +267,10 @@ npm run test:smoke
 ## 15. 更新日志
 
 - **2026-11-30 · 学习进度防丢失**：学习数据只在浏览器 `localStorage` 里，此前写入失败被静默吞掉，用户不知道进度没存上。现在：①启动时安全调用 `navigator.storage.persist()` 申请持久化存储；②`useLocalStorage` 写入失败时在底部导航上方固定浮出非阻断中文提示条（区分空间已满 / 无痕或隐私模式），可立即导出备份；③今日任务页在有学习记录且满 7 天未导出/未延后时提醒导出备份，可「7 天后再提醒」，状态存设备级 `tt_backup_meta_v1`。验证：`npm run build`；Playwright + Chromium 手机/桌面视口检查 `persist` 被调用、无数据不提醒、有数据提醒、延后与刷新后隐藏、8 天后重现、导出下载并隐藏；把 `Storage.prototype.setItem` 改成抛 `QuotaExceededError` / `SecurityError` 并删除 `navigator.storage` 后，提示条与文案正确、导出仍可下载、「知道了」可关闭、应用无报错照常使用。
+
+- **2026-11-30 · 弱网导航约 3 秒回退缓存**：本站导航仍优先取网络；约 3 秒未收到响应时，依次尝试该网址、`/`、`/index.html` 的缓存，均未命中则继续等网络。缓存命中若来自重定向，则以原正文与响应头构造可直接用于导航的响应。后台收到成功的导航响应后仍更新缓存，供下次访问使用。非导航资源策略、Cloudflare Web Analytics 信标直通及 HTML 预缓存不变。
+
+- **2026-11-30 · 搜索爬虫规则**：新增仓库管理的 `robots.txt`，允许搜索抓取并指向站点地图；Service Worker 对该路径直通，避免离线时返回首页。
 
 - **2026-11-23 · 搜索摘要与分享卡片**：首页增加中文描述、规范网址 `https://www.tangguo.us/`、Open Graph 与 Twitter 大图卡片。两种卡片共用本站的 `og-image.jpg`，无需调整 CSP、SW 预缓存或静态资源排除规则。预览环境验证时直接检查预览站的 `/og-image.jpg`；元数据仍指向正式域名。
 

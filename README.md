@@ -156,6 +156,20 @@ git add src/app.jsx app.js tailwind.css README.md CLAUDE.md
 - 构建成功只说明语法与打包通过；仍需用浏览器检查控制台、移动端排版与交互。Python 服务器不会读取 `_headers`，CSP 检查须使用支持该文件的服务器或注入等效响应头。
 - 大批量数据改动（如给所有单元加字段）建议写一次性 Node 脚本做精确替换，再构建与检查数据结构。
 
+### CI 与浏览器冒烟测试
+
+GitHub Actions 在每个 PR 和推送到 `main` 时使用 Node.js 22 运行：按锁文件安装依赖并构建，确认已提交的 `app.js` / `tailwind.css` 与构建结果一致，然后用 Chromium 验证首页、登录、今日任务及零控制台错误 / CSP 违规。测试只访问本地站点，使用仓库 `_headers` 中的安全响应头，不需要部署、线上账号资料或 CI 密钥。
+
+```bash
+npm ci && npm run build
+git ls-files --error-unmatch app.js tailwind.css
+git diff --exit-code HEAD -- app.js tailwind.css
+npx playwright install chromium
+npm run test:smoke
+```
+
+如果 Linux 缺少 Chromium 的系统依赖，使用 `npx playwright install --with-deps chromium`。如有意修改了构建产物，请将更新后的文件与源文件一起提交，再检查与提交内容是否一致。
+
 ---
 
 ## 9. 解题诀窍手册（可打印）

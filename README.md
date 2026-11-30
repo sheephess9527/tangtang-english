@@ -132,6 +132,11 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
   - `vocab` = SRS 记忆库，key 由 `vocabKey(unitKey, w)` = `` `${unitKey}::${w}` `` 生成，值 `{box, due, seen}`。
   - 互动卡片"不知道"的结果会**同步写进 `vocab`**（卡片与单词闯关共享记忆）。
 
+### 🛡️ 学习进度防丢失（2026-11-30）
+- **持久化存储**：`App` 挂载时调用 `requestPersistentStorage()`，若浏览器支持 `navigator.storage.persist()` 则申请持久化（已持久化则跳过），使空间紧张时浏览器不会自动清掉本站数据；不支持或被拒绝时静默跳过，不影响使用。
+- **写入失败提示**：`useLocalStorage` 返回第三个值 `storageError`（`null` 或 `{kind:'quota'|'denied', at}`）。`setItem` 抛错时不再静默吞掉，页面顶部显示红色提示条（空间已满 / 无痕或隐私模式两种中文文案），带「立即导出备份」和「知道了」。提示不阻断学习；点「知道了」后本轮不再弹，直到某次写入成功、之后再失败才重新出现。
+- **定期备份提醒**：设备级 key **`tt_backup_meta_v1`** = `{lastExportAt, snoozedAt}`（不进导出文件）。只要本设备有任一用户的打卡记录，且距上次导出或上次「7 天后再提醒」满 7 天，今日任务页顶部出现琥珀色提醒卡，可一键导出（复用 `exportUserData`，导出后记录 `lastExportAt`）或延后 7 天。
+
 ### ⚠️ `useLocalStorage` 的闭包陷阱（已修，别改回去）
 `useLocalStorage`（约 line 245）的 `setValue` **必须用函数式更新** `setStoredValue(prev => ...)`。
 历史 bug：早期版本 `setValue` 闭包捕获了旧的 `storedValue`，导致同一事件里连续调用两个 setter（如同时更新 `mistakes` 和 `progress`）时，**后一个会覆盖前一个**。所有 `setXxxData` 都基于 `setAllUsersData(prev => ...)` 函数式更新，请保持这个模式。
@@ -205,6 +210,7 @@ git add src/app.jsx app.js tailwind.css README.md CLAUDE.md
 - ✅ **写作宝典**（`writing` tab）：8 大类应用文模板 + 读后续写技巧与素材库（对应浙江卷 40 分写作）。
 - ✅ **跨单元今日复习**（`review` tab）：汇总全书到期单词一键复习，SRS 真正闭环。
 - ✅ **数据导出/导入**：侧边栏按钮，下载/恢复 JSON 备份，防 localStorage 丢失。
+- ✅ **进度防丢失**：启动时申请持久化存储；写入失败显示中文提示条；今日任务页每 7 天提醒导出备份（§7）。
 - ✅ **拼写/听写模式**：单词闯关三模式切换，拼写贴近真题语法填空（无选项），听写练听力基本功。
 - ✅ **语法填空整篇仿真**（`grammarfill` tab）：35 篇短文 × 10 空，高考同款格式（给词变形+纯空格），输入判卷、多答案容错、错空带考点解析。
 - ✅ **今日任务**（`today` tab，登录默认页）：每日清单（复习到期词/闯关10词/语法填空1篇/卡片1组/清到期错题），完成自动打勾，全完成点亮火苗。
@@ -223,7 +229,7 @@ git add src/app.jsx app.js tailwind.css README.md CLAUDE.md
 1. **登录密码不能改**（§2）——最重要。
 2. **保持本地预编译、静态部署架构**（§3）——不要恢复浏览器实时编译或引入不必要的服务器。
 3. **改 `src/app.jsx` 后必须重新构建并提交 `app.js` / `tailwind.css`**（§8）。
-4. **`useLocalStorage` 用函数式更新**（§7）——别引入闭包覆盖 bug。
+4. **`useLocalStorage` 用函数式更新**（§7）——别引入闭包覆盖 bug。写入失败要通过 `storageError` 告诉用户，不要改回静默 `catch {}`。
 5. **改静态资源要检查 `_headers` 的 CSP 与 SW 缓存版本**（§10）。
 6. **大对象（`UNIT_DB`/`QUESTION_BANK`）是压缩成一行的内联数据**：手改易错，优先用 Node 脚本做精确正则替换 + 校验。
 7. **诀窍/内容面向中文母语者**：语气亲切、举例具体、给"怎么下手"的步骤，而不是抽象语法术语堆砌。糖糖是真实用户。
@@ -243,6 +249,8 @@ git add src/app.jsx app.js tailwind.css README.md CLAUDE.md
 > 开发者寄语："找准单词记忆、短语掌握、句型掌握、阅读找答案的诀窍，反复利用好网站，就能快速提分。" 请带着"帮一个真实的高一学生提分"的目标来做每一处改动。
 
 ## 15. 更新日志
+
+- **2026-11-30 · 学习进度防丢失**：学习数据只在浏览器 `localStorage` 里，此前写入失败被静默吞掉，用户不知道进度没存上。现在：①启动时安全调用 `navigator.storage.persist()` 申请持久化存储；②`useLocalStorage` 写入失败时页面顶部显示非阻断中文提示条（区分空间已满 / 无痕或隐私模式），可立即导出备份；③今日任务页在有学习记录且满 7 天未导出/未延后时提醒导出备份，可「7 天后再提醒」，状态存设备级 `tt_backup_meta_v1`。验证：`npm run build`；Playwright + Chromium 手机/桌面视口检查 `persist` 被调用、无数据不提醒、有数据提醒、延后与刷新后隐藏、8 天后重现、导出下载并隐藏；把 `Storage.prototype.setItem` 改成抛 `QuotaExceededError` / `SecurityError` 并删除 `navigator.storage` 后，提示条与文案正确、导出仍可下载、「知道了」可关闭、应用无报错照常使用。
 
 - **2026-11-23 · 搜索摘要与分享卡片**：首页增加中文描述、规范网址 `https://www.tangguo.us/`、Open Graph 与 Twitter 大图卡片。两种卡片共用本站的 `og-image.jpg`，无需调整 CSP、SW 预缓存或静态资源排除规则。预览环境验证时直接检查预览站的 `/og-image.jpg`；元数据仍指向正式域名。
 

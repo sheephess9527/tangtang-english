@@ -27,6 +27,7 @@
 - **掌握闭环**：单元通关测（80% 点亮徽章）→ 通关后 3/7/15 天温故抽查 → 今日路线自动置顶提醒。
 - **发音**：任意英文可点读，三层兜底（系统本地语音 → 有道在线发音 → 提示条）。
 - **数据备份**：抽屉里可导出/导入全部学习数据 JSON（localStorage 只在本设备，换机会丢）。
+- **进度防丢失**：启动时 `requestPersistentStorage()` 申请 `navigator.storage.persist()`（不支持则跳过）；写入 localStorage 失败时页面顶部显示红色中文提示条（空间满/无痕模式两种文案，可立即导出、可「知道了」）；今日任务页顶部每 7 天一次琥珀色「该备份学习数据了」提醒卡（导出或「7 天后再提醒」）。
 - **浙江卷题型覆盖**：语法填空 ✓ 完形 ✓ 七选五 ✓ 阅读 ✓ 句子听力 ✓ 应用文 ✓ 读后续写 ✓ ；**尚缺**：真·对话/短文听力、限时模考、长难句拆解专项（后两者是已识别但未做的提分点）。
 
 ## 🔒 绝对红线（最高优先级）
@@ -66,8 +67,8 @@ npm run build
 - 35 单元 = 7 册×5：key 形如 `B1-1`…`S4-5`。`sw.js` 离线缓存页面、本地 JS/CSS 和图标；资源变更时检查预缓存清单与缓存版本。预缓存必须走 `precacheRequest`（`cache: 'reload'`，HTML 带 `Accept: text/html`），否则会把无统计信标的首页写进 HTTP 缓存。
 
 ## 状态/存储坑
-- 单一 localStorage key `tt_all_users_v2`；按用户分桶 `{progress,cardLoop,mistakes,vocab,mastery,checkins,grammarFill,reading,cloze,seven,listening,mySentences,unitCert}`。
-- **`useLocalStorage`(约 line 280) 必须用函数式更新 `setStoredValue(prev=>...)`**。历史 bug：闭包捕获旧值导致同一事件里后一个 setter 覆盖前一个。所有 `setXxxData` 都基于 `setAllUsersData(prev=>...)`，保持此模式。
+- 学习数据单一 localStorage key `tt_all_users_v2`；另有设备级 `tt_backup_meta_v1` = `{lastExportAt, snoozedAt}` 只管备份提醒，不进导出文件；按用户分桶 `{progress,cardLoop,mistakes,vocab,mastery,checkins,grammarFill,reading,cloze,seven,listening,mySentences,unitCert}`。
+- **`useLocalStorage`(约 line 41) 必须用函数式更新 `setStoredValue(prev=>...)`**。它返回 `[value, setValue, storageError]`；写入失败分类见 `storageErrorKind`，错误状态用 `setTimeout` 推迟设置（更新器在渲染阶段执行，不能直接 setState）。**不要改回静默 `catch (e) {}`**——用户必须知道进度没存上。历史 bug：闭包捕获旧值导致同一事件里后一个 setter 覆盖前一个。所有 `setXxxData` 都基于 `setAllUsersData(prev=>...)`，保持此模式。
 - 数据只在本设备浏览器里：妈妈/管理员报告只能看同设备数据；换机/清缓存会丢，导出备份功能在抽屉里。
 
 ## UI 约定
@@ -140,6 +141,8 @@ npm run build
 
 ## 更新日志（最新在上；每次改动后必须在此追加一条）
 > 格式：`提交简述 —— 做了什么 / 为什么`。这是给下一个 AI 的记忆，别省。
+
+- **11-30 学习进度防丢失** —— 启动时安全申请 `navigator.storage.persist()`；`useLocalStorage` 写入失败不再静默，返回 `storageError` 并在页面顶部显示非阻断中文提示条（可立即导出备份）；今日任务页按 `tt_backup_meta_v1` 每 7 天提醒导出备份，可延后 7 天 / 学习数据只在本设备浏览器，空间满、无痕模式或浏览器清理都会让进度悄悄丢失，需要让用户知道并养成备份习惯。验证见 README §15。
 
 - **11-23 搜索摘要与分享卡片** —— 为首页补齐中文描述、正式站规范网址与 Open Graph / Twitter 元数据；使用同源轻量 JPEG 分享图（1200 × 630），不修改 CSP、SW 预缓存或静态资源排除清单。
 

@@ -38,7 +38,14 @@
         // ==========================================
         // 2. 本地持久化 Hook (安全降级)
         // ==========================================
+        // 写入失败分类：空间满 / 浏览器禁止保存（无痕、隐私设置）
+        const storageErrorKind = (e) => {
+            const quota = e && (e.name === 'QuotaExceededError' || e.name === 'NS_ERROR_DOM_QUOTA_REACHED' || e.code === 22 || e.code === 1014);
+            return quota ? 'quota' : 'denied';
+        };
+        // 第三个返回值 storageError：null 表示正常；{ kind, at } 表示最近一次读/写失败（数据只留在内存，刷新即丢）
         const useLocalStorage = (key, initialValue) => {
+            const [storageError, setStorageError] = useState(null);
             const [storedValue, setStoredValue] = useState(() => {
                 try {
                     const item = window.localStorage.getItem(key);
@@ -53,11 +60,25 @@
             const setValue = (value) => {
                 setStoredValue(prev => {
                     const next = value instanceof Function ? value(prev) : value;
-                    try { window.localStorage.setItem(key, JSON.stringify(next)); } catch (e) {}
+                    let err = null;
+                    try { window.localStorage.setItem(key, JSON.stringify(next)); } catch (e) { err = { kind: storageErrorKind(e), at: Date.now() }; }
+                    // 更新器在渲染阶段执行，状态提示推迟到下一轮事件循环再设置
+                    setTimeout(() => setStorageError(old => (err ? err : (old ? null : old))), 0);
+                    if (err) console.warn(`Local storage write failed for ${key} (${err.kind}).`);
                     return next;
                 });
             };
-            return [storedValue, setValue];
+            return [storedValue, setValue, storageError];
+        };
+
+        // 启动时申请持久化存储：浏览器同意后，空间紧张时不会自动清掉本站 localStorage（不支持的浏览器静默跳过）
+        const requestPersistentStorage = () => {
+            try {
+                const st = typeof navigator !== 'undefined' && navigator.storage;
+                if (!st || typeof st.persist !== 'function') return;
+                const already = typeof st.persisted === 'function' ? st.persisted() : Promise.resolve(false);
+                Promise.resolve(already).then(p => (p ? true : st.persist())).catch(() => {});
+            } catch (e) {}
         };
 
         // ==========================================
@@ -12152,6 +12173,7 @@ Which option best expresses its meaning?`,
             const [playingWord, setPlayingWord] = useState(null);
             const [sidebarOpen, setSidebarOpen] = useState(false);
 
+            useEffect(() => { requestPersistentStorage(); }, []);
             // 切换页面/单元时回到页顶（长页面切走后不再落在半中腰）
             useEffect(() => { window.scrollTo(0, 0); }, [tab, activeBookId, activeUnit]);
             // 离开写作页就清掉深链目标，否则以后从抽屉进写作宝典会一直被顶到续写训练
@@ -12168,7 +12190,12 @@ Which option best expresses its meaning?`,
             };
             // ── 每位用户数据完全隔离：同一个 key 下按用户分区 ──────────
             const userPrefix = currentUser || 'guest';
-            const [allUsersData, setAllUsersData] = useLocalStorage('tt_all_users_v2', {});
+            const [allUsersData, setAllUsersData, storageError] = useLocalStorage('tt_all_users_v2', {});
+            // 写入失败提示：点"知道了"后本轮不再弹，直到某次写入成功、之后再失败才重新出现
+            const [storageWarnHidden, setStorageWarnHidden] = useState(false);
+            useEffect(() => { if (!storageError) setStorageWarnHidden(false); }, [storageError]);
+            // 备份提醒（设备级，独立 key，不进导出文件）：{ lastExportAt, snoozedAt }
+            const [backupMeta, setBackupMeta] = useLocalStorage('tt_backup_meta_v1', {});
 
             const userData     = allUsersData[userPrefix] || {};
             const masteryData  = userData.mastery   || {};
@@ -12346,7 +12373,15 @@ Which option best expresses its meaning?`,
                 a.click();
                 document.body.removeChild(a);
                 URL.revokeObjectURL(url);
+                setBackupMeta(prev => ({ ...(prev || {}), lastExportAt: Date.now() }));
             };
+            // 有学习记录、且距上次导出/上次"稍后提醒"满 7 天，今日页提醒一次
+            const BACKUP_REMIND_MS = 7 * 24 * 60 * 60 * 1000;
+            const hasLearningData = Object.values(allUsersData || {}).some(u => u && u.checkins && Object.keys(u.checkins).length > 0);
+            const backupLastTouched = Math.max(backupMeta?.lastExportAt || 0, backupMeta?.snoozedAt || 0);
+            const showBackupReminder = hasLearningData && Date.now() - backupLastTouched >= BACKUP_REMIND_MS;
+            const snoozeBackupReminder = () => setBackupMeta(prev => ({ ...(prev || {}), snoozedAt: Date.now() }));
+            const fmtBackupDate = (ts) => { const d = new Date(ts); return `${d.getMonth() + 1} 月 ${d.getDate()} 日`; };
             const importUserData = (e) => {
                 const file = e.target.files && e.target.files[0];
                 if (!file) return;
@@ -13367,6 +13402,18 @@ Which option best expresses its meaning?`,
 
                     return (
                         <div className="max-w-2xl mx-auto space-y-5">
+                            {showBackupReminder && (
+                                <div className="card p-4 bg-amber-50/80 border border-amber-100" role="status">
+                                    <p className="text-[13px] font-bold text-amber-700">💾 该备份学习数据了</p>
+                                    <p className="text-[12px] text-amber-700/80 font-medium mt-1 leading-relaxed">
+                                        学习记录只存在这台设备的浏览器里，清缓存或换手机就会丢。{backupMeta?.lastExportAt ? `上次备份是 ${fmtBackupDate(backupMeta.lastExportAt)}，` : '还没备份过，'}花 5 秒导出一份存到微信或网盘吧。
+                                    </p>
+                                    <div className="flex gap-2 mt-3">
+                                        <button onClick={exportUserData} className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-amber-500 text-white text-[12px] font-bold active:scale-95 transition-transform"><Download className="w-3.5 h-3.5" />导出备份</button>
+                                        <button onClick={snoozeBackupReminder} className="px-3.5 py-2 rounded-xl bg-white/80 text-amber-700 text-[12px] font-bold active:bg-white">7 天后再提醒</button>
+                                    </div>
+                                </div>
+                            )}
                             <div className={`card-lg p-6 md:p-8 ${allDone ? 'bg-gradient-to-br from-emerald-50 via-teal-50/80 to-white' : 'bg-gradient-to-br from-indigo-50/80 via-white to-sky-50/60'}`}>
                                 <div className="flex items-start justify-between gap-4 flex-wrap">
                                     <div>
@@ -14578,6 +14625,20 @@ Which option best expresses its meaning?`,
                                     )}
                                 </div>
 
+                                {storageError && !storageWarnHidden && (
+                                    <div className="mb-4 p-4 rounded-2xl bg-rose-50 border border-rose-200 shadow-sm" role="alert">
+                                        <p className="text-[13px] font-bold text-rose-700">⚠️ 学习记录没能保存到本设备</p>
+                                        <p className="text-[12px] text-rose-700/80 font-medium mt-1 leading-relaxed">
+                                            {storageError.kind === 'quota'
+                                                ? '浏览器存储空间已满，刚才的进度只留在当前页面里，刷新或关闭就会丢。请先导出备份，再清理手机/浏览器空间。'
+                                                : '浏览器不允许本站保存数据（可能开了无痕/隐私模式），刚才的进度只留在当前页面里，关闭就会丢。请先导出备份，或换普通模式打开。'}
+                                        </p>
+                                        <div className="flex gap-2 mt-3">
+                                            <button onClick={exportUserData} className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-rose-500 text-white text-[12px] font-bold active:scale-95 transition-transform"><Download className="w-3.5 h-3.5" />立即导出备份</button>
+                                            <button onClick={() => setStorageWarnHidden(true)} className="px-3.5 py-2 rounded-xl bg-white/80 text-rose-700 text-[12px] font-bold active:bg-white">知道了</button>
+                                        </div>
+                                    </div>
+                                )}
                                 <main className="pb-28 lg:pb-10"><div key={tab} className="page-enter">{renderMainContent()}</div></main>
                                 {audioTip && (
                                     <div onClick={() => setAudioTip(null)} className="fixed bottom-24 lg:bottom-8 left-1/2 -translate-x-1/2 z-[70] px-4 py-3 rounded-2xl bg-slate-900/95 text-white text-[12px] font-bold shadow-xl max-w-[90vw] md:max-w-md leading-relaxed cursor-pointer">

@@ -48,6 +48,7 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 |---|---|
 | `index.html` | 页面壳、中文搜索摘要、规范网址、社交分享元数据、共享内联样式、静态资源引用和 SW 注册。 |
 | `og-image.jpg` | 社交分享卡片用图（1200 × 630），不参与首屏加载或 SW 预缓存。 |
+| `robots.txt` / `sitemap.xml` | 搜索爬虫规则与站点地图，由 Cloudflare 直接服务。 |
 | `src/app.jsx` | 应用数据、组件与学习逻辑的编辑入口。 |
 | `src/main.js` / `src/globals.js` | 打包入口与 React 全局初始化。 |
 | `src/tailwind.css` / `tailwind.config.js` | 样式生成入口、扫描范围和 safelist。 |
@@ -188,6 +189,7 @@ npm run test:smoke
 ## 10. 部署
 
 - 目标平台：**Cloudflare Workers 静态资源**，配置见 `wrangler.jsonc`（静态资源目录 = 仓库根 `.`）。
+- 根目录 `robots.txt` 以 `text/plain` 提供，Service Worker 不拦截。仓库规则 `User-agent: *` / `Allow: /` 允许常规搜索爬虫（包括 Baiduspider、PetalBot），并声明 `Sitemap: https://www.tangguo.us/sitemap.xml`。Cloudflare 的 AI Crawl Control / Managed robots.txt 可在仓库内容前插入更具体的规则；当前线上托管规则禁止这两个爬虫，通配允许无法覆盖它们。如线上内容与仓库不同，请在 Cloudflare 控制台检查托管规则及这两个爬虫的访问策略。
 - **先本地 `npm ci && npm run build`，提交 `app.js` 和 `tailwind.css`，再按用户确认的 Git 流程部署到 main。** Cloudflare 直接服务已提交文件，不运行构建，不需要付费服务或构建分钟数。
 - `.assetsignore` 排除源码、node_modules、包清单和 Tailwind 配置；`_headers` 提供安全响应头。运行时无需远程框架脚本；新增资源须与 CSP 和 SW 缓存策略一致。Cloudflare 在边缘为线上页面注入 Web Analytics 信标（`static.cloudflareinsights.com/beacon.min.js`，免费功能），仓库 HTML 里没有这段脚本；CSP 只为它放行上述两个域名，`sw.js` 对信标脚本直通不缓存。本站实测信标数据 POST 到同源 `/cdn-cgi/rum`（`'self'` 已允许），`cloudflareinsights.com` 是 Cloudflare 文档要求的默认上报地址。
 
@@ -257,6 +259,8 @@ npm run test:smoke
 > 开发者寄语："找准单词记忆、短语掌握、句型掌握、阅读找答案的诀窍，反复利用好网站，就能快速提分。" 请带着"帮一个真实的高一学生提分"的目标来做每一处改动。
 
 ## 15. 更新日志
+
+- **2026-11-30 · 搜索爬虫规则**：新增仓库管理的 `robots.txt`，允许搜索抓取并指向站点地图；Service Worker 对该路径直通，避免离线时返回首页。
 
 - **2026-11-23 · 搜索摘要与分享卡片**：首页增加中文描述、规范网址 `https://www.tangguo.us/`、Open Graph 与 Twitter 大图卡片。两种卡片共用本站的 `og-image.jpg`，无需调整 CSP、SW 预缓存或静态资源排除规则。预览环境验证时直接检查预览站的 `/og-image.jpg`；元数据仍指向正式域名。
 

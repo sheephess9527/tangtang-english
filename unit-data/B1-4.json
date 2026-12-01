@@ -49,5 +49,60 @@
     {"q":"The firefighters worked hard to ___ as many people as possible from the fire.","opts":["survive","rescue","trap","damage"],"ans":1,"source":"AI生成","rat":"rescue（从危险中营救）符合“从火中救人”。survive 幸存（主语错误）；trap 困住（反义）；damage 损害（不能接人），均不符。"},
     {"q":"The flood ___ great damage to the crops and roads in the area.","opts":["made","took","did","gave"],"ans":2,"source":"AI生成","rat":"do damage to（对……造成损害）是固定搭配。make、take、give 均不与 damage to 构成该固定表达。"},
     {"q":"It was hard to ___ in the thick smoke, so they crawled close to the floor.","opts":["breath","breathing","breathed","breathe"],"ans":3,"source":"AI生成","rat":"不定式 to 后接动词原形 breathe（呼吸，动词）。breath 是名词；breathing 动名词/现在分词；breathed 过去式，均不符 to do 结构。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "After the Earthquake",
+    "text": "Last month, a terrible earthquake hit a small town, {1} (cause) great damage. Many buildings {2} (destroy) in a few seconds. The rescue team, {3} arrived within hours, worked day and night. A little boy {4} parents were trapped under the ruins kept calling for help. The rescuers {5} finally saved him were praised by everyone. People who {6} (be) trapped were taken to a safe shelter quickly. Doctors made great {7} (effort) to treat the injured, telling them to stay {8} (calm) and breathe slowly. The town is now being rebuilt, and those {9} survived will never forget the kindness they received. It was a disaster, but also {10} lesson about love and courage.",
+    "blanks": [
+      {"hint":"cause","ans":["causing"],"tag":"现在分词作结果状语"},
+      {"hint":"destroy","ans":["were destroyed"],"tag":"过去时被动（被摧毁）"},
+      {"hint":"","ans":["which"],"tag":"非限制性定语从句指物（逗号后不能用that）"},
+      {"hint":"","ans":["whose"],"tag":"定语从句表所属（男孩的父母）"},
+      {"hint":"","ans":["who","that"],"tag":"定语从句指人作主语"},
+      {"hint":"be","ans":["were"],"tag":"从句谓语跟先行词 people（复数+过去）"},
+      {"hint":"effort","ans":["efforts"],"tag":"make great efforts 固定搭配"},
+      {"hint":"calm","ans":["calm"],"tag":"stay + 形容词作表语","noChange":true},
+      {"hint":"","ans":["who","that"],"tag":"定语从句指人作主语"},
+      {"hint":"","ans":["a"],"tag":"不定冠词（一次教训）"}
+    ]
+  },
+  "reading": {
+    "title": "Dog Hero of the Landslide",
+    "genre": "新闻报道 · 灾难救援",
+    "text": "XINHUA, Tuesday — A rescue dog named Leo has become a national hero after helping save six people from a landslide in a mountain village last Friday.\n\nHeavy rain had fallen for three days before the disaster happened at about 5 a.m., when most villagers were still asleep. Mud and rocks buried more than twenty houses within minutes. Rescue teams arrived two hours later, but thick mud made the search extremely difficult.\n\nThat was when Leo went to work. Trained to smell people trapped under ruins, the four-year-old dog located six survivors in the first day, including a two-month-old baby sleeping in her mother's arms. \"Every minute matters in a rescue,\" said Leo's trainer, Mr Wang. \"Machines can lift rocks, but they cannot smell hope. Leo can.\"\n\nAll six survivors were taken to hospital and are now in stable condition. The search for two missing villagers continues.",
+    "qs": [
+      {"q":"When did the landslide happen?","opts":["At about 5 a.m. last Friday.","On Tuesday evening.","Three days before the rain.","Two hours after the rescue."],"ans":0,"skill":"新闻五要素：when","rat":"新闻导语和第二段给出时间：\"last Friday\" + \"at about 5 a.m.\"。B 是发稿时间；C 因果颠倒（雨下了三天才发生灾害）；D 顺序颠倒。"},
+      {"q":"What made the search difficult?","opts":["The cold weather.","The thick mud.","The dark night.","The broken roads."],"ans":1,"skill":"细节题：关键词定位","rat":"原文 \"thick mud made the search extremely difficult\"，直接对应 B。其余选项听起来合理，但原文没提——阅读只认原文，不认想象。"},
+      {"q":"What can we learn about Leo?","opts":["He is two months old.","He lifted rocks for the rescue team.","He found all eight villagers.","He was trained to find people under ruins."],"ans":3,"skill":"细节题：数字陷阱排除","rat":"原文 \"Trained to smell people trapped under ruins\" → D。A 的\"两个月\"是被救婴儿的年龄（数字张冠李戴）；B 是机器做的事；C \"还有两人失踪\"，说 all 就错了。"},
+      {"q":"What did Mr Wang mean by \"they cannot smell hope\"?","opts":["Machines work faster than dogs.","Dogs can find survivors that machines cannot.","Rescue work needs no machines.","Hope has a special smell."],"ans":1,"skill":"推断题：理解比喻","rat":"\"闻到希望\"是比喻：狗能嗅出被困的幸存者（=希望），机器不能。B 是这句话的合理解读。C 走极端（no machines）；D 按字面理解比喻，都是典型错误选项。"}
+    ]
+  },
+  "cloze": {
+    "title": "Drill or Real?",
+    "text": "It was an ordinary Tuesday afternoon when the ground suddenly began to {1}. At first we thought it was a heavy truck passing by, but the shaking grew {2}, and books started falling off the shelves. \"Earthquake! Get under your desks!\" our teacher shouted, her voice firm but {3}.\n\nWe had practised the safety {4} a hundred times, yet my mind went blank. It was Li Mei, my desk-mate, who {5} me down and covered my head with her arm. Between the desks, I could hear my own heart {6}.\n\nWhen the shaking paused, the teacher ordered us to {7} the building in two lines, reminding everyone not to push or {8}. On the playground, class monitors quickly {9} the students of each class. Then someone noticed that Wang Tao was {10} — he had gone to the library!\n\nBefore panic could spread, our teacher was already running back. Minutes later, the two figures appeared at the door, and the whole school burst into cheers. Wang Tao's leg was slightly {11} by a fallen shelf, and two teachers made a \"chair\" with their arms to {12} him.\n\nIt turned out to be only a moderate earthquake, and nobody was badly hurt. But that afternoon taught me more than any {13}. Disaster never makes an appointment with you; the calm and the training are what turn {14} into safety. That night, I checked our family's emergency bag — something I had always thought {15}.",
+    "qs": [
+      {"opts":["open","sink","shake","freeze"],"ans":2,"rat":"地震的第一信号：地面开始\"摇晃\"。"},
+      {"opts":["stronger","weaker","slower","softer"],"ans":0,"rat":"书从架上掉落，说明晃动越来越\"强\"。"},
+      {"opts":["calm","angry","sweet","proud"],"ans":0,"rat":"老师的声音坚定而\"镇定\"，与下文她的沉着处置一致。"},
+      {"opts":["song","game","report","drill"],"ans":3,"rat":"练过一百次的安全\"演习\"（drill），点题。"},
+      {"opts":["calmed","wrote","pulled","let"],"ans":2,"rat":"脑子空白时是同桌把我\"拉\"到桌下。"},
+      {"opts":["singing","stopping","pounding","breaking"],"ans":2,"rat":"躲在桌间听见心脏\"狂跳\"。"},
+      {"opts":["enter","leave","clean","check"],"ans":1,"rat":"晃动暂停后按两列\"撤离\"教学楼。"},
+      {"opts":["run","talk","cry","jump"],"ans":0,"rat":"疏散纪律：不推挤不\"奔跑\"。"},
+      {"opts":["taught","praised","counted","followed"],"ans":2,"rat":"到操场后班长立即\"清点\"人数，为下文发现少人铺垫。"},
+      {"opts":["missing","sleeping","crying","reading"],"ans":0,"rat":"清点后发现王涛\"不见了\"——他去了图书馆。"},
+      {"opts":["saved","touched","injured","protected"],"ans":2,"rat":"被倒下的书架\"砸伤\"了腿，所以下文老师用手搭椅抬他。"},
+      {"opts":["push","teach","carry","call"],"ans":2,"rat":"两位老师用手臂搭\"椅子\"来\"抬\"他。"},
+      {"opts":["textbook","game","exam","holiday"],"ans":0,"rat":"那个下午教给我的比任何\"课本\"都多。"},
+      {"opts":["danger","training","noise","time"],"ans":0,"rat":"镇定与训练把\"危险\"变为安全。"},
+      {"opts":["useful","expensive","interesting","unnecessary"],"ans":3,"rat":"转变结尾：曾以为应急包\"没必要\"，现在亲手检查。"}
+    ]
+  },
+  "seven": {
+    "title": "When the Ground Shakes",
+    "text": "Earthquakes strike without warning, but preparation turns panic into action. {1}\n\nIf you are indoors, remember three words: drop, cover, hold. {2} Stay away from windows, whose glass is the most common cause of injury.\n\nOnce the shaking stops, leave by the stairs. {3} It may lose power at any moment and become a trap.\n\nIf you are outdoors, the rule reverses: stay in the open. {4}\n\nFinally, prepare before the next one. Keep a family bag with water, a torch and first-aid items. {5} Practising them twice a year makes the real thing feel familiar.",
+    "options": ["Never use the lift, however long the queue on the stairs is.","Get under a solid desk, protect your head, and hold on until the shaking stops.","Knowing what to do in the first ten seconds can save your life.","Move away from buildings, trees and power lines, which may fall.","Agree on a meeting point in case family members get separated.","Most earthquakes happen only in winter.","Running downstairs during the shaking is the fastest way out."],
+    "ans": [2,1,0,3,4],
+    "rats": ["逻辑钩：开头总起后需要点明\"为什么要准备\"——头十秒的应对能救命。","话题词钩：drop, cover, hold 三个词需要展开解释——钻桌下、护头、抓稳。","话题词钩：本段讲走楼梯，对应禁忌是\"绝不用电梯\"；下文 It 指电梯。","逻辑钩：户外规则\"待在空旷处\"的具体化——远离会倒的建筑、树、电线。","话题词钩：本段讲提前准备，约定集合点与应急包并列；下文 them 指这些安排。"]
+  }
 }

@@ -49,5 +49,60 @@
     {"q":"The golden crown ___ to the ancient king who ruled this land.","opts":["is belonged","belonged","was belonging","has been belonged"],"ans":1,"source":"AI生成","rat":"belong to 无被动、无进行，用一般过去时 belonged。is belonged、was belonging、has been belonged 均违反“belong 无被动无进行”规则。"},
     {"q":"The temple ___ over a thousand years ago still stands today.","opts":["designing","to design","designed","designs"],"ans":2,"source":"AI生成","rat":"temple 与 design 是被动且已完成的关系，用过去分词 designed 作定语。designing 主动；to design 不定式；designs 谓语形式，均不符。"},
     {"q":"What the guide told us is ___ we had never heard before.","opts":["that","which","how","what"],"ans":3,"source":"AI生成","rat":"表语从句缺宾语（heard 的宾语），用 what。that 引导表语从句不作成分；which、how 不合语义，均不符。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "A Kingdom of Stories",
+    "text": "The United Kingdom consists {1} four parts, and each has its own traditions. Last summer I visited an ancient castle {2} (locate) on a hill in Scotland. The castle, with its walls {3} (paint) hundreds of years ago, belongs {4} a noble family. What surprised me most {5} (be) its unusual architecture. Our guide, a {6} (generosity) old man, told us many puzzles about its history. The collection of old maps {7} (display) in the hall attracts many curious visitors every year. That is {8} the castle is famous for. I took many photos, some of {9} were shared online. It was a(n) {10} (forget) experience indeed.",
+    "blanks": [
+      {"hint":"","ans":["of"],"tag":"consist of 固定搭配（无被动）"},
+      {"hint":"locate","ans":["located"],"tag":"过去分词作后置定语"},
+      {"hint":"paint","ans":["painted"],"tag":"with+名词+过去分词（被画）"},
+      {"hint":"","ans":["to"],"tag":"belong to 固定搭配（主动无被动）"},
+      {"hint":"be","ans":["was"],"tag":"主语从句作主语谓语用单数（过去）"},
+      {"hint":"generosity","ans":["generous"],"tag":"冠词+___+名词 → 形容词"},
+      {"hint":"display","ans":["displayed"],"tag":"过去分词作后置定语（被展出）"},
+      {"hint":"","ans":["what"],"tag":"what 引导表语从句（for 缺宾语）"},
+      {"hint":"","ans":["which"],"tag":"介词 of + which（不能用that）"},
+      {"hint":"forget","ans":["unforgettable"],"tag":"否定前缀+able（难忘的）"}
+    ]
+  },
+  "reading": {
+    "title": "The Nail-Free Palace",
+    "genre": "说明文 · 历史建筑",
+    "text": "The Forbidden City in Beijing has stood for 600 years, surviving about 200 earthquakes — yet its wooden halls were built almost without nails. What is the secret?\n\nThe answer lies in dougong, a traditional system of wooden brackets. Carpenters cut pieces of wood so precisely that they lock into each other like a puzzle. When an earthquake shakes the ground, the joints move slightly and take in the energy, then return to their original position. In 2017, engineers built a small copy of an ancient hall and tested it on a shaking table. Even at the strongest level, the model bent but refused to fall.\n\nBegun in 1406, the palace took about one million workers fourteen years to complete. Today, this generous gift from ancient carpenters still protects the palace — proof that the wisdom of the past can be curiously modern.",
+    "qs": [
+      {"q":"What is special about the halls of the Forbidden City?","opts":["They were built with steel.","They used almost no nails.","They have never been shaken.","They were finished in one year."],"ans":1,"skill":"细节题：首段抓核心","rat":"首段 \"built almost without nails\" → B。C 与\"经历约200次地震\"矛盾；D 与末段\"十四年建成\"矛盾。"},
+      {"q":"The underlined word \"dougong\" refers to ______.","opts":["a kind of earthquake","a group of carpenters","a system of wooden brackets","a palace in Beijing"],"ans":2,"skill":"猜词题：同位语就是定义","rat":"\"dougong, a traditional system of wooden brackets\"——逗号后的同位语直接给出定义。专有名词后面跟的解释成分是猜词题的送分点。"},
+      {"q":"How do the wooden joints protect the halls during an earthquake?","opts":["They become harder than stone.","They separate and fall off safely.","They move a little and absorb the energy.","They are replaced after each earthquake."],"ans":2,"skill":"细节题：过程句定位","rat":"\"the joints move slightly and take in the energy\" → C（absorb = take in，同义改写）。B 说\"散开脱落\"与\"return to their original position\"相反。"},
+      {"q":"When was the Forbidden City started?","opts":["In 2017.","600 years after the earthquakes.","In 1406.","Fourteen years ago."],"ans":2,"skill":"时间轴题：数字对应事件","rat":"\"Begun in 1406\" → C。2017 是工程师做实验的年份；600 年是屹立的时长；14 年是建造耗时。把每个时间词旁的事件标出来，就不会张冠李戴。"}
+    ]
+  },
+  "cloze": {
+    "title": "The Bowl That Told a Story",
+    "text": "Our history teacher once gave us an unusual {1}: spend one afternoon in the city museum, choose one object, and find out its story. I dragged my feet — museums, I believed, were just rooms full of old, {2} things.\n\nWandering among bronze swords and silk paintings, I stopped, quite by {3}, in front of a small blue-and-white porcelain bowl. It was not even {4}; a long crack ran down its side, repaired with lines of gold. Why would anyone fix a broken bowl with something so {5}?\n\nThe answer changed my afternoon. A museum guide explained that the golden repair reflected an old {6}: instead of hiding damage, craftsmen honoured it. \"The crack is part of the bowl's {7},\" she said. \"It survived a fire that destroyed the whole workshop. The gold says: I am not ruined; I have {8}.\"\n\nI stood there for a long time. I thought of my own \"cracks\" — the exam I failed, the friendship I once {9}. I had always tried to hide them, treating them as pure {10}.\n\nOn my way out, I bought a postcard of the bowl and wrote on the back: \"Broken, {11} beautiful.\" My report won the highest mark in class, but that hardly {12}. What I truly carried home was a new way of {13} at things: history is not about dusty objects; it is about the human {14} inside them. And scars, whether on porcelain or on people, can be worn with {15}.",
+    "qs": [
+      {"opts":["gift","warning","excuse","assignment"],"ans":3,"rat":"老师布置的特别\"作业\"：去博物馆找一件文物的故事。"},
+      {"opts":["golden","living","priceless","lifeless"],"ans":3,"rat":"我原以为博物馆只是一屋子陈旧\"没有生气\"的东西。"},
+      {"opts":["design","mistake","accident","request"],"ans":2,"rat":"quite by accident 纯属偶然地停在瓷碗前。"},
+      {"opts":["old","whole","blue","small"],"ans":1,"rat":"下文\"一道长裂缝\"：它甚至不\"完整\"。"},
+      {"opts":["precious","cheap","soft","common"],"ans":0,"rat":"用如此\"贵重\"的金子修一只破碗，制造悬念。"},
+      {"opts":["belief","law","joke","habit"],"ans":0,"rat":"金缮背后是一种古老的\"理念\"：尊重伤痕而非掩饰。"},
+      {"opts":["history","price","shape","weight"],"ans":0,"rat":"裂缝是这只碗\"历史\"的一部分——它经历过大火。"},
+      {"opts":["finished","survived","escaped","changed"],"ans":1,"rat":"金子在说：我没有被毁，我\"幸存\"了下来。"},
+      {"opts":["won","made","valued","lost"],"ans":3,"rat":"联想到自己的裂缝：考砸的试、\"失去\"的友谊。"},
+      {"opts":["luck","art","fun","shame"],"ans":3,"rat":"过去总把伤疤藏起来，当作纯粹的\"耻辱\"。"},
+      {"opts":["yet","so","once","never"],"ans":0,"rat":"Broken, yet beautiful：破碎\"却\"美丽。"},
+      {"opts":["helped","mattered","counted","worked"],"ans":1,"rat":"得了最高分但那不\"重要\"（hardly mattered）。"},
+      {"opts":["laughing","pointing","arriving","looking"],"ans":3,"rat":"a new way of looking at things 看待事物的新方式。"},
+      {"opts":["stories","bodies","prices","names"],"ans":0,"rat":"历史是文物里的人类\"故事\"。"},
+      {"opts":["pain","pride","gold","care"],"ans":1,"rat":"伤痕可以带着\"骄傲\"示人，点题金缮精神。"}
+    ]
+  },
+  "seven": {
+    "title": "How to Really Visit a Museum",
+    "text": "Most people \"do\" a museum the way they do a supermarket: walk every aisle, glance at everything, remember nothing. {1}\n\nBefore you go, pick just one hall or three objects you want to meet. {2} Depth beats distance in a museum every time.\n\nStand still longer than feels natural. {3} Give one painting three quiet minutes and it starts talking back.\n\nRead the object, then the label. {4} Your own questions make the answers stick.\n\nOn the way out, buy nothing yet — sit for five minutes instead. {5} That short review turns a nice afternoon into a lasting memory.",
+    "options": ["Most visitors give each artwork less time than a traffic light gives cars.","Ask yourself what it is, who used it, why it survived — before the text tells you.","A museum rewards the slow visitor and punishes the hurried one.","Close your eyes and try to \"see\" the one thing that impressed you most.","Seeing less, strangely, means remembering more.","The gift shop is the most important hall of any museum.","Photographing every object is the best way to study them."],
+    "ans": [2,4,0,1,3],
+    "rats": ["比喻钩：超市式逛法被否定后，该句点出博物馆的规律——奖励慢惩罚快，总起。","逻辑钩：上句建议只挑一个厅/三件展品，该句给出悖论式理由——看得少记得多。","话题词钩：本段讲\"站得比自然更久\"，该句用红绿灯类比多数人停留之短；下文\"三分钟\"呼应。","话题词钩：本段讲先看展品再看标签，该句展开\"先自问\"的问题清单。","逻辑钩：本段讲出馆前坐五分钟，该句给出这五分钟做什么——闭眼回放最深印象。"]
+  }
 }

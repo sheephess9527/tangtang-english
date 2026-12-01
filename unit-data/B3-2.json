@@ -49,5 +49,60 @@
     {"q":"His ___ to strangers in need has won him great respect.","opts":["generous","generosity","generously","generousness"],"ans":1,"source":"AI生成","rat":"generosity（名词：慷慨）派生自 generous，one's generosity to。generous 形容词；generously 副词；generousness 非常用词，均不作名词。"},
     {"q":"The old lady was known for her ___ to everyone in the village.","opts":["kind","kindly","kindness","kinder"],"ans":2,"source":"AI生成","rat":"kindness（名词：仁慈）派生自 kind，be known for one's kindness。kind 形容词；kindly 副词；kinder 比较级，均不作名词。"},
     {"q":"It is our duty to make a ___ to building a better society.","opts":["scholarship","principle","charity","contribution"],"ans":3,"source":"AI生成","rat":"make a contribution to（为……做贡献）符合“建设更好的社会”，to 是介词。scholarship 奖学金；principle 原则；charity 慈善，均不符。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "A Life That Makes a Difference",
+    "text": "Doctor Lin Qiaozhi devoted her whole life {1} helping women and children. {2} she cared about most was her patients' health rather than fame. Born in 1901, she found {3} hard for women to receive medical training at that time, but she never gave up. It is estimated that she delivered over 50,000 babies in her {4} (life). She thought it a great honour {5} (serve) the people. Even after she retired, she made outstanding {6} (contribute) to medical charity. Her moral courage and {7} (virtuous) still inspire us today. {8} is willing to work hard, like Dr. Lin, deserves our respect. Tough as the road was, she overcame every difficulty {9} (patient). Her story proves that {10} matters is not how long you live, but how you live.",
+    "blanks": [
+      {"hint":"","ans":["to"],"tag":"devote...to doing（to是介词）"},
+      {"hint":"","ans":["what"],"tag":"What 主语从句（cared about 缺宾语）"},
+      {"hint":"","ans":["it"],"tag":"find it hard to do 形式宾语"},
+      {"hint":"life","ans":["lifetime","life"],"tag":"物主代词后填名词","noChange":true},
+      {"hint":"serve","ans":["to serve"],"tag":"think it an honour to do"},
+      {"hint":"contribute","ans":["contributions"],"tag":"make contributions to 固定搭配"},
+      {"hint":"virtuous","ans":["virtue","virtues"],"tag":"并列名词（and 前后一致）"},
+      {"hint":"","ans":["whoever"],"tag":"Whoever 引导主语从句（任何人）"},
+      {"hint":"patient","ans":["patiently"],"tag":"修饰动词用副词"},
+      {"hint":"","ans":["what"],"tag":"what 主语从句（matters 缺主语）"}
+    ]
+  },
+  "reading": {
+    "title": "The Banker of the Poor",
+    "genre": "人物传记 · 公益",
+    "text": "In 1974, economics professor Muhammad Yunus met a young mother in a Bangladesh village. She wove beautiful bamboo stools but earned only two cents a day, because she had to borrow money from a trader who then bought her stools at his own price.\n\nYunus discovered that 42 villagers together owed less than 27 dollars. He paid it from his own pocket — and could not forget how such a small sum controlled so many lives.\n\nBanks refused to lend to the poor, saying they had nothing to promise in return. So in 1983, Yunus founded Grameen Bank, which gave tiny loans to poor families, mostly women, based on trust alone. Critics predicted the money would never come back. They were wrong: over 95 percent of the loans were repaid, a better record than many normal banks.\n\nBy the time Yunus won the Nobel Peace Prize in 2006, his idea had spread to more than 100 countries. \"Poverty,\" he says, \"is not created by the poor, but by the system around them.\"",
+    "qs": [
+      {"q":"Why did the young mother earn so little?","opts":["The money lender controlled her sales.","Her stools were poorly made.","She worked only two hours a day.","She refused to borrow money."],"ans":0,"skill":"细节题：because 后找原因","rat":"\"because she had to borrow money from a trader who then bought her stools at his own price\"——被放贷者用低价控制。B 与 beautiful 矛盾；C、D 无依据。"},
+      {"q":"Why does the author mention the \"27 dollars\"?","opts":["To show how small a debt trapped many people.","To show how rich Yunus was.","To prove banks were generous.","To explain the price of bamboo stools."],"ans":0,"skill":"例子作用题：往上找观点","rat":"例子服务于它前后的观点：\"how such a small sum controlled so many lives\"——42 人的债务总共不到 27 美元，凸显\"小钱困住许多人\"。例子作用题基本都在问\"它证明了什么\"。"},
+      {"q":"What was special about Grameen Bank's loans?","opts":["They were given only to traders.","They required high interest.","They were based on trust, not promises of property.","They were never repaid."],"ans":2,"skill":"细节题：同义改写","rat":"\"gave tiny loans... based on trust alone\"，且前文说银行拒贷是因为穷人\"nothing to promise in return\"（无抵押）。D 与\"95% 还款率\"相反。"},
+      {"q":"What does Yunus believe about poverty?","opts":["The poor are lazy by nature.","It can never be reduced.","Only banks can end it.","It results from the system, not the poor themselves."],"ans":3,"skill":"观点题：末段引语","rat":"末句原话 \"not created by the poor, but by the system around them\" → D。人物传记的核心观点常放在结尾引语里。"}
+    ]
+  },
+  "cloze": {
+    "title": "The Repair Grandpa",
+    "text": "Every Saturday morning, a white-haired man sets up a small table at the gate of our community, with a sign reading \"Free Repairs\". We call him Repair Grandpa. Broken fans, dead toys, silent radios — under his screwdriver, almost everything comes back to {1}.\n\nFor my school's social practice report, I decided to {2} him. \"Why free?\" was my first question. He laughed. \"I'm a {3} engineer. My pension is enough. But skills, like machines, get rusty when {4}.\"\n\nAs we talked, an old lady brought a walking stick with a loose handle. He fixed it in three minutes, then quietly added a rubber pad to the bottom — \"so it won't {5} on wet floors,\" he explained. That detail, done without being asked, {6} me deeply.\n\nNot everyone understood him. Some said he was {7} shop owners' business; others whispered that he must want something in {8}. Repair Grandpa never argued. \"Let the work {9},\" he told me. Slowly, the community changed: a young electrician began joining him each month, and middle-school students formed a volunteer group under his {10}.\n\n\"One candle {11} nothing by lighting another,\" he said when I finished my interview. On my way home, I found myself walking more {12} — the world had not changed, but I had seen how much {13} a single, steady kindness could hold.\n\nMy report earned an A. Yet the real lesson was never on {14}: making a difference doesn't require a big stage; it starts at a small table, with a sign, every {15} morning.",
+    "qs": [
+      {"opts":["home","life","earth","market"],"ans":1,"rat":"come back to life 起死回生：坏电器全被修活。"},
+      {"opts":["interview","follow","thank","help"],"ans":0,"rat":"为社会实践报告去\"采访\"他，下文全是问答。"},
+      {"opts":["young","retired","poor","strict"],"ans":1,"rat":"有退休金——\"退休\"工程师。"},
+      {"opts":["cheap","unused","old","broken"],"ans":1,"rat":"技能如机器，\"不用\"就生锈。"},
+      {"opts":["stand","bend","stay","slip"],"ans":3,"rat":"加橡胶垫防止在湿地上\"打滑\"。"},
+      {"opts":["touched","confused","worried","amused"],"ans":0,"rat":"不被要求而做的细节深深\"打动\"了我。"},
+      {"opts":["helping","saving","copying","stealing"],"ans":3,"rat":"有人说他在\"抢\"店主的生意。"},
+      {"opts":["return","cash","secret","trouble"],"ans":0,"rat":"want something in return 图回报。"},
+      {"opts":["stop","wait","change","speak"],"ans":3,"rat":"Let the work speak：让行动自己\"说话\"。"},
+      {"opts":["pressure","guidance","control","name"],"ans":1,"rat":"学生志愿队在他的\"指导\"下成立。"},
+      {"opts":["gains","loses","means","lights"],"ans":1,"rat":"蜡烛点亮别人自己毫无\"损失\"。"},
+      {"opts":["slowly","lightly","nervously","quietly"],"ans":1,"rat":"心被点亮，脚步都变\"轻快\"。"},
+      {"opts":["money","time","warmth","space"],"ans":2,"rat":"一份持续的善意能容纳多少\"温暖\"。"},
+      {"opts":["time","purpose","display","paper"],"ans":3,"rat":"真正的收获从不在\"纸\"上（报告只是A）。"},
+      {"opts":["Sunday","summer","school","Saturday"],"ans":3,"rat":"首尾呼应：每个\"周六\"早晨的小桌子。"}
+    ]
+  },
+  "seven": {
+    "title": "Your First Step into Volunteering",
+    "text": "Many teenagers want to volunteer but never start. The reason is rarely laziness. {1}\n\nBegin smaller than you think. {2} An hour a month at a book corner counts; so does reading to one child.\n\nChoose by interest, not by image. {3} A dog lover cleaning shelters will outlast a hero chasing praise.\n\nBe reliable before being brilliant. Organizations run on people who show up. {4}\n\nFinally, reflect on what you receive. Volunteering is never one-way. {5} That discovery, volunteers say, is the real payment.",
+    "options": ["Match the work to what you already love doing.","They simply believe helping requires huge time and special skills.","A small promise kept beats a grand one broken.","You give hours, and get back skills, friends and a clearer sense of who you are.","Kindness has no minimum size.","Volunteering is only for students with top grades.","Always pick the job that looks best on a report."],
+    "ans": [1,4,0,2,3],
+    "rats": ["逻辑钩：不是懒惰，那是什么？该句给出真原因——误以为需要大量时间和特殊技能。","话题词钩：本段讲\"从小开始\"，\"善意没有最小尺寸\"点题；下文每月一小时举例。","话题词钩：本段讲按兴趣选择，该句是原则句；下文爱狗者对比逐名者。","逻辑钩：上句说组织靠\"出现的人\"运转，该句用对句总结——守住小承诺胜过打破大承诺。","代词钩：上句说志愿从不是单向的，该句展开你付出什么、收回什么；下文 That discovery 指代。"]
+  }
 }

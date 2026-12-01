@@ -19,7 +19,9 @@ function loadUnit(key) {
                 return response.json();
             })
             .then((unit) => {
-                if (!['words', 'grammar', 'sentences', 'questions'].every(field => Array.isArray(unit?.[field]))) {
+                if (!['words', 'grammar', 'sentences', 'questions'].every(field => Array.isArray(unit?.[field])) ||
+                    !Array.isArray(unit?.grammarFill?.blanks) || !Array.isArray(unit?.reading?.qs) ||
+                    !Array.isArray(unit?.cloze?.qs) || !Array.isArray(unit?.seven?.ans)) {
                     throw new Error('Invalid unit ' + key);
                 }
                 units.set(key, unit);

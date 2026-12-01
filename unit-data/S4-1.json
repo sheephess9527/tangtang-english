@@ -49,5 +49,60 @@
     {"q":"A child's natural ___ drives them to ask question after question.","opts":["curious","curiosity","curiously","cure"],"ans":1,"source":"AI生成","rat":"curiosity（名词：好奇心）派生自 curious，符合“好奇心驱使孩子不停发问”。curious 形容词；curiously 副词；cure 治愈，均不作此名词。"},
     {"q":"His answer was so ___ that nobody could tell what he really meant.","opts":["explicit","precise","ambiguous","specific"],"ans":2,"source":"AI生成","rat":"ambiguous（模棱两可的）符合“没人弄清他的真实意思”。explicit 明确的；precise 精确的；specific 具体的，语义均相反或不符。"},
     {"q":"Reflecting ___ his high school life, he realised how much he had grown.","opts":["at","for","with","on"],"ans":3,"source":"AI生成","rat":"reflect on（反思/回顾）中介词用 on。at、for、with 均不与 reflect 搭配此意。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "Looking Back on That Summer",
+    "text": "It is the first time that I {1} (write) about that unforgettable summer. When I arrived at my grandpa's village three years ago, the harvest {2} (already begin). Grandpa asked me to help, and by the end of the first day, I {3} (learn) how to use the tools. One evening, he showed me a specific box {4} he kept old photos. Looking at a vivid picture of my father as a boy, I {5} (sudden) understood: Grandpa had raised the whole family through decades of hard work. The outcome of that summer was beyond my expectation — I learned to reflect {6} what really matters in life. In contrast {7} city life, village days were simple but rich. Before I left, Grandpa gave me the box, {8} I treasure to this day. That explicit lesson — happiness lies in hard work and gratitude — {9} (shape) my life ever since. Whenever I feel lost, I recall that summer and the incident {10} changed me.",
+    "blanks": [
+      {"hint":"write","ans":["have written"],"tag":"It is the first time that + 现在完成时"},
+      {"hint":"already begin","ans":["had already begun"],"tag":"过去的过去 → 过去完成时"},
+      {"hint":"learn","ans":["had learned","had learnt"],"tag":"by the end of + 过去时间 → had done"},
+      {"hint":"","ans":["where","in which"],"tag":"定语从句（在盒子里）"},
+      {"hint":"sudden","ans":["suddenly"],"tag":"修饰动词用副词"},
+      {"hint":"","ans":["on","upon"],"tag":"reflect on 固定搭配"},
+      {"hint":"","ans":["to","with"],"tag":"in contrast to/with 固定搭配"},
+      {"hint":"","ans":["which"],"tag":"非限制性定语从句指物"},
+      {"hint":"shape","ans":["has shaped"],"tag":"ever since → 现在完成时"},
+      {"hint":"","ans":["that","which"],"tag":"定语从句指物作主语"}
+    ]
+  },
+  "reading": {
+    "title": "The Ticket in the Old Coat",
+    "genre": "记叙文 · 回望往事",
+    "text": "Cleaning out my father's closet last winter, I found a train ticket in the pocket of his oldest coat. The date printed on it was March 3rd, 1985 — the day, I suddenly realized, that he had first left his village for the city.\n\nHe had told me the story only once. He was nineteen, carrying a borrowed suitcase and exactly forty yuan. His mother had walked him to the station in the rain but refused to watch the train leave. For the first three years, he unloaded bricks by day and studied bookkeeping by night, mailing home half of everything he earned.\n\nI had always known my father as a careful, quiet accountant who never wasted a coin. Holding that thirty-year-old ticket, I finally understood the young man behind the quietness: how far he had travelled, and how much of the journey he had kept to himself.\n\nI put the ticket back where I found it. Some things belong in their pockets — but I button the coat now, whenever I pass it, the way you might steady an old soldier's shoulder.",
+    "qs": [
+      {"q":"What did the writer find in the coat?","opts":["Forty yuan.","A bookkeeping textbook.","An old train ticket.","A letter from grandmother."],"ans":2,"skill":"细节题：首段定位","rat":"\"I found a train ticket in the pocket of his oldest coat\" → C。四十元是父亲当年携带的钱，属于回忆内容，不是找到的东西。"},
+      {"q":"What did the father do during his first three years in the city?","opts":["He drove trains at night.","He opened a small shop.","He returned home every month.","He unloaded bricks and studied at night."],"ans":3,"skill":"细节题：时间范围定位","rat":"\"For the first three years, he unloaded bricks by day and studied bookkeeping by night\" → D。定位时间短语 the first three years。"},
+      {"q":"Why did the grandmother refuse to watch the train leave?","opts":["She probably could not bear the sadness.","She was angry with her son.","The rain was too heavy.","She had to work that day."],"ans":0,"skill":"推断题：情感合理延伸","rat":"雨中送到车站却不看火车开走——不是不爱，而是不忍。A 是最合理的情感推断；B 与\"walked him to the station\"矛盾；C、D 无依据。"},
+      {"q":"Why does the writer button the coat now?","opts":["To keep the ticket from falling out.","To prepare the coat for selling.","To show quiet respect for the father's journey.","To hide it from the family."],"ans":2,"skill":"句意理解题：比喻看喻体","rat":"\"the way you might steady an old soldier's shoulder\"——像扶正老兵的肩膀：这是致敬的动作。理解了比喻，就理解了扣扣子的含义。"}
+    ]
+  },
+  "cloze": {
+    "title": "The Box Under the Bed",
+    "text": "We were helping Mum clean the old apartment before moving, when I dragged a dusty wooden box from under the bed. \"Careful,\" Mum said softly. \"That was your grandfather's {1}.\"\n\nInside lay a pocket watch that no longer {2}, a stack of letters tied with string, and a black-and-white photo of a young man in a worker's uniform, grinning beside a huge machine. I had only known Grandpa as a silent old man in a wheelchair; this stranger's smile was so {3} that I laughed out loud.\n\nThe letters were from his years building a railway in the mountains, written to Grandma. His sentences were short and never romantic — reports about weather, food, and machines — yet each letter ended with the same five {4}: \"All is well. Don't {5}.\" Mum told me the truth those letters hid: the winters were brutal and food was often {6}. \"He didn't want Grandma to lose sleep,\" she said. \"That was how that generation said 'I love {7}'.\"\n\nAt the bottom of the box lay a small notebook — records of every yuan he had {8} home, month by month, for eleven years. Beside the numbers, in pencil, a single line: \"The kids must {9}.\" My mother, the first university student from her village, went quiet for a long {10}.\n\nWe didn't throw the box away, of course. It sits now on our new bookshelf, and sometimes I open it just to hold the cold {11}. Grandpa never told me he loved me; men of his time rarely {12} such things. But love does not always travel by words. Sometimes it travels by rail, by {13} money, by five repeated words in a hundred letters — quiet, heavy, and more lasting than any {14}.\n\nI wind the old watch every Sunday now. It still cannot tell the time, but it {15} something better: where I come from.",
+    "qs": [
+      {"opts":["tool","desk","treasure","work"],"ans":2,"rat":"妈妈轻声提醒：那是外公的\"宝贝\"。"},
+      {"opts":["shone","opened","closed","ticked"],"ans":3,"rat":"怀表不再\"走动\"（tick），与结尾上发条呼应。"},
+      {"opts":["bright","strange","shy","sad"],"ans":0,"rat":"照片上陌生的笑容如此\"灿烂\"，与轮椅上沉默的老人反差。"},
+      {"opts":["words","lines","letters","names"],"ans":0,"rat":"每封信都以相同的五个\"字\"结尾。"},
+      {"opts":["worry","reply","cry","wait"],"ans":0,"rat":"\"一切都好，勿\"念\"\"——All is well. Don't worry。"},
+      {"opts":["free","cold","simple","scarce"],"ans":3,"rat":"信件隐藏的真相：寒冬残酷、食物\"匮乏\"。"},
+      {"opts":["it","them","her","you"],"ans":3,"rat":"那一代人说\"我爱\"你\"\"的方式。"},
+      {"opts":["borrowed","brought","sent","saved"],"ans":2,"rat":"十一年逐月\"寄\"回家的每一块钱。"},
+      {"opts":["work","wait","return","study"],"ans":3,"rat":"铅笔小字：\"孩子们必须\"读书\"\"——下文妈妈是村里第一个大学生。"},
+      {"opts":["night","day","year","while"],"ans":3,"rat":"for a long while 沉默良久。"},
+      {"opts":["letters","notebook","watch","photo"],"ans":2,"rat":"打开盒子只为握一握那块冰凉的\"怀表\"。"},
+      {"opts":["heard","spoke","hid","wrote"],"ans":1,"rat":"那个年代的男人很少\"说出\"这类话。"},
+      {"opts":["paper","lucky","posted","pocket"],"ans":2,"rat":"爱经由铁路、经由\"寄出\"的钱旅行。"},
+      {"opts":["clock","speech","gift","song"],"ans":1,"rat":"比任何\"言语/告白\"更持久。"},
+      {"opts":["loses","costs","tells","takes"],"ans":2,"rat":"表不能报时，却\"诉说\"更好的东西：我从哪里来。"}
+    ]
+  },
+  "seven": {
+    "title": "Why Keep a Diary",
+    "text": "In an age of photos and posts, writing a private diary can seem old-fashioned. {1}\n\nA diary slows a racing day. {2} Ten quiet lines at night give shape to hours that would otherwise blur together.\n\nIt is also the most honest mirror you will ever own. {3} On paper meant for no audience, you meet your unedited self.\n\nA diary stores versions of you that memory quietly deletes. {4} Reading last year's worries teaches more about growth than any report card.\n\nStart small tonight: date, weather, one true sentence. {5} The habit, not the length, is what turns blank pages into a life's record.",
+    "options": ["Posts are written for likes; diaries are written for truth.","Yet the paper notebook offers something no app can: a conversation with yourself.","Keep it beside your pillow so the ritual survives busy weeks.","Memory keeps the plot but loses the person you were at the time.","Events rush past us faster than understanding can follow.","Diaries must be written in perfect, formal language.","A diary is useful only if someone else eventually reads it."],
+    "ans": [1,4,0,3,2],
+    "rats": ["转折钩：看似过时之后，Yet 转折——纸质日记提供 App 给不了的东西：与自己的对话。","话题词钩：本段讲日记让一天慢下来，\"事件冲过的速度快过理解\"解释为何需要；下文十行字呼应。","对照钩：本段讲最诚实的镜子，\"发帖为点赞、日记为真实\"的对仗支撑；下文\"无观众的纸\"承接。","话题词钩：本段讲日记保存被删除的你，\"记忆留情节丢掉当时的人\"解释机制；下文读去年的烦恼呼应。","话题词钩：结尾讲开始行动，\"放在枕边让仪式熬过忙碌的周\"是配套习惯设计。"]
+  }
 }

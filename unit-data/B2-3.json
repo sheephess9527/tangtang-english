@@ -49,5 +49,60 @@
     {"q":"The new app offers great ___ to students preparing for exams.","opts":["convenient","convenience","conveniently","convene"],"ans":1,"source":"AI生成","rat":"convenience（名词：方便）派生自 convenient，offer convenience to。convenient 形容词；conveniently 副词；convene 召集，均不作名词。"},
     {"q":"This new educational ___ helps students learn English on their phones.","opts":["apply","applied","application","applicable"],"ans":2,"source":"AI生成","rat":"application 取“应用程序/App”的生义（来自 apply），an educational application。apply 动词；applied 过去分词；applicable 形容词，均不作名词。"},
     {"q":"A new safety system ___ on this website since the start of this term.","opts":["has set up","set up","is setting up","has been set up"],"ans":3,"source":"AI生成","rat":"由 since 知用现在完成时；system 是被建立，用完成时被动 has been set up。其余为主动或非完成时态，均不符。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "Life Online",
+    "text": "The Internet has changed our lives greatly since it {1} (invent). Now we have easy access to {2} (inform) from all over the world. Great progress {3} (make) in online education in the past few years. It is convenient {4} students to attend classes at home. However, problems have appeared as well. Some netizens' private information {5} (steal) recently, which reminds us to update our passwords {6} (regular). Besides, a lot of fake news spreads quickly, so we should think {7} (critical) before believing anything online. Experts suggest that parents monitor {8} children spend their time online. The Internet is a tool — {9} it brings benefits or harm depends on the {10} (use) themselves.",
+    "blanks": [
+      {"hint":"invent","ans":["was invented"],"tag":"since + 过去时被动"},
+      {"hint":"inform","ans":["information"],"tag":"access to + 名词（不可数）"},
+      {"hint":"make","ans":["has been made"],"tag":"现在完成时被动（in the past few years）"},
+      {"hint":"","ans":["for"],"tag":"It is convenient for sb to do"},
+      {"hint":"steal","ans":["has been stolen","was stolen"],"tag":"recently → 完成时被动"},
+      {"hint":"regular","ans":["regularly"],"tag":"修饰动词用副词"},
+      {"hint":"critical","ans":["critically"],"tag":"修饰动词 think 用副词"},
+      {"hint":"","ans":["how","where"],"tag":"宾语从句：监督孩子如何/在哪上网"},
+      {"hint":"","ans":["whether"],"tag":"whether...or... 主语从句"},
+      {"hint":"use","ans":["users"],"tag":"冠词后名词（使用者，复数）"}
+    ]
+  },
+  "reading": {
+    "title": "Should Phones Be Banned at School?",
+    "genre": "议论文 · 互联网生活",
+    "text": "Last month, a high school in Hangzhou asked students to hand in their phones every morning. The rule quickly started a hot discussion online.\n\nSupporters say the ban helps students focus. One teacher reported that students slept earlier and talked with each other more during breaks. Research also shows that even a silent phone on the desk can pull attention away from study.\n\nHowever, others disagree. Some parents worry that they cannot reach their children in an emergency. A student representative pointed out that phones are also learning tools: \"We use them to look up words and watch teaching videos. The problem is not the phone itself, but how we use it.\"\n\nInterestingly, both sides agree on one thing: schools should teach students to manage screen time, because sooner or later, everyone has to learn to live with technology wisely.",
+    "qs": [
+      {"q":"What happened after the school made the new rule?","opts":["It caused a heated debate.","Students refused to obey it.","Parents all supported it.","Phones were banned across the city."],"ans":0,"skill":"细节题：同义改写","rat":"\"started a hot discussion online\" = caused a heated debate（同义改写：hot = heated, discussion = debate）。B、C、D 都超出原文范围。"},
+      {"q":"Which is NOT mentioned as a benefit of the ban?","opts":["Students focus better.","Students sleep earlier.","Students get higher test scores.","Students communicate more face to face."],"ans":2,"skill":"NOT题：三对一错","rat":"逐项回原文核对：A（helps students focus）✓、B（slept earlier）✓、D（talked with each other more）✓。只有 C\"成绩提高\"原文没提——听起来合理但无依据，正是 NOT 题的答案。"},
+      {"q":"What does the student representative think?","opts":["How phones are used matters most.","Phones should be banned forever.","Teaching videos waste time.","Emergencies never happen at school."],"ans":0,"skill":"观点题：引语即态度","rat":"她的原话：\"The problem is not the phone itself, but how we use it.\" → A。观点对立的文章，问谁的观点就只看谁的话，别混淆。"},
+      {"q":"What do both sides agree on?","opts":["Phones must be handed in every morning.","Technology should be avoided.","Parents should check students' phones.","Schools should teach screen-time management."],"ans":3,"skill":"细节题：agree 定位共识","rat":"末段 \"both sides agree on one thing: schools should teach students to manage screen time\" → D。末段的共识句也是全文落点。"}
+    ]
+  },
+  "cloze": {
+    "title": "Logging Off to Wake Up",
+    "text": "Last term, my grades began to slide, and I knew exactly why. Every night I told myself \"just five more minutes\" on my phone, and every night those minutes {1} into hours. Short videos were like sweets: one was never {2}.\n\nThe wake-up call came at the mid-term exam. Staring at the maths paper, I found my mind kept {3} to the videos I had watched. I got the worst score in three years. That night, I didn't touch my phone. I just sat there, feeling both angry and {4}.\n\nInstead of taking my phone away, Dad shared a piece of {5}. \"Don't fight the phone,\" he said. \"Fight the {6}. Give your brain something better to do.\" Together we worked out a plan: my phone would \"sleep\" outside my bedroom after 9:30 p.m., and I would {7} its place with things I had once loved — drawing, reading, even simply {8} out of the window.\n\nThe first week was pure {9}. My hand kept reaching for a phone that wasn't there. But slowly, the {10} faded. I finished a whole novel for the first time in two years. My sleep grew {11}, and classes felt clearer.\n\nTwo months later, my scores climbed back, but the deeper reward was the sense of {12}: I, not the screen, decided my evenings. I still enjoy my phone — it is a wonderful {13} — but it no longer plays the {14} in my life. As Dad puts it, technology makes a good servant but a {15} master.",
+    "qs": [
+      {"opts":["broke","looked","stretched","fell"],"ans":2,"rat":"\"五分钟\"总是\"拉长\"成几小时。"},
+      {"opts":["enough","sweet","free","short"],"ans":0,"rat":"短视频像糖：一个永远不够（never enough）。"},
+      {"opts":["pointing","moving","drifting","growing"],"ans":2,"rat":"考场上思绪不断\"飘回\"视频。"},
+      {"opts":["excited","relaxed","hungry","ashamed"],"ans":3,"rat":"考砸之后又气又\"羞愧\"。"},
+      {"opts":["cake","advice","paper","news"],"ans":1,"rat":"爸爸没收手机，而是给了一条\"建议\"。"},
+      {"opts":["teacher","boredom","time","game"],"ans":1,"rat":"别跟手机斗，要跟\"无聊\"斗——给大脑更好的事做。"},
+      {"opts":["fill","take","change","find"],"ans":0,"rat":"fill its place：用曾热爱的事\"填补\"手机的位置。"},
+      {"opts":["staring","jumping","shouting","climbing"],"ans":0,"rat":"甚至只是\"望\"向窗外发呆。"},
+      {"opts":["torture","fun","luck","peace"],"ans":0,"rat":"第一周手总伸向不存在的手机——纯粹的\"煎熬\"。"},
+      {"opts":["light","noise","itch","fear"],"ans":2,"rat":"那种\"手痒\"的冲动慢慢消退。"},
+      {"opts":["shorter","lighter","deeper","louder"],"ans":2,"rat":"睡眠变\"深\"，听课更清楚。"},
+      {"opts":["control","loss","humour","speed"],"ans":0,"rat":"更深的奖励是\"掌控感\"：我决定我的夜晚。"},
+      {"opts":["enemy","prize","secret","tool"],"ans":3,"rat":"手机仍是很棒的\"工具\"。"},
+      {"opts":["music","game","trick","lead"],"ans":3,"rat":"play the lead 唱主角：它不再主宰我的生活。"},
+      {"opts":["good","strange","bad","clever"],"ans":2,"rat":"谚语收尾：科技是好仆人、\"坏\"主人。"}
+    ]
+  },
+  "seven": {
+    "title": "Staying Safe Online",
+    "text": "The Internet gives teenagers a world of chances — and a world of traps. {1}\n\nGuard your personal information like your house key. {2} Once posted, a photo of your school badge or ticket can travel anywhere.\n\nUse strong and different passwords. {3} If one account leaks, the rest stay safe.\n\nThink before you believe. {4} Check the source, the date and whether other reliable sites say the same.\n\nFinally, remember that real friends knock on the front door. {5} Trust is built slowly offline — and it should be built even more slowly online.",
+    "options": ["A stranger who asks for secrets after three days of chatting is not a friend but a fisherman.","Shocking \"news\" spreads six times faster than true news.","Learning a few safety habits costs an afternoon; ignoring them can cost much more.","Your birthday, address and school name together are enough for a stranger to find you.","One key for every lock means one theft opens every door.","The Internet is too dangerous for students to use at all.","Posting more photos makes your account look more popular."],
+    "ans": [2,3,4,1,0],
+    "rats": ["逻辑钩：机会与陷阱并提后，该句点明学安全习惯的性价比，总起全文。","话题词钩：本段讲保护个人信息，该句列举生日地址校名的组合风险；下文校徽照片呼应。","比喻钩：本段是密码=钥匙的比喻，\"一把钥匙开所有锁\"承接；下文\"一个泄露其余安全\"对照。","话题词钩：本段讲\"先思考再相信\"，该句给数据——耸动假消息传播快六倍。","比喻钩：上句\"真朋友敲前门\"，该句用\"渔夫\"比喻网上套近乎的陌生人。"]
+  }
 }

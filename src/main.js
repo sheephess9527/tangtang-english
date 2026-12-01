@@ -65,6 +65,8 @@ function watchServiceWorkerUpdates(serviceWorker) {
         } catch {
             return;
         }
+        if (!registration) return;
+
         const observeInstalling = () => {
             registration.installing?.addEventListener('statechange', render);
         };

@@ -49,5 +49,60 @@
     {"q":"Trade brings ___ benefits to both sides, helping each other grow.","opts":["inclusive","mutual","joint","initial"],"ans":1,"source":"AI生成","rat":"mutual 取“相互的”生义，mutual benefits（互利）。inclusive 包容的；joint 共同的；initial 最初的，均不符。"},
     {"q":"The country invested heavily in ___ such as roads and bridges.","opts":["harmony","stability","infrastructure","reform"],"ans":2,"source":"AI生成","rat":"infrastructure 取“基础设施”的生义，如道路和桥梁。harmony 和谐；stability 稳定；reform 改革，均不符。"},
     {"q":"Working together, we can build a more ___ and peaceful world.","opts":["mutual","joint","initial","prosperous"],"ans":3,"source":"AI生成","rat":"prosperous（繁荣的）派生自 prosperity，a more prosperous world（更繁荣的世界）。mutual 相互的；joint 共同的；initial 最初的，均不符。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "A Shared Future for Mankind",
+    "text": "Only when nations work together {1} the world enjoy real stability. In recent years, China has taken the initiative {2} (promote) international cooperation. The Belt and Road projects, many of {3} focus on green development, have benefited dozens of countries. Not until people share resources fairly {4} true equality be achieved. Sustainable development is a case {5} everyone's interests are connected: no country can tackle climate change alone. Through joint {6} (consult), countries have reached agreements on cutting emissions. Diversity should be respected — differences in culture make the world colourful rather than {7} (divide). As a Chinese saying {8} (go), \"A single flower does not make a spring.\" The reforms we carry out today are {9} (joint) shaping tomorrow. Harmony, in the end, is not the absence of differences, but the wisdom {10} (live) with them.",
+    "blanks": [
+      {"hint":"","ans":["can","will"],"tag":"Only when 句首 → 主句倒装"},
+      {"hint":"promote","ans":["to promote"],"tag":"take the initiative to do"},
+      {"hint":"","ans":["which"],"tag":"many of which（介词后指物）"},
+      {"hint":"","ans":["can","will"],"tag":"Not until 句首 → 主句倒装"},
+      {"hint":"","ans":["where"],"tag":"where 引导抽象地点定语从句"},
+      {"hint":"consult","ans":["consultation","consultations"],"tag":"形容词后填名词"},
+      {"hint":"divide","ans":["divided"],"tag":"rather than 后保持形容词化（分裂的）"},
+      {"hint":"go","ans":["goes"],"tag":"谚语说 → 一般现在时三单"},
+      {"hint":"joint","ans":["jointly"],"tag":"修饰动词用副词"},
+      {"hint":"live","ans":["to live"],"tag":"不定式作定语（与差异共处的智慧）"}
+    ]
+  },
+  "reading": {
+    "title": "A Library at the End of the World",
+    "genre": "说明文 · 共享世界",
+    "text": "Halfway between Norway and the North Pole, buried 120 metres inside a frozen mountain, lies a library that holds no books. Its shelves store seeds.\n\nThe Svalbard Global Seed Vault opened in 2008 with a simple mission: keep a backup copy of the world's crops, so that no war, disaster or accident could ever wipe out the plants humanity depends on. Today it protects more than 1.2 million seed samples — rice from Asia, beans from South America, wheat from the Middle East — donated by nearly every country on Earth.\n\nThe location was chosen with care. The Arctic cold keeps the vault naturally frozen even if the power fails, and the mountain stands high enough to stay dry even if all the ice on the planet melted.\n\nThe vault made history in 2015. After war damaged a seed bank in Syria, scientists withdrew their stored samples from Svalbard, regrew the crops elsewhere, and later returned fresh seeds to the vault — proof that the system works.\n\nCountries that disagree about almost everything all keep seeds side by side in the same cold room. As one scientist joked, \"It may be the most peaceful place on Earth.\"",
+    "qs": [
+      {"q":"What is the mission of the Seed Vault?","opts":["To grow crops in the Arctic.","To keep a backup of the world's crops.","To sell rare seeds to farmers.","To study the frozen mountain."],"ans":1,"skill":"细节题：mission 冒号后","rat":"\"a simple mission: keep a backup copy of the world's crops\" → B。冒号后面就是使命的内容。"},
+      {"q":"Why was the Arctic location chosen?","opts":["It is close to every country.","It has the best soil for seeds.","It is easy for tourists to visit.","It stays cold and dry even in the worst cases."],"ans":3,"skill":"细节题：段落主旨句","rat":"\"The Arctic cold keeps the vault naturally frozen even if the power fails, and... stay dry even if all the ice melted\" → D。两个 even if 给出双保险。"},
+      {"q":"What happened in 2015?","opts":["The vault was damaged by war.","Syria donated its first seeds.","Stored seeds were withdrawn, regrown and returned.","The vault was moved to Syria."],"ans":2,"skill":"细节题：时间定位+过程排序","rat":"取出→异地重种→送回新种子，三步齐全的是 C。A 偷换对象：被战争损坏的是叙利亚的种子库，不是斯瓦尔巴金库。"},
+      {"q":"What does the scientist's joke suggest about the vault?","opts":["It is too cold for arguments.","Cooperation there rises above political differences.","No one is allowed to speak inside.","Peaceful countries own more seeds."],"ans":1,"skill":"句意理解题：上文是谜底","rat":"上句：\"Countries that disagree about almost everything all keep seeds side by side\"——连彼此对立的国家都在这里并肩存种，合作超越了分歧，所以说它\"最和平\"。"}
+    ]
+  },
+  "cloze": {
+    "title": "One Village, Many Flags",
+    "text": "The international youth camp placed six of us in one cabin: a Kenyan, a Brazilian, a German, two Thais and me. Our first task sounded impossible — design and build a working water filter in five days, for the camp's \"Global Challenge\" {1}.\n\nDay one nearly ended us. Lucas wanted to start building {2}; Anna insisted on a complete plan first. Waan spoke little English and stayed {3}, while I, afraid of conflict, agreed with everyone in turn — which helped {4}. By evening we had two half-plans, zero filters and one big {5}.\n\nThe turnaround came from Kioko. He gathered us in a circle and set down a rule from his grandmother's village: one stick speaks. \"Whoever holds the stick talks; the rest {6}. The stick makes no one big, no one {7}.\" It sounded childish. It worked like {8}. Forced to listen, we discovered Waan wasn't shy at all — she was our only member who had actually {9} a sand filter, back home after the floods.\n\nWith Waan's experience, Anna's plan, Lucas's quick hands and Kioko's stick, the pieces finally {10}. I found my role too: translating not languages, but tempers — the bridge between \"do it now\" and \"think it {11}\".\n\nOur filter finished second. Standing under six flags at the closing ceremony, I realized the {12} had designed the task on purpose: no single nation's method could win it {13}.\n\nOn my last night, Kioko gave me the stick as a gift. It lies on my desk now, and I brought its rule to our class meetings, where it quietly {14} miracles every week. The world's problems — water, climate, peace — are all group projects. And the first step of every group project, I learned in that cabin, is the same: pass the stick, and truly {15}.",
+    "qs": [
+      {"opts":["prize","event","exam","story"],"ans":1,"rat":"露营的\"全球挑战\"活动项目。"},
+      {"opts":["later","slowly","immediately","alone"],"ans":2,"rat":"卢卡斯要\"立刻\"动手，与安娜的先规划冲突。"},
+      {"opts":["angry","busy","happy","silent"],"ans":3,"rat":"英语不多的宛保持\"沉默\"，伏笔。"},
+      {"opts":["everyone","a little","a lot","nobody"],"ans":3,"rat":"我轮流附和每个人——这\"谁也帮不了\"，反讽。"},
+      {"opts":["idea","dinner","plan","argument"],"ans":3,"rat":"一天下来：两个半截方案、零个过滤器、一场大\"争吵\"。"},
+      {"opts":["leave","vote","listen","laugh"],"ans":2,"rat":"持棍者说话，其余人\"倾听\"。"},
+      {"opts":["loud","small","wrong","last"],"ans":1,"rat":"木棍让没人变大、也没人变\"小\"——平等发言。"},
+      {"opts":["magic","a toy","a game","a rule"],"ans":0,"rat":"听起来幼稚，效果却如\"魔法\"。"},
+      {"opts":["built","drawn","seen","sold"],"ans":0,"rat":"宛是唯一真正\"造过\"沙滤器的人——洪水后在家乡。"},
+      {"opts":["fitted","broke","fell","moved"],"ans":0,"rat":"各人所长拼合，碎片终于\"咬合\"（fitted together）。"},
+      {"opts":["over","twice","through","out"],"ans":2,"rat":"think it through 想透彻，与 do it now 对照。"},
+      {"opts":["teachers","parents","winners","organizers"],"ans":3,"rat":"\"主办方\"有意如此设计任务。"},
+      {"opts":["fast","alone","again","fairly"],"ans":1,"rat":"任何单一国家的方法都无法\"独自\"取胜，主旨句。"},
+      {"opts":["sells","needs","hides","works"],"ans":3,"rat":"木棍规则每周在班会上\"创造\"奇迹（works miracles）。"},
+      {"opts":["win","listen","talk","build"],"ans":1,"rat":"合作第一步：传出木棍，真正\"倾听\"，点题。"}
+    ]
+  },
+  "seven": {
+    "title": "The Craft of Working in a Team",
+    "text": "Group projects have a bad name: one person works, three watch, everyone shares the grade. {1}\n\nAgree on the goal before dividing the work. {2} Ten minutes of alignment saves ten days of rework.\n\nSplit tasks by strength, but rotate the boring ones. {3} Fairness in small things keeps energy alive for big ones.\n\nDisagree with ideas, never with people. {4} Teams that argue well outperform teams that never argue at all.\n\nClose every meeting with one sentence per person: what I will finish, and by when. {5} Clear promises, publicly made, quietly replace the need for anyone to chase anyone.",
+    "options": ["\"That plan has a gap\" opens a discussion; \"you always mess up\" closes one.","Teams fail less from laziness than from members quietly imagining different destinations.","Yet the skill of working together decides more careers than any single subject on your report card.","Nobody should own the fun parts forever, and nobody should live in the footnotes.","The sentence takes ten seconds and removes a week of confusion.","The best teams are those where nobody ever disagrees.","Grades should always go to the fastest member alone."],
+    "ans": [2,1,3,0,4],
+    "rats": ["转折钩：小组作业名声不好之后，Yet 转折——协作技能决定的职业生涯比任何一科都多。","话题词钩：本段讲先对齐目标，\"团队失败多因成员默想不同目的地\"解释原因；下文十分钟对齐呼应。","话题词钩：本段讲按强项分工+轮换无聊活，\"没人永远占有趣的、没人常住脚注\"是公平句。","话题词钩：本段讲对事不对人，\"计划有漏洞开启讨论、你总搞砸关闭讨论\"是正反例。","代词钩：上句要求每人一句承诺，该句评价——十秒钟消除一周混乱；下文\"公开的承诺\"承接。"]
+  }
 }

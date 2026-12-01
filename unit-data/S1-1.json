@@ -49,5 +49,60 @@
     {"q":"Honesty is an important ___ of his character that everyone admires.","opts":["objective","property","conclusion","circumstance"],"ans":1,"source":"AI生成","rat":"property 取“特性/属性”的生义（熟义是“财产”），a property of his character（他性格的特质）。objective 目标；conclusion 结论；circumstance 环境，均不符。"},
     {"q":"The doctors carefully studied the ___ taken from the patient's blood.","opts":["objective","conclusion","extract","circumstance"],"ans":2,"source":"AI生成","rat":"extract 取“提取物”的生义（熟义是“拔出”），the extract from blood（从血液中提取的物质）。objective 目标；conclusion 结论；circumstance 环境，均不符。"},
     {"q":"After many experiments, the scientists came to an important ___.","opts":["conclude","concluded","concluding","conclusion"],"ans":3,"source":"AI生成","rat":"conclusion（名词：结论）派生自 conclude，come to a conclusion（得出结论）。conclude 动词；concluded 过去分词；concluding 分词，均不作名词。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "Tu Youyou and Her Great Discovery",
+    "text": "Tu Youyou, {1} won the Nobel Prize in 2015, is a scientist committed to {2} (fight) malaria. In the 1960s, the disease was spreading, and under no circumstances {3} scientists allowed to give up the research. Tu and her team read thousands of ancient books, many of {4} recorded traditional Chinese medicine. After 190 failed experiments, they finally made a {5} (remark) discovery — artemisinin. The medicine, {6} (obtain) from a common plant, has saved millions of lives. It was a profound achievement {7} changed the world. Tu once said that honours belonged to the whole team, {8} showed her modesty. Her academic spirit — never stop {9} (evaluate) and improving — is worth {10} (learn) from by every student.",
+    "blanks": [
+      {"hint":"","ans":["who"],"tag":"非限制性定语从句指人（逗号后不能用that）"},
+      {"hint":"fight","ans":["fighting"],"tag":"be committed to + doing"},
+      {"hint":"","ans":["were"],"tag":"否定短语句首 → 部分倒装"},
+      {"hint":"","ans":["which"],"tag":"many of which（介词后不能用that）"},
+      {"hint":"remark","ans":["remarkable"],"tag":"冠词后接形容词+名词"},
+      {"hint":"obtain","ans":["obtained"],"tag":"过去分词作定语（被提取）"},
+      {"hint":"","ans":["that","which"],"tag":"定语从句指物作主语"},
+      {"hint":"","ans":["which"],"tag":"非限制性定语从句指代整件事"},
+      {"hint":"evaluate","ans":["evaluating"],"tag":"stop doing（停止做）"},
+      {"hint":"learn","ans":["learning"],"tag":"be worth doing 死规定"}
+    ]
+  },
+  "reading": {
+    "title": "The Girl Who Waited in the Forest",
+    "genre": "人物传记 · 杰出人物",
+    "text": "In 1960, a 26-year-old English woman walked into a forest in Tanzania with little more than a notebook and a pair of binoculars. Her name was Jane Goodall, and she had no university degree at the time — only patience that seemed to have no limit.\n\nFor months, the wild chimpanzees ran away whenever she appeared. Goodall simply sat at a distance, day after day, until the animals accepted her presence. What she then observed changed science forever: a chimpanzee stripping leaves off a stick to fish termites out of a nest. Animals, she proved, could make and use tools — an ability scientists had believed belonged to humans alone.\n\nSome experts attacked her methods; she had given the chimps names instead of numbers, which was considered unscientific. Goodall stood firm, arguing that animals have personalities and emotions.\n\nNow in her nineties, she still travels the world, telling young people: \"What you do makes a difference, and you have to decide what kind of difference you want to make.\"",
+    "qs": [
+      {"q":"What helped Goodall succeed in the forest most?","opts":["Her endless patience.","Her university training.","Her modern equipment.","Her large research team."],"ans":0,"skill":"细节题：抓评价性语句","rat":"首段点明她当时没有学位，\"only patience that seemed to have no limit\"；第二段\"day after day\"再次呼应。B 与原文相反；C、D 无依据。"},
+      {"q":"Why was her discovery about the stick important?","opts":["It showed tool use was not just a human ability.","It proved chimps eat only termites.","It invented a new fishing method.","It made sticks valuable to science."],"ans":0,"skill":"细节题：破折号后是意义","rat":"\"an ability scientists had believed belonged to humans alone\"——过去以为只有人类会用工具，她的观察推翻了这一点。长难句先找主干再看破折号补充。"},
+      {"q":"Why did some experts criticize Goodall?","opts":["She stayed in the forest too long.","She had no notebook.","She refused to publish her findings.","She gave the chimps names."],"ans":3,"skill":"细节题：分号后接原因","rat":"\"she had given the chimps names instead of numbers, which was considered unscientific\" → D。A、B、C 均无原文依据。"},
+      {"q":"What quality does Goodall's story best show?","opts":["Humour and luck.","Wealth and power.","Patience and independent thinking.","Speed and strength."],"ans":2,"skill":"品质推断题：用事例反推","rat":"几个月的等待=patience；面对批评 stood firm、坚持己见=独立思考。品质题必须有原文事例支撑，逐项验证。"}
+    ]
+  },
+  "cloze": {
+    "title": "One Hundred and Ninety Failures",
+    "text": "In our chemistry class hung a poster: \"Experiment No. 191\". For a whole term, nobody knew what it {1}. On the last day before the winter holiday, Ms Zhou finally told us the story behind it.\n\n\"In the 1960s,\" she began, \"malaria was killing thousands, and a team of Chinese scientists was asked to find a {2}. Their leader was a quiet woman named Tu Youyou.\" The team tested herb after herb, method after method. One hundred and ninety experiments {3}, one after another.\n\n\"Imagine failing every day for years,\" Ms Zhou said. \"What would keep you {4}?\" The classroom was silent. She continued: Tu turned to ancient medical books, and in a text written 1,600 years ago, a single {5} caught her eye — the herb should be soaked cold, not boiled. Heat, she realized, might be {6} the active substance all along.\n\nExperiment No. 191 {7}. The extract killed the malaria parasite completely. To make sure the medicine was {8} for patients, Tu and her colleagues tested it on themselves first. Years later, this discovery would save millions of lives and win China its first Nobel Prize in {9}.\n\n\"Now you know why the poster says 191, not 190,\" Ms Zhou smiled. \"Because the difference between a failure and a discovery is often just {10} more try.\"\n\nI copied the number into my notebook. Whenever a maths problem {11} me now, I look at it. Failure, I have come to understand, is not the {12} of success; it is the raw material success is {13} from. The scientists we admire were not people who never {14}; they were people who organized their failures, learned from each one, and kept walking until the wall became a {15}.",
+    "qs": [
+      {"opts":["cost","showed","hid","meant"],"ans":3,"rat":"整整一学期没人知道 191 \"意味着\"什么，悬念开场。"},
+      {"opts":["reason","cure","plant","way"],"ans":1,"rat":"疟疾夺命，任务是找到\"治疗方法\"。"},
+      {"opts":["succeeded","failed","continued","improved"],"ans":1,"rat":"190 次实验接连\"失败\"，呼应标题。"},
+      {"opts":["waiting","thinking","changing","going"],"ans":3,"rat":"keep you going：什么支撑你\"继续\"。"},
+      {"opts":["picture","sentence","page","word"],"ans":1,"rat":"古籍中一\"句\"话引起注意：冷浸而非煮沸。"},
+      {"opts":["creating","destroying","hiding","testing"],"ans":1,"rat":"高温一直在\"破坏\"有效成分——转机的科学解释。"},
+      {"opts":["worked","began","stopped","ended"],"ans":0,"rat":"第 191 号实验\"成功了\"，一词千钧。"},
+      {"opts":["cheap","safe","ready","easy"],"ans":1,"rat":"为确保对病人\"安全\"，先在自己身上试药。"},
+      {"opts":["medicine","peace","physics","literature"],"ans":0,"rat":"屠呦呦获中国首个诺贝尔\"生理学或医学\"奖。"},
+      {"opts":["no","the","one","any"],"ans":2,"rat":"失败与发现之间常常只差\"一\"次再试。"},
+      {"opts":["helps","bores","beats","reminds"],"ans":2,"rat":"每当数学题\"难住\"我，就看看那个数字。"},
+      {"opts":["mother","result","opposite","price"],"ans":2,"rat":"失败不是成功的\"对立面\"。"},
+      {"opts":["kept","far","free","built"],"ans":3,"rat":"失败是成功得以\"建成\"的原材料。"},
+      {"opts":["failed","worked","slept","asked"],"ans":0,"rat":"伟大科学家不是从不\"失败\"的人。"},
+      {"opts":["wall","door","prize","road"],"ans":1,"rat":"坚持走下去，墙终会变成\"门\"。"}
+    ]
+  },
+  "seven": {
+    "title": "Setting Goals That Actually Work",
+    "text": "Every January, notebooks fill with resolutions; every February, they close. {1}\n\nMake the goal specific enough to photograph. {2} A camera could capture the second; it could never capture the first.\n\nAttach a number and a date. \"Read more\" is a wish. {3}\n\nBreak it until it fits in a day. A yearly goal is steered weekly and won daily. {4}\n\nFinally, prepare for the broken day — it will come. {5} Champions, one coach said, are simply people whose restarts outnumber their breakdowns.",
+    "options": ["\"Read twelve books by December\" is a plan.","Ask what today's smallest possible step is, and do that first.","The difference between dreamers and achievers is usually not effort but design.","Missing once is an accident; missing twice is the start of a new habit — restart within a day.","\"Get fit\" is a fog; \"jog fifteen minutes before breakfast\" is a picture.","Telling nobody about your goal guarantees success.","Goals about study matter more than goals about health."],
+    "ans": [2,4,0,1,3],
+    "rats": ["逻辑钩：一月写二月合的现象后，该句诊断病因——差别在设计不在努力，总起全文。","比喻钩：本段\"具体到能拍照\"，雾 vs 画面的对照句点题；下文 camera 直接呼应。","对照钩：上句\"read more 是愿望\"，该句补对仗下联——十二本书+期限是计划。","话题词钩：本段讲拆到一天以内，\"今天最小的一步\"是操作方法。","话题词钩：本段讲准备破功日，\"错一次是意外错两次是新习惯\"给出重启规则；下文 restarts 呼应。"]
+  }
 }

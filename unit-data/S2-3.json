@@ -49,5 +49,60 @@
     {"q":"There is a close ___ between healthy food and a long life.","opts":["associate","association","associated","associating"],"ans":1,"source":"AI生成","rat":"association（名词：关联）派生自 associate，a close association between（……之间的密切关联）。associate 动词；associated 过去分词；associating 分词，均不作此名词。"},
     {"q":"This dish ___ mainly of fresh fish and a little salt.","opts":["is consisted","is consisting","consists","has consisted"],"ans":2,"source":"AI生成","rat":"consist of 无被动、无进行，用一般现在时 consists。is consisted、is consisting 违反规则；has consisted 完成时此处也不自然，均不符。"},
     {"q":"Traditional Chinese food is well known for its ___ taste and healthy ingredients.","opts":["stable","minimum","slippery","exceptional"],"ans":3,"source":"AI生成","rat":"exceptional taste（卓越的口味）符合“中国传统食物以美味和健康食材著称”。stable 稳定的；minimum 最小的；slippery 滑的，均不符。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "The Art of Chinese Cuisine",
+    "text": "Chinese cuisine, {1} is famous worldwide, consists {2} eight major styles. Each style is closely associated {3} its local climate and culture. In the south, people prefer rice, {4} in the north, wheat is the main food. A proper Chinese dinner usually includes a minimum {5} four dishes and one soup. My aunt, an {6} (exception) cook, says the trick lies in balance: colour, smell and taste must all {7} (consider). She gives priority to fresh ingredients and never uses {8} (freeze) food. Last week she made an elegant dish {9} (call) \"Buddha Jumps over the Wall\", which consumed five hours. Modest as she is, she admits her cooking {10} (improve) greatly over the years.",
+    "blanks": [
+      {"hint":"","ans":["which"],"tag":"非限制性定语从句指物"},
+      {"hint":"","ans":["of"],"tag":"consist of（无被动）"},
+      {"hint":"","ans":["with"],"tag":"be associated with 固定搭配"},
+      {"hint":"","ans":["while"],"tag":"while 表对比（南米北面）"},
+      {"hint":"","ans":["of"],"tag":"a minimum of + 数字"},
+      {"hint":"exception","ans":["exceptional"],"tag":"冠词+___+名词 → 形容词"},
+      {"hint":"consider","ans":["be considered"],"tag":"情态动词被动"},
+      {"hint":"freeze","ans":["frozen"],"tag":"过去分词作定语（被冷冻的）"},
+      {"hint":"call","ans":["called"],"tag":"过去分词作后置定语（被称为）"},
+      {"hint":"improve","ans":["has improved"],"tag":"over the years → 现在完成时"}
+    ]
+  },
+  "reading": {
+    "title": "Why Do We Eat With Chopsticks?",
+    "genre": "说明文 · 饮食文化",
+    "text": "Every day, more than 1.5 billion people pick up two thin sticks to eat — yet few stop to ask where chopsticks came from.\n\nThe oldest known pair, made of bronze, was found in a Chinese tomb dating back over 3,000 years. But early chopsticks were probably kitchen tools rather than eating tools: cooks used them to reach into boiling pots. Scholars believe they moved to the dinner table around 2,000 years ago, partly thanks to the philosopher Confucius. He taught that knives, which reminded people of killing, had no place at a peaceful meal. Food began to be cut small in the kitchen, and chopsticks fitted the new style perfectly.\n\nThe slim tools then travelled with Chinese culture to Korea, Japan and Vietnam, each country adjusting them slightly — metal in Korea, shorter and pointed in Japan.\n\nMore than a way of eating, chopsticks carry a philosophy: harmony at the table, and a meal designed for sharing rather than cutting apart.",
+    "qs": [
+      {"q":"What were early chopsticks probably used for?","opts":["Fighting at war.","Cooking in the kitchen.","Writing on bamboo.","Measuring food."],"ans":1,"skill":"细节题：rather than 辨主次","rat":"\"early chopsticks were probably kitchen tools rather than eating tools: cooks used them to reach into boiling pots\" → B。rather than 后面是被否定的一项，别选反。"},
+      {"q":"How did Confucius influence the use of chopsticks?","opts":["He invented the first bronze pair.","He brought chopsticks to Japan.","He asked cooks to serve bigger pieces.","His teaching helped remove knives from the table."],"ans":3,"skill":"细节题：人物贡献定位","rat":"\"He taught that knives... had no place at a peaceful meal\"——孔子的思想让刀退出餐桌，食物切小、筷子登场。C 与\"cut small\"相反。"},
+      {"q":"What is different about Japanese chopsticks?","opts":["They are shorter and pointed.","They are made of metal.","They are longer than Chinese ones.","They are used only in kitchens."],"ans":0,"skill":"细节题：国别对应","rat":"\"metal in Korea, shorter and pointed in Japan\"——金属的是韩国，短而尖的是日本。两国特征交叉设错，对应要准。"},
+      {"q":"What does the last paragraph mainly tell us?","opts":["Chopsticks carry cultural meaning beyond eating.","Chopsticks are hard to make.","Sharing food is unhealthy.","Knives are better for big meals."],"ans":0,"skill":"段落大意题：首句","rat":"末段首句 \"More than a way of eating, chopsticks carry a philosophy\" → A。more than 结构表明\"不止于此\"，后文的和谐、分享是具体内容。"}
+    ]
+  },
+  "cloze": {
+    "title": "Grandma's Secret Ingredient",
+    "text": "Everyone in our family agrees on one thing: nobody can copy Grandma's braised pork. My aunt followed the recipe {1}; my father even videotaped the whole process. Their dishes were good — but never {2}.\n\nThis winter, I decided to solve the mystery. I moved into Grandma's kitchen for the holiday, notebook in hand, determined to record every {3}.\n\nDay one taught me humility. \"How much soy sauce?\" I asked, pen ready. \"Enough,\" she said. \"How long do we cook it?\" \"Until it's {4}.\" My scientific notebook was filling up with useless {5}.\n\nSo I put down the pen and simply {6}. And slowly, I began to see the invisible: she pressed the meat with one finger to test its softness; she listened to the bubbling sound and turned down the fire at a certain {7}; she tasted the sauce with her eyes half-closed, adding a pinch of sugar not by rule but by {8}. Thirty years of cooking lived in her fingertips, not in any {9}.\n\nOn New Year's Eve, under her watch, I cooked the dish myself. When the family took the first bite, the table went quiet — then everyone {10} at once. \"Ninety percent Grandma!\" my uncle announced. Grandma shook her head, smiling: \"One hundred percent {11}. She added something I never had — patience learned young.\"\n\nLater, washing dishes together, I asked for her secret ingredient one last time. She wiped her hands and pointed at the empty chairs around the table. \"Cooking for people you {12},\" she said, \"makes your hands careful. That is the whole {13}.\"\n\nI wrote it — the only line in my notebook that {14}. Some knowledge passes through books; the best of it passes through {15}, one winter kitchen at a time.",
+    "qs": [
+      {"opts":["exactly","quickly","proudly","partly"],"ans":0,"rat":"姑姑\"一丝不苟\"照着菜谱做，仍复刻不出。"},
+      {"opts":["ready","cheap","hers","hot"],"ans":2,"rat":"都不错，但从来不是\"她的味道\"。"},
+      {"opts":["word","price","step","dish"],"ans":2,"rat":"带着笔记本决心记下每个\"步骤\"。"},
+      {"opts":["right","dark","soft","sweet"],"ans":0,"rat":"\"炖到什么时候？\"\"到\"对了\"为止\"——只可意会。"},
+      {"opts":["numbers","pictures","recipes","answers"],"ans":3,"rat":"笔记本写满无用的\"答案\"（全是 enough/until right）。"},
+      {"opts":["waited","watched","cooked","asked"],"ans":1,"rat":"放下笔，改为纯粹地\"观察\"，转折点。"},
+      {"opts":["time","point","smell","pitch"],"ans":3,"rat":"听气泡声在某个\"声调\"变化时调小火——用耳朵做菜。"},
+      {"opts":["memory","weight","chance","clock"],"ans":0,"rat":"加糖不靠规则靠\"记忆/手感\"。"},
+      {"opts":["video","kitchen","family","finger"],"ans":0,"rat":"三十年功夫在指尖，不在任何\"录像\"里，呼应爸爸录像的失败。"},
+      {"opts":["left","talked","stopped","stood"],"ans":1,"rat":"先安静后全桌同时\"说起话来\"，好评如潮。"},
+      {"opts":["wrong","lucky","herself","mine"],"ans":2,"rat":"奶奶纠正：百分之百是\"她自己\"——孙女加入了自己的东西。"},
+      {"opts":["love","know","miss","feed"],"ans":0,"rat":"为你\"爱\"的人做饭，手自然仔细。"},
+      {"opts":["secret","recipe","story","trick"],"ans":0,"rat":"这就是全部的\"秘方\"，回应标题。"},
+      {"opts":["mattered","rhymed","failed","changed"],"ans":0,"rat":"笔记本里唯一\"重要\"的一行。"},
+      {"opts":["schools","hands","books","years"],"ans":1,"rat":"最好的知识经由\"双手\"相传，点题。"}
+    ]
+  },
+  "seven": {
+    "title": "Eating Well on a Student Schedule",
+    "text": "Between early classes and late homework, students often feed themselves as an afterthought. {1}\n\nNever negotiate with breakfast. {2} Skipping it borrows energy from the morning and repays with a foggy brain.\n\nColour your plate. {3} Each colour tends to carry a different family of nutrients.\n\nSnack by design, not by vending machine. {4} What sits in your drawer at four p.m. decides what you eat at four p.m.\n\nDrink water before you feel thirsty. {5} By the time the throat complains, focus has already dropped.\n\nFood is not a break from studying, students forget; it is part of the studying.",
+    "options": ["A simple rule: three colours at lunch, and greens twice a day.","Thirst is a late messenger.","Yet the brain doing all that studying is built from what you eat.","Keep fruit and nuts within reach, and let chips stay in the shop.","It is the meal your morning classes will spend, hour by hour.","Coffee can safely replace both breakfast and sleep.","Eating the same food every day is the healthiest choice."],
+    "ans": [2,4,0,3,1],
+    "rats": ["转折钩：吃饭被当作\"顺带之事\"后，Yet 转折——大脑正是由吃的东西构成，总起。","比喻钩：本段讲早餐不可谈判，\"早晨的课要逐小时花掉这顿饭\"点明其作用；下文\"跳过=借能量\"呼应。","话题词钩：本段讲餐盘上色，\"午餐三色、绿叶每日两次\"是可操作规则。","话题词钩：本段讲有设计的零食，\"水果坚果放手边、薯片留在商店\"是做法；下文抽屉句呼应。","比喻钩：本段讲渴前喝水，\"口渴是迟到的信使\"点题；下文\"喉咙抱怨时专注已掉\"承接。"]
+  }
 }

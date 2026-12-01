@@ -49,5 +49,60 @@
     {"q":"The festival has a strong ___ meaning for people who share the same faith.","opts":["religion","religious","religiously","religioned"],"ans":1,"source":"AI生成","rat":"religious（形容词：宗教的）派生自 religion，religious meaning（宗教意义）。religion 名词；religiously 副词；religioned 非正确词，均不符。"},
     {"q":"Through these celebrations, people ___ a deep sense of belonging together.","opts":["range","decorate","gain","feature"],"ans":2,"source":"AI生成","rat":"gain a sense of belonging（获得归属感）符合“通过庆典获得归属感”。range 范围；decorate 装饰；feature 特色，均不符。"},
     {"q":"The lively ___ of the festival made every visitor feel at home.","opts":["custom","origin","range","atmosphere"],"ans":3,"source":"AI生成","rat":"lively atmosphere（热闹的气氛）符合“让游客有家的感觉”。custom 习俗；origin 起源；range 范围，均不符“气氛”。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "The Spring Festival at Grandma's",
+    "text": "Every year, my family gathers at Grandma's house for the Spring Festival, {1} origin dates back thousands of years. {2} makes this festival special is the atmosphere of family love. It is a custom {3} people eat dumplings and stay up late on New Year's Eve. Grandma always decorates the house {4} red lanterns, believing red drives away bad luck. The moment {5} which we set off fireworks is my favourite. A typical {6} (celebrate) also includes giving lucky money. Last year, my little cousin asked {7} the money was always in red envelopes. Grandma explained that red is a {8} (typical) Chinese colour of joy. Festivals range {9} ancient ones to modern ones, but the belief {10} family comes first never changes.",
+    "blanks": [
+      {"hint":"","ans":["whose"],"tag":"定语从句表所属（节日的起源）"},
+      {"hint":"","ans":["what"],"tag":"What 主语从句（makes 缺主语）"},
+      {"hint":"","ans":["that"],"tag":"同位语从句解释 custom"},
+      {"hint":"","ans":["with"],"tag":"decorate...with 固定搭配"},
+      {"hint":"","ans":["at","during","in"],"tag":"介词+which（在那一刻）"},
+      {"hint":"celebrate","ans":["celebration"],"tag":"冠词+形容词后填名词"},
+      {"hint":"","ans":["why"],"tag":"宾语从句：问为什么"},
+      {"hint":"typical","ans":["typical"],"tag":"原词：名词前形容词","noChange":true},
+      {"hint":"","ans":["from"],"tag":"range from...to 固定搭配"},
+      {"hint":"","ans":["that"],"tag":"同位语从句解释 belief"}
+    ]
+  },
+  "reading": {
+    "title": "Why We Light Lanterns",
+    "genre": "说明文 · 传统节日",
+    "text": "On the fifteenth day of the first lunar month, the Chinese New Year celebration reaches its final and brightest night: the Lantern Festival.\n\nThe custom of lighting lanterns dates back about 2,000 years to the Han Dynasty, when an emperor ordered lamps to be lit to honour Buddha. Over time, the religious practice grew into a folk celebration for everyone. Lanterns were hung at gates, floated on rivers, and carried by children through the streets.\n\nBut the festival is more than lights. Families gather to eat yuanxiao, round rice balls whose shape stands for reunion and completeness. The evening also offers a game: riddles are written on the lanterns, and whoever solves one wins a small prize. In ancient times, the festival was even a rare night when young women could go out freely — which is why some call it China's original Valentine's Day.",
+    "qs": [
+      {"q":"When did the custom of lighting lanterns begin?","opts":["In the Han Dynasty.","About 200 years ago.","On the first day of the lunar year.","After the invention of riddles."],"ans":0,"skill":"细节题：dates back 后是起源","rat":"\"dates back about 2,000 years to the Han Dynasty\" → A。B 篡改数字（2,000 → 200）；C 是节日日期不是起源时间。"},
+      {"q":"What does the shape of yuanxiao stand for?","opts":["Wealth and luck.","Reunion and completeness.","Long life.","The full moon's light."],"ans":1,"skill":"细节题：whose 从句藏考点","rat":"\"round rice balls whose shape stands for reunion and completeness\" → B。文化说明文里\"某物象征什么\"是常考角度，定位食物名即可。"},
+      {"q":"What can people do with the lanterns besides lighting them?","opts":["Eat them after the festival.","Send them to the emperor.","Sell them for prizes.","Solve riddles written on them."],"ans":3,"skill":"细节题：also/even 后有新信息","rat":"\"riddles are written on the lanterns, and whoever solves one wins a small prize\" → D。also、even、besides 这些词后面常接补充考点。"},
+      {"q":"Why do some people call it \"China's original Valentine's Day\"?","opts":["Couples exchange gifts that night.","The festival honours a love story.","Young women could go out freely then.","Rice balls are shaped like hearts."],"ans":2,"skill":"细节题：which is why 找原因","rat":"\"a rare night when young women could go out freely — which is why...\"——原因就在破折号前。C 是原文复述；A、B、D 都是想当然。"}
+    ]
+  },
+  "cloze": {
+    "title": "Two Bowls of Dumplings",
+    "text": "For years, Spring Festival meant one thing to me: red envelopes. This year, however, Grandma decided I was old enough to {1} the family tradition — making dumplings from midnight flour.\n\n\"Why can't we just {2} some?\" I complained, eyeing the frozen bags in the fridge. Grandma didn't argue. She simply placed a lump of dough in my {3} and said, \"First, feel it.\"\n\nMy first dumplings were a {4}: some too fat, some leaking, one shaped strangely like a shoe. Grandma laughed until tears came, then showed me again, her fingers folding the thin skin with surprising {5}. \"Your great-grandmother taught me this fold,\" she said. \"Every pinch is a year of our {6}.\"\n\nAs the water boiled, she told stories I had never {7}: how the family once shared a single bowl of dumplings during hard times, how each generation added its own {8} to the recipe. The kitchen was warm with steam and {9}.\n\nAt midnight, we ate. Honestly, my ugly dumplings tasted {10} the same as hers. But Grandma picked out the shoe-shaped one, ate it slowly, and announced it was the most {11} dumpling of her life. Everyone laughed; my eyes suddenly felt {12}.\n\nI used to think festivals were about what we {13}. Now I understand they are about what we pass on. Next year, I will stand at that table again — not because I have to, but because some tables, some folds, and some stories are worth {14}. That is what makes a festival more than a {15} on the calendar.",
+    "qs": [
+      {"opts":["break","join","watch","skip"],"ans":1,"rat":"奶奶认为我到了\"加入\"家族传统的年纪。"},
+      {"opts":["buy","cook","make","order"],"ans":0,"rat":"看着冰箱里的速冻饺子抱怨：为什么不直接\"买\"。"},
+      {"opts":["bowl","pocket","plate","hands"],"ans":3,"rat":"把面团放进我\"手\"里：First, feel it。"},
+      {"opts":["success","surprise","disaster","secret"],"ans":2,"rat":"有的太胖有的漏馅还有鞋形的——一场\"灾难\"。"},
+      {"opts":["pain","noise","effort","speed"],"ans":3,"rat":"手指翻飞，快得惊人（surprising speed）。"},
+      {"opts":["story","money","work","food"],"ans":0,"rat":"每个褶都是家族\"故事\"的一年，呼应下文讲故事。"},
+      {"opts":["told","written","heard","believed"],"ans":2,"rat":"她讲起我从未\"听过\"的往事。"},
+      {"opts":["salt","touch","time","price"],"ans":1,"rat":"每代人都给配方加了自己的\"一笔\"（own touch）。"},
+      {"opts":["laughter","smoke","tears","silence"],"ans":0,"rat":"厨房里蒸汽与\"笑声\"交织，温馨氛围。"},
+      {"opts":["hardly","never","twice","almost"],"ans":3,"rat":"实话实说：丑饺子味道\"几乎\"一样。"},
+      {"opts":["expensive","delicious","famous","beautiful"],"ans":1,"rat":"奶奶宣布鞋形饺子是她此生最\"好吃\"的。"},
+      {"opts":["hot","dry","sharp","bright"],"ans":0,"rat":"眼眶突然发\"热\"，感动的含蓄表达。"},
+      {"opts":["give","receive","eat","wear"],"ans":1,"rat":"曾以为节日是关于\"收到\"什么（红包），与 pass on 对比。"},
+      {"opts":["keeping","forgetting","selling","changing"],"ans":0,"rat":"有些餐桌、褶子和故事值得\"守住\"。"},
+      {"opts":["gift","party","game","date"],"ans":3,"rat":"节日不只是日历上的一个\"日期\"，点题。"}
+    ]
+  },
+  "seven": {
+    "title": "Festivals: More Than a Day Off",
+    "text": "Ask students what festivals mean, and many will answer: no school. {1} Behind every lantern and every mooncake lies something a calendar cannot show.\n\nFestivals are clocks of the seasons. {2} Our ancestors read the year through them, planting and resting by their rhythm.\n\nThey are also glue for families. {3} The dinner table on those evenings holds more members than on any other night of the year.\n\nFestivals train memory, too. Each custom is a story in disguise. {4}\n\nSo this year, before enjoying the holiday, try one small thing. {5} You may find the festival suddenly means far more than a day off.",
+    "options": ["Spring Festival opens the year, and Mid-Autumn marks the harvest moon.","Ask the oldest person in your family what the custom was like in their childhood.","That answer is understandable — but it misses the best part.","No matter how far people work, they cross the country to sit together on these nights.","Eating zongzi quietly retells a poet's story from two thousand years ago.","Festivals should be replaced by longer summer holidays.","Shopping discounts are the real centre of modern festivals."],
+    "ans": [2,0,3,4,1],
+    "rats": ["转折钩：学生答\"放假\"之后，该句先让步再转折——错过了最好的部分；下文\"日历显示不了\"承接。","话题词钩：本段讲节日是季节之钟，春节开年、中秋标记收获月是展开；下文\"祖先据此耕作\"呼应。","话题词钩：本段讲节日粘合家庭，\"跨越千里回来同坐\"具体化；下文餐桌人最多呼应。","话题词钩：上句说习俗是伪装的故事，吃粽子讲诗人故事是例证。","逻辑钩：结尾行动建议——问家中长辈儿时的习俗；下文\"意义远超放假\"收束。"]
+  }
 }

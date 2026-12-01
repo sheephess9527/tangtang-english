@@ -49,5 +49,60 @@
     {"q":"Modern technology has broken the ___ between the real and virtual worlds.","opts":["simulation","boundary","ethics","vision"],"ans":1,"source":"AI生成","rat":"boundary 取“边界/界限”的生义，break the boundary（打破界限）。simulation 模拟；ethics 伦理；vision 远见，均不符。"},
     {"q":"The new VR system feels so ___ that you almost forget it is not real.","opts":["artificial","initial","realistic","ethical"],"ans":2,"source":"AI生成","rat":"realistic（逼真的）派生自 reality，符合“VR 系统逼真到让你忘记它不是真的”。artificial 人造的；initial 最初的；ethical 伦理的，均不符。"},
     {"q":"The lights turn on ___ as soon as someone enters the smart room.","opts":["artificially","ethically","visually","automatically"],"ans":3,"source":"AI生成","rat":"automatically（自动地）派生自 automatic，符合“有人进入智能房间灯就自动亮”。artificially 人造地；ethically 伦理地；visually 视觉上，均不符。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "When I Met an AI Assistant",
+    "text": "Last week, our school invited an engineer to introduce artificial intelligence. She said that AI {1} (change) our lives faster than we expected. A student asked her {2} AI would replace human teachers one day. She smiled and replied that machines {3} (be) good at giving information, but real education needed human hearts. She showed us a virtual classroom, {4} students could do simulation experiments safely. The technology enables disabled children {5} (attend) classes from home, {6} was impossible in the past. Of course, new breakthroughs also bring problems about ethics — for example, {7} should be responsible if an AI makes a mistake? The engineer told us that her team {8} (work) on these questions since 2020. Her initial vision remains unchanged: technology should serve mankind. After the lecture, my friend said she {9} (decide) to study computer science the day before. As for me, the application of AI is exciting, but {10} attracts me more is the wisdom to use it well.",
+    "blanks": [
+      {"hint":"change","ans":["was changing","would change"],"tag":"间接引语：时态退一步"},
+      {"hint":"","ans":["whether","if"],"tag":"间接引语一般疑问句用 whether/if"},
+      {"hint":"be","ans":["were"],"tag":"间接引语：时态退一步（复数）"},
+      {"hint":"","ans":["where","in which"],"tag":"定语从句（在虚拟教室里）"},
+      {"hint":"attend","ans":["to attend"],"tag":"enable sb to do"},
+      {"hint":"","ans":["which"],"tag":"非限制性定语从句指代整件事"},
+      {"hint":"","ans":["who"],"tag":"疑问词：谁来负责"},
+      {"hint":"work","ans":["had been working","had worked","has been working"],"tag":"since 2020 + 间接引语"},
+      {"hint":"decide","ans":["had decided"],"tag":"the day before → 过去的过去"},
+      {"hint":"","ans":["what"],"tag":"what 主语从句（attracts 缺主语）"}
+    ]
+  },
+  "reading": {
+    "title": "Your Brain on Virtual Reality",
+    "genre": "科普 · 虚拟世界",
+    "text": "Put on a virtual reality headset, step onto a wooden plank between two skyscrapers, and your legs will shake — even though your feet never leave the living-room carpet. Why does the body believe what the mind knows is false?\n\nNeuroscientists explain that the brain builds its sense of \"reality\" mainly from vision and motion. When a VR scene moves exactly as your head turns, ancient alarm systems in the brain accept the scene as real and act accordingly: heart rate climbs, palms sweat.\n\nMedicine has turned this \"believing brain\" into a tool. Patients afraid of flying practise take-offs in virtual cabins; burn victims report far less pain when their minds \"walk\" through a snowy virtual world during treatment. Medical students now rehearse operations in VR, where a mistake costs nothing but pride.\n\nStill, researchers urge caution. If the brain treats virtual experience as real, then violent or frightening content may leave real marks, especially on children, whose sense of reality is still under construction.\n\nThe technology itself is neither medicine nor poison. As one scientist puts it, \"VR is the most powerful storyteller we have ever built. The question is what stories we choose to tell.\"",
+    "qs": [
+      {"q":"Why do people's legs shake on the virtual plank?","opts":["The headset is too heavy.","The floor actually shakes.","They remember a real accident.","The brain accepts the moving scene as real."],"ans":3,"skill":"细节题：机制句定位","rat":"\"ancient alarm systems in the brain accept the scene as real and act accordingly\" → D。科普文\"为什么\"的答案在机制解释段。"},
+      {"q":"How does VR help burn victims?","opts":["It heals their skin faster.","It lets them sleep during treatment.","It reduces the pain they feel.","It teaches them to ski."],"ans":2,"skill":"细节题：应用一一对应","rat":"\"burn victims report far less pain when their minds walk through a snowy virtual world\" → C。三个医疗应用（恐飞/烧伤/手术练习）各对应各的，别串。"},
+      {"q":"Why do researchers worry about children using VR?","opts":["Children break headsets easily.","Children's sense of reality is still developing.","VR games are too expensive.","Children refuse to exercise."],"ans":1,"skill":"细节题：especially 后是重点","rat":"\"especially on children, whose sense of reality is still under construction\" → B。especially 引出的对象和 whose 从句给出的原因，都是高频出题点。"},
+      {"q":"What does the scientist mean by the final remark?","opts":["VR's effect depends on how people use it.","VR tells better stories than books.","Storytellers should build VR machines.","VR should be banned like poison."],"ans":0,"skill":"主旨题：末句定全文态度","rat":"\"neither medicine nor poison\"+\"what stories we choose to tell\"——技术本身中性，关键在使用者的选择。A 是同义转述；B、C 按字面理解；D 走极端。"}
+    ]
+  },
+  "cloze": {
+    "title": "Sixty Seconds From Reality",
+    "text": "The VR lab finally opened to students last month, and I booked the first {1}. As a game lover, I expected fun. I did not expect a {2}.\n\nThe program was called \"A Day in Her Shoes\". The headset went on, the world went dark, and when light returned I was — someone {3}. In the mirror stood a girl with a walking stick, one leg in a metal brace. My session: get to a third-floor classroom in ten {4}.\n\nIt sounded easy. It was not. The virtual staircase, which I would normally jump up two steps at a time, now felt like a {5}. Each step demanded planning; each landing, a rest. Classmates in the simulation rushed past; a few turned to {6}, which somehow hurt more than the climbing. When the elevator showed \"Out of {7}\", I stood before it with a helplessness I had never felt in any exam. I reached the classroom four minutes {8}, palms sweating inside gloves that weren't real.\n\nTaking off the headset, I sat quietly for a long time. The lab teacher nodded: \"Everyone's first minute back is {9}.\"\n\nThe next Monday, changes began — small ones. I noticed our school's only ramp was blocked by {10} bicycles, and got the student union to clear it. I stopped using the phrase \"walks like a penguin\" about a boy in Grade One. When my little cousin laughed at a man limping in the park, I didn't scold her; I simply said, \"Someday I'll show you a {11}.\"\n\nPeople argue about whether technology brings us closer or drives us {12}. I think it is a tool, and like all tools it {13} the hand that holds it. The same headset can waste your hours or lend you another person's {14} for sixty seconds. Choose the second. Some machines entertain us; the best ones {15} us.",
+    "qs": [
+      {"opts":["slot","seat","game","row"],"ans":0,"rat":"预订了第一个\"时段\"（slot）。"},
+      {"opts":["prize","friend","story","lesson"],"ans":3,"rat":"期待娱乐，没想到迎来一堂\"课\"。"},
+      {"opts":["famous","else","taller","new"],"ans":1,"rat":"灯光亮起，我成了\"另一个人\"（someone else）。"},
+      {"opts":["minutes","steps","ways","hours"],"ans":0,"rat":"任务：十\"分钟\"内到三楼教室。"},
+      {"opts":["river","game","dream","mountain"],"ans":3,"rat":"平时一步两级的楼梯，如今像一座\"山\"。"},
+      {"opts":["help","wave","stare","smile"],"ans":2,"rat":"有人回头\"盯着看\"——比爬楼更刺痛。"},
+      {"opts":["Service","Order","Time","Reach"],"ans":0,"rat":"电梯显示\"停止\"服务\"\"（Out of Service）。"},
+      {"opts":["early","late","ago","ahead"],"ans":1,"rat":"迟到四分钟才赶到教室。"},
+      {"opts":["happy","angry","quiet","busy"],"ans":2,"rat":"摘下头显后每个人的第一分钟都是\"沉默的\"。"},
+      {"opts":["broken","new","parked","stolen"],"ans":2,"rat":"唯一的坡道被乱\"停\"的自行车堵住。"},
+      {"opts":["photo","game","trick","machine"],"ans":3,"rat":"不说教，只说：改天带你看一台\"机器\"——那台VR。"},
+      {"opts":["crazy","forward","apart","home"],"ans":2,"rat":"科技拉近我们还是使我们\"疏远\"（drives us apart）。"},
+      {"opts":["follows","bites","serves","warms"],"ans":2,"rat":"工具\"服务\"于持它的手——中性论。"},
+      {"opts":["eyes","voice","legs","name"],"ans":2,"rat":"同一台头显可借你他人的\"双腿\"六十秒，呼应剧情。"},
+      {"opts":["entertain","watch","teach","free"],"ans":2,"rat":"最好的机器\"教育\"我们，点题收尾。"}
+    ]
+  },
+  "seven": {
+    "title": "A Weekly Digital Sunset",
+    "text": "We check phones about a hundred times a day, mostly without deciding to. {1}\n\nThe practice is simple: pick the same three hours each week and switch everything off. {2} What fills the space is the interesting part.\n\nExpect the first thirty minutes to itch. {3} Boredom, given a little patience, ferments into attention.\n\nTell people in advance. {4} Most \"urgent\" messages, you will discover, ripen perfectly well for three hours.\n\nThen notice what returns. {5} None of them left; they were only waiting for the noise to pause.",
+    "options": ["A short message — \"offline till nine\" — turns absence into information instead of worry.","Phantom buzzes, restless hands, the reflex reach — let them pass like weather.","The cure is not throwing the phone away; it is scheduling silence.","Long thoughts, full pages, conversations that finish themselves.","Same evening, same hours, so the ritual defends itself against excuses.","Digital sunsets work best when kept secret from family.","The goal is to prove phones are evil and delete everything."],
+    "ans": [2,4,1,0,3],
+    "rats": ["逻辑钩：一天百次的无意识刷机之后，该句给出解法定调——不是扔掉手机，是给安静排班。","话题词钩：本段讲每周固定三小时，\"固定晚上固定钟点，让仪式自我防御借口\"承接 same three hours。","话题词钩：本段讲头三十分钟的痒，\"幻震、不安的手、条件反射——像天气一样让它过去\"展开。","话题词钩：本段讲提前告知，\"offline till nine 把缺席变成信息而非担忧\"是做法；下文\"紧急消息熟三小时\"呼应。","话题词钩：本段讲注意回归了什么，\"长思考、整页书、能聊完的对话\"是清单；下文\"它们没离开\"指代。"]
+  }
 }

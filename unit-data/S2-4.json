@@ -49,5 +49,60 @@
     {"q":"A ___ rock fell from the cliff and blocked the narrow mountain road.","opts":["slight","massive","scenic","urban"],"ans":1,"source":"AI生成","rat":"massive 取“巨大的”生义，a massive rock（巨石）。slight 轻微的；scenic 风景的；urban 城市的，均不符。"},
     {"q":"The journey takes ___ five hours by car along the coast.","opts":["slightly","scenically","approximately","massively"],"ans":2,"source":"AI生成","rat":"approximately 取“大约”的生义，approximately five hours（大约五小时）。slightly 轻微地；scenically 风景地；massively 大量地，均不符。"},
     {"q":"___ in the south of the country, the town has a warm climate all year.","opts":["Lay","Lain","To lie","Lying"],"ans":3,"source":"AI生成","rat":"lie 与逻辑主语 town 是主动关系（位于），用现在分词 Lying 作状语。Lay、Lain、To lie 均不符主动状语用法。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "Across Canada by Train",
+    "text": "{1} (locate) in northern North America, Canada is the second largest country in the world. Last month, my cousin took a train trip across it, covering a distance {2} more than 4,000 kilometres. {3} (compare) with flying, travelling by rail offers more spectacular scenery. The route passes the Rocky Mountains, {4} peaks are covered with snow all year round. Her camera, {5} (buy) just for the trip, was busy the whole time! The population of Canada is a mixture {6} people from all over the world, and effective measures {7} (take) to protect minority cultures over the years. In Toronto, she visited an urban market {8} sells food from fifty countries. The trip was slightly tiring but {9} (absolute) worthwhile. \"Only when you cross a vast land {10} you feel how large the world is,\" she said.",
+    "blanks": [
+      {"hint":"locate","ans":["located"],"tag":"Located in 句首作状语"},
+      {"hint":"","ans":["of"],"tag":"a distance of + 数字"},
+      {"hint":"compare","ans":["compared"],"tag":"Compared with 句首作状语"},
+      {"hint":"","ans":["whose"],"tag":"定语从句表所属（山的峰顶）"},
+      {"hint":"buy","ans":["bought"],"tag":"过去分词作定语（被买）"},
+      {"hint":"","ans":["of"],"tag":"a mixture of 固定搭配"},
+      {"hint":"take","ans":["have been taken"],"tag":"over the years → 完成时被动"},
+      {"hint":"","ans":["that","which"],"tag":"定语从句指物作主语"},
+      {"hint":"absolute","ans":["absolutely"],"tag":"修饰形容词用副词"},
+      {"hint":"","ans":["can","do","will"],"tag":"Only+状语句首 → 主句倒装"}
+    ]
+  },
+  "reading": {
+    "title": "Seven Days on the Longest Railway",
+    "genre": "游记 · 广袤土地",
+    "text": "The Trans-Siberian Railway is less a train ride than a moving home. Stretching 9,289 kilometres from Moscow to Vladivostok, it is the longest railway line in the world. A non-stop journey takes about seven days and crosses eight time zones — passengers joke that they never know whether it is time for breakfast or dinner.\n\nTravel writer Anna Petrova spent last summer on the train and recorded the changing world outside her window: birch forests that ran on for hours, the endless grasslands of Siberia, and Lake Baikal, the deepest lake on Earth, holding about one fifth of the planet's unfrozen fresh water.\n\nLife on board has its own rhythm. Strangers share tea from the samovar, a hot-water boiler at the end of every carriage, and conversations bloom between people who do not share a language. \"By day three, the train feels like a village,\" Petrova writes. \"By day seven, saying goodbye feels like leaving one.\"",
+    "qs": [
+      {"q":"How long is the Trans-Siberian Railway?","opts":["8,000 kilometres.","9,289 kilometres.","7,289 kilometres.","1,500 kilometres."],"ans":1,"skill":"数字题：30秒直取","rat":"\"Stretching 9,289 kilometres\" → B。数字题直接定位原文数字，前后读一句确认单位和对象即可，不要恋战。"},
+      {"q":"What is special about Lake Baikal?","opts":["It is the largest lake on Earth.","It freezes all year round.","It holds about a fifth of the planet's unfrozen fresh water.","It lies at the end of the railway."],"ans":2,"skill":"细节题：同位语藏考点","rat":"\"the deepest lake on Earth, holding about one fifth of the planet's unfrozen fresh water\" → C。A 偷换形容词：是最深（deepest）不是最大（largest）。"},
+      {"q":"What is a samovar according to the text?","opts":["A hot-water boiler on the train.","A Russian dish.","A sleeping carriage.","A railway station."],"ans":0,"skill":"猜词题：同位语定义","rat":"\"the samovar, a hot-water boiler at the end of every carriage\"——逗号后的同位语就是定义。生词不可怕，解释就在旁边。"},
+      {"q":"What does Petrova mean by \"the train feels like a village\"?","opts":["The train moves as slowly as a village.","Passengers grow close like neighbours.","The carriages are old and crowded.","The train stops at every village."],"ans":1,"skill":"句意理解题：比喻→本义","rat":"上文\"陌生人分享茶水、跨语言交谈\"，村庄比喻的是人与人熟络如邻里；\"离开像告别村庄\"也呼应不舍。A、D 按字面理解。"}
+    ]
+  },
+  "cloze": {
+    "title": "Thirty Hours on a Green Train",
+    "text": "For our trip to Grandpa's hometown in the northwest, Dad rejected the three-hour flight and booked a thirty-hour {1} on an old green train. \"The land you fly over,\" he said, \"you never really {2}.\"\n\nI boarded with a full power bank and low expectations. The first surprise came at dawn: I opened the curtain and the plains had turned into {3} — wave after wave of golden sand, with a line of camels walking along the {4} like a moving painting.\n\nWith no Wi-Fi, the carriage slowly became a small {5}. The uncle opposite shared roasted seeds and stories from his twenty years of driving trucks on the border. A grandmother taught me to {6} wool while waiting at a station. Two soldiers heading home helped every passenger lift their {7} onto the racks. By the second evening, half the carriage knew my name and my exam {8}.\n\nAt each stop, the world outside changed a little: accents grew {9}, noodles got wider, mountains rose from nowhere and dressed themselves in {10}. Geography, which had been a subject in my schoolbag, was now rolling past my window at eighty kilometres an {11}.\n\nWhen we finally arrived, my phone battery was still half {12} — I had barely touched it. Grandpa met us at the gate, and I heard myself describing the whole journey like an excited tour {13}.\n\nDad asked if I regretted the lost twenty-seven hours. I shook my head honestly. A flight saves time, but this train had given time back to me — time to watch, to talk, to {14}. Some distances, I now believe, should not be crossed too {15}; otherwise you arrive, but you never truly travel.",
+    "qs": [
+      {"opts":["ride","wait","walk","class"],"ans":0,"rat":"订了三十小时的绿皮火车\"车程\"。"},
+      {"opts":["leave","see","own","love"],"ans":1,"rat":"飞越的土地你从未真正\"看见\"，父亲的理由。"},
+      {"opts":["forest","city","ocean","desert"],"ans":3,"rat":"金色沙浪+骆驼：平原变成了\"沙漠\"。"},
+      {"opts":["horizon","railway","river","window"],"ans":0,"rat":"驼队沿\"地平线\"行走如画。"},
+      {"opts":["school","market","village","stage"],"ans":2,"rat":"没有网络，车厢渐成小\"村庄\"——人情涌现。"},
+      {"opts":["sell","spin","wash","buy"],"ans":1,"rat":"老奶奶教我\"捻\"毛线打发候车时间。"},
+      {"opts":["luggage","spirits","children","hopes"],"ans":0,"rat":"士兵帮乘客把\"行李\"举上架。"},
+      {"opts":["scores","dates","papers","fears"],"ans":0,"rat":"半个车厢都知道了我的名字和考试\"分数\"，熟络到位。"},
+      {"opts":["softer","fewer","louder","stranger"],"ans":3,"rat":"每停一站口音更\"陌生\"，地域渐变。"},
+      {"opts":["snow","gold","cloud","green"],"ans":0,"rat":"群山拔地而起，披上\"白雪\"。"},
+      {"opts":["day","minute","week","hour"],"ans":3,"rat":"八十公里每\"小时\"，地理课在窗外滚动。"},
+      {"opts":["empty","broken","full","lost"],"ans":2,"rat":"到站时电量还剩一半\"满\"——几乎没碰手机。"},
+      {"opts":["leader","driver","ticket","guide"],"ans":3,"rat":"像兴奋的导\"游\"一样向爷爷描述旅程。"},
+      {"opts":["sleep","forget","hurry","wonder"],"ans":3,"rat":"火车把时间还给我：观看、交谈、\"好奇/遐想\"。"},
+      {"opts":["often","far","fast","late"],"ans":2,"rat":"有些距离不该跨得太\"快\"，点题。"}
+    ]
+  },
+  "seven": {
+    "title": "Surviving a Long Train Ride",
+    "text": "A twenty-hour train ride sounds like a punishment to some and a holiday to others. The difference is preparation. {1}\n\nPack a small \"day bag\" separate from your suitcase. {2} Climbing to the luggage rack every hour annoys everyone, especially you.\n\nDress in layers. {3} A jacket you can add or shed beats the perfect outfit for either.\n\nPlan your entertainment in halves. {4} Long rides are one of the last places where boredom — the birthplace of ideas — still exists.\n\nAnd talk to your neighbours. {5} Twenty hours makes strangers into storytellers; some of the best travel scenery sits in the opposite seat.",
+    "options": ["Carriages swing between sauna afternoons and refrigerator nights.","Spend half with your screen, and leave half for the window and your thoughts.","Keep tickets, snacks, tissues and the charger where one hand can find them.","With a few smart moves, even the slowest journey becomes part of the trip, not the price of it.","A shared table and a long night lower walls that cities keep high.","Booking the most expensive seat solves every problem.","Sleeping through the entire journey is the wisest plan."],
+    "ans": [3,2,0,1,4],
+    "rats": ["逻辑钩：惩罚 vs 假期的分野在准备，该句总起——几个聪明做法让旅程本身成为旅行的一部分。","话题词钩：本段讲随身小包，票、零食、纸巾、充电器\"一手可及\"是内容清单；下文爬行李架对照。","话题词钩：本段讲穿分层，\"车厢在桑拿下午与冰箱夜晚之间摇摆\"解释原因。","话题词钩：本段讲娱乐对半分，\"一半屏幕一半窗外与思绪\"是分法；下文\"无聊是点子的出生地\"呼应。","话题词钩：本段讲与邻座交谈，\"共享桌子和长夜降低城市筑起的墙\"解释为何可行。"]
+  }
 }

@@ -49,5 +49,60 @@
     {"q":"He was so ___ in the experiment that he forgot to have lunch.","opts":["defeated","absorbed","exposed","suspected"],"ans":1,"source":"AI生成","rat":"be absorbed in（全神贯注于）是固定搭配，符合“专注实验忘了吃午饭”。defeated 被击败；exposed 暴露；suspected 被怀疑，均不符。"},
     {"q":"The police are still trying to find the ___ who stole the painting.","opts":["defeat","characteristic","suspect","conclusion"],"ans":2,"source":"AI生成","rat":"suspect 取“嫌疑犯”的生义（熟义是“怀疑”），the suspect（嫌疑人）。defeat 失败；characteristic 特征；conclusion 结论，均不符。"},
     {"q":"It is his great passion and patience ___ lead to the scientific breakthrough.","opts":["when","which","what","that"],"ans":3,"source":"AI生成","rat":"强调句强调主语 his great passion and patience，连接词用 that。when 强调时间；which、what 不用于此强调结构，均不符。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "The Doctor Who Fought Cholera",
+    "text": "In 1854, a severe outbreak of cholera hit London, and thousands of victims {1} (expose) to the deadly disease. Most people believed that bad air was to {2} (blame), but Dr John Snow suspected the water {3} being the real cause. To prove his theory, he investigated every case and marked the deaths on a map, {4} showed that most victims lived near one water pump. The evidence was so convincing {5} the government removed the pump handle {6} (immediate). The number of new cases dropped {7} (sharp) soon afterwards. Snow's {8} (conclude) — that polluted water caused the disease — changed public health forever. His scientific characteristic, curiosity plus careful analysis, {9} (praise) ever since. Today, whenever an unknown disease appears, scientists still follow the method {10} Snow created.",
+    "blanks": [
+      {"hint":"expose","ans":["were exposed"],"tag":"be exposed to（过去被动）"},
+      {"hint":"blame","ans":["blame"],"tag":"be to blame 主动表被动","noChange":true},
+      {"hint":"","ans":["of"],"tag":"suspect...of 固定搭配"},
+      {"hint":"","ans":["which"],"tag":"非限制性定语从句指代地图"},
+      {"hint":"","ans":["that"],"tag":"so...that 结果状语从句"},
+      {"hint":"immediate","ans":["immediately"],"tag":"修饰动词用副词"},
+      {"hint":"sharp","ans":["sharply"],"tag":"修饰动词用副词"},
+      {"hint":"conclude","ans":["conclusion"],"tag":"物主代词后填名词"},
+      {"hint":"praise","ans":["has been praised"],"tag":"ever since → 完成时被动"},
+      {"hint":"","ans":["that","which"],"tag":"定语从句作宾语"}
+    ]
+  },
+  "reading": {
+    "title": "The Untidy Dish That Saved Millions",
+    "genre": "科学史 · 科学家",
+    "text": "Great discoveries are supposed to come from careful plans. One of the greatest came from an untidy laboratory.\n\nIn September 1928, Alexander Fleming returned from holiday to his messy London lab and began cleaning old culture dishes of bacteria. On one dish, something odd caught his eye: a spot of blue-green mould was growing, and around it lay a clear ring where the bacteria had been destroyed. Something in the mould was killing them.\n\nFleming named the substance penicillin. He published his finding in 1929, but few paid attention, and producing the medicine in large amounts proved too hard for his small team. The breakthrough waited more than a decade, until scientists at Oxford University developed methods of mass production during World War II. By 1944, penicillin was saving the lives of thousands of wounded soldiers.\n\n\"One sometimes finds what one is not looking for,\" Fleming later said of that famous morning. Chance, as scientists like to add, favours the prepared mind: thousands might have washed that dish; Fleming read it.",
+    "qs": [
+      {"q":"What did Fleming notice on the dish?","opts":["The bacteria had doubled.","The dish had been stolen.","Blue-green bacteria were growing.","A clear ring surrounded the mould."],"ans":3,"skill":"细节题：观察句定位","rat":"\"around it lay a clear ring where the bacteria had been destroyed\" → D。C 偷换概念：蓝绿色的是霉菌（mould），不是细菌。"},
+      {"q":"Why did penicillin's success wait more than ten years?","opts":["Mass production was too difficult at first.","Fleming kept it secret.","Doctors refused to use it.","The war stopped all research."],"ans":0,"skill":"细节题：but 后找障碍","rat":"\"producing the medicine in large amounts proved too hard for his small team\" → A。D 因果颠倒：恰恰是战争推动了牛津团队的量产研究。"},
+      {"q":"Which of the following is a FACT, not an opinion?","opts":["Great discoveries should come from careful plans.","Fleming was the luckiest scientist in history.","By 1944, penicillin was saving thousands of soldiers.","Untidy labs are better for science."],"ans":2,"skill":"事实vs观点题","rat":"事实=可验证的陈述：C 有明确时间和可查证内容。A、B、D 都含主观判断词（should/luckiest/better），是观点。"},
+      {"q":"What does \"Chance favours the prepared mind\" mean in the text?","opts":["Lucky people never need to study.","Only tidy scientists make discoveries.","Washing dishes brings good luck.","Preparation lets you see what others miss."],"ans":3,"skill":"句意理解题：结合末句","rat":"紧接的解释：\"thousands might have washed that dish; Fleming read it\"——机会人人可能遇到，有准备的头脑才能读懂它。D 是这层意思的概括。"}
+    ]
+  },
+  "cloze": {
+    "title": "The Doctor Who Asked Why",
+    "text": "The fever hit me on a Thursday night — 39.5 degrees, and my whole body {1}. At the hospital the next morning, the young doctor spent two minutes on me and reached for her pen. Antibiotics, rest, next {2}.\n\nBut an older doctor at the next desk looked up. \"One moment,\" he said, and turned to me. \"Where exactly does it {3}? When did it start? What did you eat this week? Any pets at home?\" His questions kept {4}, and he listened to every answer with his eyes closed, as if hearing music. Then he checked the rash on my wrist that even I had barely {5}.\n\n\"Not a common flu,\" he said finally. \"This looks like an allergy plus an infection. The standard medicine would have {6} things worse.\" He changed the treatment completely. Three days later, I was back on my {7}.\n\nBefore leaving the hospital, I couldn't help asking him why he had bothered to ask so {8}. He smiled. \"Machines can measure your temperature, but only questions can find your {9}. Medicine begins with curiosity, not with a {10}.\"\n\nI learned later that he had spent thirty years {11} difficult cases that other doctors had given up on. His students summarized his method in three words: observe, ask, {12}.\n\nThat visit changed how I study science. Now, before accepting any answer, I ask myself what the older doctor would ask: What are the {13}? What doesn't fit? What else could it {14}? A good scientist, like a good doctor, is simply someone who refuses to stop at the {15} answer.",
+    "qs": [
+      {"opts":["froze","ached","relaxed","itched"],"ans":1,"rat":"39.5 度高烧，浑身\"酸痛\"。"},
+      {"opts":["week","patient","question","time"],"ans":1,"rat":"两分钟打发：开药、休息、下一位\"病人\"。"},
+      {"opts":["live","hurt","work","happen"],"ans":1,"rat":"追问细节：具体哪里\"疼\"。"},
+      {"opts":["changing","stopping","repeating","coming"],"ans":3,"rat":"问题一个接一个\"涌来\"。"},
+      {"opts":["noticed","touched","covered","scratched"],"ans":0,"rat":"连我自己都几乎没\"注意到\"的手腕疹子。"},
+      {"opts":["kept","found","left","made"],"ans":3,"rat":"常规用药会\"使\"病情更糟：make things worse。"},
+      {"opts":["feet","bed","desk","way"],"ans":0,"rat":"back on my feet 康复站起来。"},
+      {"opts":["loudly","early","much","kindly"],"ans":2,"rat":"为何费心问这么\"多\"。"},
+      {"opts":["name","story","fever","age"],"ans":1,"rat":"机器量体温，唯有提问能找到你的\"故事\"（病因全貌）。"},
+      {"opts":["smile","book","pen","machine"],"ans":2,"rat":"医学始于好奇，而不是那支急着开药的\"笔\"，呼应开头。"},
+      {"opts":["causing","hiding","recording","solving"],"ans":3,"rat":"三十年\"攻克\"别人放弃的疑难病例。"},
+      {"opts":["pay","sleep","write","think"],"ans":3,"rat":"方法三词：观察、提问、\"思考\"。"},
+      {"opts":["costs","rules","names","facts"],"ans":3,"rat":"科学式追问：已知\"事实\"有哪些。"},
+      {"opts":["do","say","take","be"],"ans":3,"rat":"What else could it be：还可能\"是\"什么。"},
+      {"opts":["right","final","simple","first"],"ans":3,"rat":"好科学家拒绝止步于\"第一个\"答案，点题。"}
+    ]
+  },
+  "seven": {
+    "title": "Outsmarting the Flu Season",
+    "text": "Every winter, the flu sweeps through classrooms like a rumour. {1} A few evidence-based habits can cut your risk dramatically.\n\nWash your hands as if it were a skill. {2} Speed is the enemy; soap needs twenty seconds to do its chemistry.\n\nStop touching your face. {3} Each touch is a free taxi ride for the virus from doorknob to body.\n\nSleep is your first vaccine. {4} Skimping on rest during exam weeks is saving minutes to lose days.\n\nAnd if you do fall ill, be the chain-breaker. {5} A mask and a day at home protect thirty classmates better than any apology afterwards.",
+    "options": ["Studies find people touch their eyes, nose or mouth about twenty times an hour.","Most students, tests show, rub their palms for barely five seconds.","Yet catching it is not a matter of bad luck alone.","Bodies sleeping under seven hours catch colds nearly three times more often.","Staying away while infectious is a courtesy to the whole class.","Vitamin pills alone can fully replace all other habits.","Closing all windows keeps the classroom air healthiest."],
+    "ans": [2,1,0,3,4],
+    "rats": ["转折钩：流感如谣言横扫后，Yet 转折——中招不只是运气，引出\"习惯\"主线。","话题词钩：本段讲把洗手当技能，\"多数人只搓五秒\"是问题数据；下文\"肥皂需要二十秒\"呼应。","话题词钩：本段讲别摸脸，\"每小时约二十次\"的研究数据支撑；下文\"免费出租车\"比喻承接。","话题词钩：本段讲睡眠是第一疫苗，\"睡不足七小时感冒率三倍\"是证据；下文考试周熬夜对照。","逻辑钩：本段讲生病后当\"断链者\"，居家+口罩护三十位同学是具体化。"]
+  }
 }

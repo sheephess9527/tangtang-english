@@ -1,5 +1,5 @@
 // 糖糖提分通 Service Worker：离线可用 + 本地资源缓存
-const CACHE = 'tt-cache-v9-hashed-340f22a5e2e7b64d';
+const CACHE = 'tt-cache-v9-hashed-1f7d0d5e3f2960f2';
 const NAVIGATION_TIMEOUT = 3000;
 // 运行时缓存上限（不含预缓存清单和单元数据），超出时删最早写入的条目
 const RUNTIME_MAX_ENTRIES = 30;
@@ -10,8 +10,8 @@ const UNIT_FILE = /^\/unit-data\/[BS][1-4]-[1-5]\.json$/;
 const PRECACHE = [
     '/',
     '/index.html',
-    '/hashed-assets/app.57edf1eaef3857ac.js',
-    '/hashed-assets/tailwind.e3d7409225d5c3a2.css',
+    '/hashed-assets/app.217083639a9c6921.js',
+    '/hashed-assets/tailwind.2d5afe2b6dddb7fe.css',
     '/manifest.json',
     '/favicon.ico',
     '/apple-touch-icon.png',
@@ -80,8 +80,14 @@ self.addEventListener('install', (event) => {
         caches.open(CACHE).then(async (cache) => {
             await Promise.allSettled(PRECACHE.map((u) => cache.add(precacheRequest(u))));
             await precacheUnits(cache).catch(() => {});
-        }).then(() => self.skipWaiting())
+        })
     );
+});
+
+self.addEventListener('message', (event) => {
+    if (event.data?.type === 'SKIP_WAITING') {
+        event.waitUntil(self.skipWaiting());
+    }
 });
 
 self.addEventListener('activate', (event) => {

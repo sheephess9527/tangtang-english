@@ -1,5 +1,7 @@
 const { once } = require('node:events');
+const { readFileSync } = require('node:fs');
 const { createServer } = require('node:http');
+const { join } = require('node:path');
 const { test, expect } = require('@playwright/test');
 const { createSiteServer } = require('./site-server');
 
@@ -7,12 +9,19 @@ let server;
 let origin;
 let cacheName;
 let runtimeMax;
+let workerSource;
+let workerUpdate;
 
 test.beforeAll(async () => {
   const site = createSiteServer().listeners('request')[0];
   // /runtime-N.txt 模拟任意多个不同的同源资源
   server = createServer((request, response) => {
-    if (/^\/runtime-\d+\.txt$/.test(new URL(request.url, 'http://127.0.0.1').pathname)) {
+    const { pathname } = new URL(request.url, 'http://127.0.0.1');
+    if (pathname === '/sw.js' && workerUpdate) {
+      response.writeHead(200, { 'Content-Type': 'text/javascript', 'Cache-Control': 'no-cache' }).end(workerUpdate);
+      return;
+    }
+    if (/^\/runtime-\d+\.txt$/.test(pathname)) {
       response.writeHead(200, { 'Content-Type': 'text/plain' }).end('ok');
       return;
     }
@@ -21,10 +30,12 @@ test.beforeAll(async () => {
   server.listen(0, '127.0.0.1');
   await once(server, 'listening');
   origin = 'http://127.0.0.1:' + server.address().port;
-  const source = require('node:fs').readFileSync(require('node:path').join(__dirname, '..', 'sw.js'), 'utf8');
-  cacheName = source.match(/const CACHE = '([^']+)'/)[1];
-  runtimeMax = Number(source.match(/const RUNTIME_MAX_ENTRIES = (\d+)/)[1]);
+  workerSource = readFileSync(join(__dirname, '..', 'sw.js'), 'utf8');
+  cacheName = workerSource.match(/const CACHE = '([^']+)'/)[1];
+  runtimeMax = Number(workerSource.match(/const RUNTIME_MAX_ENTRIES = (\d+)/)[1]);
 });
+
+test.afterEach(() => { workerUpdate = undefined; });
 
 test.afterAll(async () => {
   if (server?.listening) {
@@ -65,4 +76,55 @@ test('service worker normalizes query strings and caps runtime cache', async ({ 
   expect(paths).toContain('/runtime-' + (total - 1) + '.txt');
   expect(paths).not.toContain('/runtime-0.txt');
   expect(paths.filter((p) => p.startsWith('/unit-data/')), 'unit data is not evicted').toHaveLength(36);
+});
+
+test('a waiting update prompts each tab and reloads only the tab that accepts it', async ({ page, context }) => {
+  await context.route((url) => url.origin !== origin, (route) => route.abort());
+  await context.addInitScript(() => {
+    sessionStorage.setItem('testLoads', Number(sessionStorage.getItem('testLoads')) + 1);
+  });
+  const loadCount = (tab) => tab.evaluate(() => Number(sessionStorage.getItem('testLoads')));
+  const banner = (tab) => tab.getByRole('region', { name: '站点更新' });
+
+  await page.goto(origin);
+  await page.waitForFunction(() => navigator.serviceWorker.controller);
+  await expect(banner(page)).toBeHidden();
+  const input = page.getByPlaceholder('请输入密码');
+  await input.fill('123');
+  await page.evaluate(() => { window.initialController = navigator.serviceWorker.controller; });
+
+  const nextCache = cacheName + '-update-test';
+  workerUpdate = workerSource.replace(cacheName, nextCache);
+  await page.evaluate(async () => (await navigator.serviceWorker.ready).update().then(() => {}));
+  await expect(banner(page)).toContainText('有新版本可用');
+  expect(await page.evaluate(async () =>
+    (await navigator.serviceWorker.ready).waiting?.state === 'installed' &&
+    navigator.serviceWorker.controller === window.initialController
+  )).toBe(true);
+  await expect(input).toHaveValue('123');
+  expect(await loadCount(page)).toBe(1);
+
+  await banner(page).getByRole('button', { name: '稍后' }).click();
+  await expect(banner(page)).toBeHidden();
+  await expect(input).toHaveValue('123');
+
+  const acceptingTab = await context.newPage();
+  await acceptingTab.goto(origin);
+  await expect(banner(acceptingTab)).toBeVisible();
+  await Promise.all([
+    acceptingTab.waitForEvent('framenavigated', (frame) => frame === acceptingTab.mainFrame()),
+    banner(acceptingTab).getByRole('button', { name: '立即刷新' }).click(),
+  ]);
+  await expect(acceptingTab.getByPlaceholder('请输入密码')).toBeVisible();
+  await acceptingTab.waitForFunction(async () =>
+    navigator.serviceWorker.controller?.state === 'activated' && !(await navigator.serviceWorker.ready).waiting
+  );
+  expect(await acceptingTab.evaluate(() => caches.keys())).toEqual([nextCache]);
+  await expect(banner(acceptingTab)).toBeHidden();
+  expect(await loadCount(acceptingTab)).toBe(2);
+
+  await page.waitForFunction(() => navigator.serviceWorker.controller !== window.initialController);
+  await expect(banner(page)).toBeHidden();
+  await expect(input).toHaveValue('123');
+  expect(await loadCount(page)).toBe(1);
 });

@@ -259,7 +259,7 @@
         ::-webkit-scrollbar-thumb { background: rgba(148,163,184,0.35); border-radius: 999px; }
         ::-webkit-scrollbar-track { background: transparent; }
     </style>
-    <link rel="stylesheet" href="/hashed-assets/tailwind.e3d7409225d5c3a2.css">
+    <link rel="stylesheet" href="/hashed-assets/tailwind.2d5afe2b6dddb7fe.css">
 </head>
 <body>
     <noscript>
@@ -268,8 +268,17 @@
             <p>请在浏览器设置中启用 JavaScript 后刷新页面。如果当前浏览器不支持 JavaScript，请换用新版浏览器再打开本站。</p>
         </main>
     </noscript>
+    <section id="sw-update" aria-label="站点更新" class="relative z-[51] border-b border-indigo-100 bg-indigo-50 px-4 py-2 text-sm text-slate-800" hidden>
+        <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-4 gap-y-1">
+            <p role="status"><strong>有新版本可用。</strong> 请完成当前练习后再刷新，未提交的答案可能丢失。</p>
+            <div class="flex gap-2">
+                <button id="sw-refresh" type="button" class="rounded-lg bg-indigo-700 px-3 py-2 font-semibold text-white hover:bg-indigo-800 focus-visible:ring-2 focus-visible:ring-indigo-600 focus-visible:ring-offset-2 disabled:opacity-60">立即刷新</button>
+                <button id="sw-dismiss" type="button" class="rounded-lg px-3 py-2 text-indigo-800 hover:bg-indigo-100 focus-visible:ring-2 focus-visible:ring-indigo-600 focus-visible:ring-offset-2 disabled:opacity-60">稍后</button>
+            </div>
+        </div>
+    </section>
     <div id="root"></div>
 
-<script src="/hashed-assets/app.57edf1eaef3857ac.js" defer></script>
+<script src="/hashed-assets/app.217083639a9c6921.js" defer></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 // 糖糖提分通 Service Worker：离线可用 + 本地资源缓存
-const CACHE = 'tt-cache-v10-hashed-87344dd1ba64462e';
+const CACHE = 'tt-cache-v10-hashed-7f7e2463e239346e';
 const NAVIGATION_TIMEOUT = 3000;
 // 运行时缓存上限（不含预缓存清单和单元数据），超出时删最早写入的条目
 const RUNTIME_MAX_ENTRIES = 30;
@@ -10,7 +10,7 @@ const UNIT_FILE = /^\/unit-data\/[BS][1-4]-[1-5]\.json$/;
 const PRECACHE = [
     '/',
     '/index.html',
-    '/hashed-assets/app.a6d71709d4f668c1.js',
+    '/hashed-assets/app.06fe3d472b67b824.js',
     '/hashed-assets/tailwind.17e3e2560721f7fe.css',
     '/manifest.json',
     '/favicon.ico',

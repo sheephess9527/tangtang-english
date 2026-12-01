@@ -9,6 +9,7 @@ const PLANS = [
 ];
 const LETTERS = 'ABCDEFG';
 export const normalizeGrammarAnswer = value => value.trim().toLowerCase().replace(/[‘’]/g, "'").replace(/\s+/g, ' ');
+export const mockQuestionKey = (unitKey, itemId) => unitKey + ':' + itemId;
 const isAnswered = value => typeof value === 'number' || Boolean(value?.trim());
 const correctText = item => item.options ? item.options[item.correct] : item.accepted[0];
 
@@ -53,7 +54,7 @@ function gradeExam(exam, answers, timedOut) {
             if (!answered) unanswered++;
             if (answered && !correct) {
                 mistakes.push({
-                    mockKey: exam.unitKey + ':' + item.id,
+                    mockKey: mockQuestionKey(exam.unitKey, item.id),
                     unitKey: exam.unitKey,
                     q: section.passage.title + ' · ' + item.prompt,
                     context: formatPassage(section, blank => blank === item ? '_____' : correctText(blank)),

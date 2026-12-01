@@ -1,5 +1,5 @@
 import { getUnitData, getUnitQuestions, loadUnits, resolveUnitKey, unitKeys } from './unit-data.js';
-import { MockExam, normalizeGrammarAnswer } from './mock-exam.jsx';
+import { MockExam, mockQuestionKey, normalizeGrammarAnswer } from './mock-exam.jsx';
 
         const { useState, useMemo, useEffect, useLayoutEffect, useCallback, useRef } = React;
 
@@ -4397,12 +4397,13 @@ Which option best expresses its meaning?`,
             const launchVariantCheck = (ms) => {
                 const pts = [];
                 const seenP = new Set();
+                const originalKeys = new Set(ms.map(m => m.mockKey));
                 ms.forEach(m => {
                     const p = mistakePointOf(m);
                     if (p.kind !== 'unit' && !seenP.has(p.key)) { seenP.add(p.key); pts.push(p); }
                 });
                 let qs = [];
-                pts.slice(0, 4).forEach(p => { qs = qs.concat(pointVariantQs(p).slice(0, 2)); });
+                pts.slice(0, 4).forEach(p => { qs = qs.concat(pointVariantQs(p, originalKeys).slice(0, 2)); });
                 const seenQ = new Set();
                 qs = qs.filter(Boolean).filter(q => { if (seenQ.has(q.q)) return false; seenQ.add(q.q); return true; });
                 if (qs.length === 0) return alert('这组错题暂时生成不了变式题，可以在知识点归集里逐个"练类似题"');
@@ -4466,7 +4467,7 @@ Which option best expresses its meaning?`,
             };
 
             // ── 举一反三题组：同一考点的"没见过的新题"（语法优先用语法填空真句改造）──
-            const pointVariantQs = (point) => {
+            const pointVariantQs = (point, originalKeys) => {
                 const ud = getUnitData(point.unitKey);
                 const { all } = getWordPool(ud);
                 const gpool = getGrammarPool(ud);
@@ -4478,7 +4479,9 @@ Which option best expresses its meaning?`,
                     if (point.kind === 'word') qs.push(buildCollocationQ(ud, point.data, all));
                     qs = qs.concat(buildReinforcementQs({ type: 'word', data: point.data }));
                 } else if (point.kind === 'grammar') {
-                    (point.fillIdxs || []).slice(0, 3).forEach(i => qs.push(buildGrammarAppQ(point.unitKey, i)));
+                    (point.fillIdxs || [])
+                        .filter(i => !originalKeys.has(mockQuestionKey(point.unitKey, 'grammar-' + (i + 1))))
+                        .slice(0, 3).forEach(i => qs.push(buildGrammarAppQ(point.unitKey, i)));
                     if (point.data) { qs.push(buildGrammarInContextQ(ud, point.data, gpool)); qs.push(buildGrammarErrorQ(ud, point.data, gpool)); }
                 } else if (point.kind === 'sentence' && point.data) {
                     qs.push(buildSentenceInferenceQ(ud, point.data));
@@ -4491,11 +4494,11 @@ Which option best expresses its meaning?`,
             };
 
             // ── 练类似题：按考点出一小组"新题"（不是原题重做）──
-            const startSimilarPractice = (point, groupMistakes) => {
-                const qs = pointVariantQs(point);
+            const startSimilarPractice = (point, groupMistakes = []) => {
+                const qs = pointVariantQs(point, new Set(groupMistakes.map(m => m.mockKey)));
                 if (qs.length === 0) {
                     // 待归类/生成失败：退回重练这组错题原题
-                    if (groupMistakes && groupMistakes.length) startMistakeQuiz(groupMistakes);
+                    if (groupMistakes.length) startMistakeQuiz(groupMistakes);
                     return;
                 }
                 setQuizArr(shuffle(qs).slice(0, 4));

@@ -1,0 +1,53 @@
+{
+  "title": "Working the Land (耕种土地)",
+  "msg": "糖糖，像袁隆平爷爷一样脚踏实地！攻克主语从句中“That和What”的世纪大战，把汗水洒在提分的田野上！",
+  "words": [
+    {"w":"pioneer","m":"n.先驱","d":"pioneering adj.","ex":"Marie Curie was a pioneer in the field of radioactive research.","exCn":"玛丽·居里是放射性研究领域的先驱。"},
+    {"w":"innovation","m":"n.创新","d":"innovate v.","ex":"Technological innovation is driving rapid changes in every industry.","exCn":"技术创新正在推动各行各业的快速变革。"},
+    {"w":"attain","m":"v.达到","d":"attainment n.","ex":"With enough effort and focus, anyone can attain their goals.","exCn":"只要付出足够的努力和专注，任何人都能实现自己的目标。"},
+    {"w":"shortage","m":"n.短缺","d":"food shortage","ex":"Many regions in the world face a serious shortage of clean water.","exCn":"世界上许多地区面临严重的清洁水源短缺问题。"},
+    {"w":"overcome","m":"v.克服","d":"overcame 过去式","ex":"You must overcome many obstacles before achieving success.","exCn":"在取得成功之前，你必须克服重重障碍。"},
+    {"w":"conventional","m":"adj.传统的","d":"convention n.","ex":"He challenged conventional thinking with his bold new ideas.","exCn":"他用大胆的新想法挑战了传统观念。"},
+    {"w":"reality","m":"n.现实","d":"realize v.","ex":"Virtual reality technology is now being used in education and training.","exCn":"虚拟现实技术现在已被应用于教育和培训领域。"},
+    {"w":"expansion","m":"n.扩展","d":"expand v.","ex":"The rapid expansion of cities has put pressure on the environment.","exCn":"城市的快速扩张给环境带来了压力。"},
+    {"w":"yield","m":"n.产量","d":"high-yield adj.","ex":"Hard work and persistence will eventually yield results.","exCn":"努力和坚持最终都会产生成果。"},
+    {"w":"tackle","m":"v.解决","d":"tackle a problem","ex":"We need to tackle the problem of air pollution as soon as possible.","exCn":"我们需要尽快着手解决空气污染问题。"}
+  ],
+  "l2": [
+    {"w":"output","m":"生义:产量/输出"},
+    {"w":"consumption","m":"派生: consume(消耗) / consumer(消费者)"},
+    {"w":"essential","m":"生义:极其重要的/必不可少的"},
+    {"w":"alternative","m":"生义:可供选择的事物/替代品"}
+  ],
+  "grammar": [
+    {"t":"It is essential that... (should) do","r":"主语从句中如果有 essential/important/necessary，从句动词必须用原形 (should 可省)。","p":"It is essential that everyone (should) be careful."},
+    {"t":"attain vs obtain vs achieve","r":"attain (达到高度/目标)，obtain (获得物)，achieve (实现梦想)。","p":"attain high yield (达到高产)。"},
+    {"t":"强调句强调状语","r":"It was in 1973 that he succeeded. 强调时间状语，后面连接词只能用 that。","p":"It was in 1973 that..."}
+  ],
+  "sentences": [
+    {"e":"It is his hard work and innovation that turned his dream into reality.","z":"正是他的辛勤和创新把梦想变成了现实。"},
+    {"e":"Deep down, he is still a simple farmer.","z":"在内心深处，他依然是个质朴的农民。"}
+  ],
+  "questions": [
+    {"q":"It is essential that every student ___ careful during the chemistry experiment.","opts":["be","is","was","being"],"ans":0,"source":"AI生成","rat":"It is essential that 从句用虚拟语气 (should) + 动词原形，should 省略后用 be。is、was、being 均不符虚拟语气。"},
+    {"q":"It is necessary that the report ___ in before this Friday.","opts":["is handed","be handed","was handed","handing"],"ans":1,"source":"AI生成","rat":"It is necessary that 从句用虚拟语气 (should) be done，故 be handed。is handed、was handed、handing 均不符虚拟语气被动。"},
+    {"q":"It is important that everyone ___ the importance of saving food.","opts":["realizes","realized","realize","realizing"],"ans":2,"source":"AI生成","rat":"It is important that 从句用虚拟语气 (should) + 动词原形 realize。realizes、realized、realizing 均不符虚拟语气。"},
+    {"q":"It was in 1973 ___ he first succeeded in growing high-yield rice.","opts":["when","which","who","that"],"ans":3,"source":"AI生成","rat":"强调句强调时间状语 in 1973，连接词仍用 that，不用 when。which、who 不用于此强调句，均不符。"},
+    {"q":"It was his hard work and innovation ___ turned his dream into reality.","opts":["that","when","which","what"],"ans":0,"source":"AI生成","rat":"强调句强调主语 his hard work and innovation，连接词用 that。when 强调时间；which、what 不用于此强调结构，均不符。"},
+    {"q":"He worked day and night to ___ his goal of feeding more people.","opts":["obtain","attain","contain","maintain"],"ans":1,"source":"AI生成","rat":"attain a goal（达到目标）搭配恰当。obtain 获得（具体物）；contain 包含；maintain 维持，均不与 goal 这样搭配此意。"},
+    {"q":"His research greatly helped to solve the food ___ in many poor regions.","opts":["innovation","reality","shortage","expansion"],"ans":2,"source":"AI生成","rat":"food shortage（粮食短缺）符合语境。innovation 创新；reality 现实；expansion 扩张，均不符。"},
+    {"q":"He is regarded as a great ___ in the field of modern farming.","opts":["shortage","reality","expansion","pioneer"],"ans":3,"source":"AI生成","rat":"pioneer（先驱）符合“现代农业领域的伟大先驱”。shortage 短缺；reality 现实；expansion 扩张，均不符。"},
+    {"q":"His new method was a great ___ that changed traditional farming.","opts":["innovation","shortage","reality","yield"],"ans":0,"source":"AI生成","rat":"innovation（创新）符合“改变传统农业的伟大创新”。shortage 短缺；reality 现实；yield 产量，均不符。"},
+    {"q":"With great effort, he finally ___ his childhood dream of feeding the world.","opts":["tackled","attained","shortened","expanded"],"ans":1,"source":"AI生成","rat":"attain a dream（实现梦想）符合“实现儿时梦想”。tackle 解决；shorten 缩短；expand 扩展，均不符。"},
+    {"q":"Unlike ___ farming, his new way produces much more rice.","opts":["innovative","scenic","conventional","remote"],"ans":2,"source":"AI生成","rat":"conventional farming（传统耕作）与“他的新方法”形成对比。innovative 创新的（语义相反）；scenic 风景的；remote 偏僻的，均不符。"},
+    {"q":"Years of hard work finally turned his bold idea into ___.","opts":["shortage","pioneer","expansion","reality"],"ans":3,"source":"AI生成","rat":"turn...into reality（变成现实）符合“把大胆想法变成现实”。shortage 短缺；pioneer 先驱；expansion 扩张，均不符。"},
+    {"q":"The rapid ___ of cities has brought both chances and problems.","opts":["expansion","shortage","reality","pioneer"],"ans":0,"source":"AI生成","rat":"the rapid expansion（迅速扩张）符合“城市快速扩张带来机遇与问题”。shortage 短缺；reality 现实；pioneer 先驱，均不符。"},
+    {"q":"Thanks to the new seeds, the rice ___ has greatly increased this year.","opts":["shortage","yield","reality","pioneer"],"ans":1,"source":"AI生成","rat":"rice yield（水稻产量）符合“今年产量大增”。shortage 短缺；reality 现实；pioneer 先驱，均不符。"},
+    {"q":"Scientists are working hard to ___ the problem of water shortage.","opts":["attain","expand","tackle","yield"],"ans":2,"source":"AI生成","rat":"tackle a problem（解决问题）符合“解决缺水问题”。attain 达到；expand 扩展；yield 产出，均不符。"},
+    {"q":"The yearly ___ of this small factory has doubled in just three years.","opts":["shortage","reality","pioneer","output"],"ans":3,"source":"AI生成","rat":"output 取“产量/输出”的生义，yearly output（年产量）。shortage 短缺；reality 现实；pioneer 先驱，均不符。"},
+    {"q":"The huge ___ of meat in cities puts pressure on food supply.","opts":["consumption","shortage","reality","pioneer"],"ans":0,"source":"AI生成","rat":"consumption（消耗/消费）派生自 consume，meat consumption（肉类消费）。shortage 短缺；reality 现实；pioneer 先驱，均不符。"},
+    {"q":"Clean water is ___ to the survival of all living things on earth.","opts":["conventional","essential","scenic","remote"],"ans":1,"source":"AI生成","rat":"essential 取“必不可少的”生义，be essential to（对……至关重要）。conventional 传统的；scenic 风景的；remote 偏僻的，均不符。"},
+    {"q":"If there is no rice, potatoes can be a good ___ for daily meals.","opts":["shortage","pioneer","alternative","yield"],"ans":2,"source":"AI生成","rat":"alternative 取“可供选择的替代品”生义，a good alternative（好的替代品）。shortage 短缺；pioneer 先驱；yield 产量，均不符。"},
+    {"q":"It is necessary that every farmer ___ trained in using the new seeds.","opts":["is","was","being","be"],"ans":3,"source":"AI生成","rat":"It is necessary that 从句用虚拟语气 (should) be done，故 be trained。is、was、being 均不符虚拟语气被动结构。"}
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Body Language (肢体语言)",
+  "msg": "糖糖，无声的语言同样有力量。避开那些“只爱-ing”的顽固动词陷阱，你的语法填空就能拿满分！",
+  "words": [
+    {"w":"appropriate","m":"adj.恰当的","d":"inappropriate adj.","ex":"It is appropriate to wear formal clothes to a job interview.","exCn":"参加工作面试穿正式服装是恰当的。"},
+    {"w":"interact","m":"v.互动","d":"interaction n.","ex":"Students learn better when they interact with their classmates and teachers.","exCn":"当学生与同学和老师互动时，学习效果会更好。"},
+    {"w":"interpret","m":"v.诠释","d":"interpretation n.","ex":"It can be difficult to interpret cultural differences when you first go abroad.","exCn":"刚出国时，理解文化差异可能是件难事。"},
+    {"w":"favour","m":"n.偏袒","d":"in favour of","ex":"Could you do me a favour and help me carry these books?","exCn":"你能帮我个忙，把这些书帮我拿一下吗？"},
+    {"w":"witness","m":"v.目击","d":"bear witness to","ex":"She was a witness to the accident and had to speak to the police.","exCn":"她是那起事故的目击者，不得不向警察作证。"},
+    {"w":"reliable","m":"adj.可靠的","d":"rely v.","ex":"A good friend is someone who is always reliable and keeps their promises.","exCn":"一个好朋友就是那种总是可靠且信守承诺的人。"},
+    {"w":"barrier","m":"n.障碍","d":"language barrier","ex":"Language is no longer a barrier thanks to modern translation technology.","exCn":"得益于现代翻译技术，语言不再是障碍。"},
+    {"w":"demonstrate","m":"v.展示","d":"demonstration n.","ex":"The teacher demonstrated how to use the new equipment step by step.","exCn":"老师一步一步地演示了如何使用新设备。"},
+    {"w":"identical","m":"adj.一模一样的","d":"identify v.","ex":"The two sisters are identical twins and look exactly the same.","exCn":"这两姐妹是同卵双胞胎，长得一模一样。"},
+    {"w":"merely","m":"adv.仅仅","d":"mere adj.","ex":"She was merely trying to help; she did not mean any harm.","exCn":"她只是想帮忙，并无恶意。"}
+  ],
+  "l2": [
+    {"w":"gesture","m":"熟义:手势；生义:姿态/表示"},
+    {"w":"employ","m":"熟义:雇用；生义:运用/使用"},
+    {"w":"component","m":"生义:组成部分/成分"},
+    {"w":"internal","m":"生义:内部的(反义external)"}
+  ],
+  "grammar": [
+    {"t":"那些只能接 -ing 作宾语的顽固动词","r":"口诀：避免(avoid)错过(miss)建议(suggest)，期待(look forward to)完成(finish)练习(practise)，考虑(consider)享受(enjoy)风险(risk)，不介意(mind)保持(keep)。注意 stop/remember/forget/try 两种都能接，但意思不同：stop doing 停止正在做的事；stop to do 停下来去做另一件事。","p":"You should avoid making direct eye contact in some cultures. ／ He stopped smoking.（戒烟）vs He stopped to smoke.（停下来抽根烟）"},
+    {"t":"-ing 作表语 vs 现在进行时","r":"作表语：主语 = -ing 动作的内容 (My job is teaching)。进行时：主语正在发出动作 (He is teaching)。","p":"My hobby is collecting stamps."},
+    {"t":"do/does/did 强调谓语动词","r":"放在动词原形前表示强调“确实”。","p":"He did tell me the truth yesterday."}
+  ],
+  "sentences": [
+    {"e":"Using appropriate body language helps break down communication barriers.","z":"恰当的肢体语言有助于打破沟通障碍。"},
+    {"e":"Actions speak louder than words.","z":"事实胜于雄辩。"}
+  ],
+  "questions": [
+    {"q":"In some cultures, you should avoid ___ too much direct eye contact.","opts":["making","make","to make","made"],"ans":0,"source":"AI生成","rat":"avoid 后只接动名词 doing，选 making。make 原形；to make 不定式；made 过去分词，均不符 avoid doing。"},
+    {"q":"He kept ___ his head, showing that he disagreed with the plan.","opts":["shake","shaking","to shake","shaken"],"ans":1,"source":"AI生成","rat":"keep 后接动名词 doing，keep shaking（不停摇头）。shake 原形；to shake 不定式；shaken 过去分词，均不符。"},
+    {"q":"Would you mind ___ your gestures so that everyone can understand?","opts":["explain","to explain","explaining","explained"],"ans":2,"source":"AI生成","rat":"mind 后只接动名词 doing，mind explaining（介意解释一下）。explain 原形；to explain 不定式；explained 过去分词，均不符。"},
+    {"q":"I ___ post the letter yesterday, but I'm afraid you didn't receive it.","opts":["do","have","am","did"],"ans":3,"source":"AI生成","rat":"用 did + 动词原形强调过去的谓语动作（确实寄了）；由 yesterday 知用过去时 did。do 表现在；have、am 结构错误，均不符。"},
+    {"q":"She ___ look worried, though she said everything was fine.","opts":["does","did","has","is"],"ans":0,"source":"AI生成","rat":"用 does + 动词原形强调现在的谓语动作（确实显得担心）；由 said 与一般现在语境，does 强调“的确”。did 过去；has、is 结构错误，均不符。"},
+    {"q":"My favourite way to relax is ___ to soft music after school.","opts":["listen","listening","listened","to listening"],"ans":1,"source":"AI生成","rat":"-ing 形式作表语，说明主语 way 的内容，用 listening。listen 原形；listened 过去分词；to listening 结构错误，均不符。"},
+    {"q":"Her main job is ___ foreign visitors around the old city.","opts":["guide","guided","guiding","to guiding"],"ans":2,"source":"AI生成","rat":"-ing 形式作表语，说明 job 的内容，用 guiding。guide 原形；guided 过去分词；to guiding 结构错误，均不符。"},
+    {"q":"It is not ___ to speak loudly in a public library.","opts":["reliable","identical","visible","appropriate"],"ans":3,"source":"AI生成","rat":"appropriate（恰当的）符合“在图书馆大声说话不合适”。reliable 可靠的；identical 相同的；visible 可见的，均不符。"},
+    {"q":"Body language is an important part of how people ___ with each other.","opts":["interact","interpret","demonstrate","witness"],"ans":0,"source":"AI生成","rat":"interact with（互动）符合“人们如何相互交流”。interpret 诠释；demonstrate 展示；witness 目击，均不符。"},
+    {"q":"A smile may be ___ differently in different cultures around the world.","opts":["interacted","interpreted","witnessed","favoured"],"ans":1,"source":"AI生成","rat":"interpret（诠释/解读）符合“微笑在不同文化中被不同解读”。interact 互动；witness 目击；favour 偏袒，均不符。"},
+    {"q":"The teacher is always ___ of students who try their best.","opts":["in interpret","in witness","in favour","in barrier"],"ans":2,"source":"AI生成","rat":"in favour of（赞成/偏爱）是固定搭配，符合“老师总是欣赏努力的学生”。其余三项均非正确固定短语。"},
+    {"q":"Many people ___ the accident and told the police what they saw.","opts":["interpreted","interacted","favoured","witnessed"],"ans":3,"source":"AI生成","rat":"witness（目击）符合“目击事故并向警方讲述”。interpret 诠释；interact 互动；favour 偏袒，均不符。"},
+    {"q":"He is a ___ friend; you can always count on him for help.","opts":["reliable","identical","appropriate","internal"],"ans":0,"source":"AI生成","rat":"a reliable friend（可靠的朋友）符合“总能指望他帮忙”。identical 相同的；appropriate 恰当的；internal 内部的，均不符。"},
+    {"q":"A common language helps to break down the ___ between people.","opts":["gestures","barriers","favours","witnesses"],"ans":1,"source":"AI生成","rat":"break down barriers（打破障碍）符合“共同语言打破人与人的隔阂”。gestures 手势；favours 偏袒；witnesses 目击者，均不符。"},
+    {"q":"The teacher used a model to ___ how the machine works.","opts":["interpret","witness","demonstrate","favour"],"ans":2,"source":"AI生成","rat":"demonstrate（展示/演示）符合“用模型演示机器如何运作”。interpret 诠释；witness 目击；favour 偏袒，均不符。"},
+    {"q":"The twins look so ___ that even their mother can hardly tell them apart.","opts":["reliable","appropriate","internal","identical"],"ans":3,"source":"AI生成","rat":"identical（一模一样的）符合“连母亲都难以分辨双胞胎”。reliable 可靠的；appropriate 恰当的；internal 内部的，均不符。"},
+    {"q":"He ___ nodded without saying a single word to the visitors.","opts":["merely","reliably","identically","internally"],"ans":0,"source":"AI生成","rat":"merely（仅仅）符合“只是点点头，一句话没说”。reliably 可靠地；identically 相同地；internally 内部地，均不符。"},
+    {"q":"A friendly ___ such as a wave can make others feel welcome.","opts":["barrier","gesture","favour","witness"],"ans":1,"source":"AI生成","rat":"gesture 取“姿态/表示”的生义（熟义是“手势”），a friendly gesture（友好的表示）。barrier 障碍；favour 偏袒；witness 目击者，均不符。"},
+    {"q":"Good leaders know how to ___ different methods to solve problems.","opts":["witness","favour","employ","interpret"],"ans":2,"source":"AI生成","rat":"employ 取“运用/使用”的生义（熟义是“雇用”），employ different methods（运用不同方法）。witness 目击；favour 偏袒；interpret 诠释，均不符。"},
+    {"q":"Body language is a key ___ of human communication.","opts":["barrier","favour","witness","component"],"ans":3,"source":"AI生成","rat":"component（组成部分/要素）符合“肢体语言是人类交流的关键组成部分”。barrier 障碍；favour 偏袒；witness 目击者，均不符。"}
+  ]
+}

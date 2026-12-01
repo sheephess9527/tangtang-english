@@ -1,6 +1,8 @@
 // 糖糖提分通 Service Worker：离线可用 + 本地资源缓存
-const CACHE = 'tt-cache-v4-pwa-icons';
+const CACHE = 'tt-cache-v6-unit-data-pwa-icons';
 const NAVIGATION_TIMEOUT = 3000;
+const UNIT_INDEX = '/unit-data/index.json';
+const UNIT_FILE = /^\/unit-data\/[BS][1-4]-[1-5]\.json$/;
 
 // 预缓存清单：页面 + 图标 + 预编译脚本和样式
 const PRECACHE = [
@@ -21,11 +23,44 @@ const precacheRequest = (u) => new Request(u, {
     cache: 'reload',
     headers: (u === '/' || u.endsWith('.html')) ? { Accept: 'text/html' } : {},
 });
+
+let unitFill;
+function precacheUnits(cache) {
+    if (!unitFill) {
+        unitFill = fillMissingUnits(cache).finally(() => { unitFill = null; });
+    }
+    return unitFill;
+}
+
+async function fillMissingUnits(cache) {
+    const cachedIndex = await cache.match(UNIT_INDEX);
+    const response = cachedIndex || await fetch(precacheRequest(UNIT_INDEX));
+    if (!response.ok) return;
+    const keys = await response.clone().json();
+    if (!Array.isArray(keys)) return;
+    if (!cachedIndex) await cache.put(UNIT_INDEX, response);
+    const cached = new Set((await cache.keys()).map(request => new URL(request.url).pathname));
+    const missing = keys.map(key => '/unit-data/' + key + '.json')
+        .filter(path => UNIT_FILE.test(path) && !cached.has(path));
+    for (let i = 0; i < missing.length; i += 5) {
+        await Promise.allSettled(missing.slice(i, i + 5).map(path => fetchUnit(cache, precacheRequest(path))));
+    }
+}
+
+async function fetchUnit(cache, request) {
+    const response = await fetch(request);
+    if (response.ok && response.headers.get('Content-Type')?.includes('application/json')) {
+        await cache.put(request, response.clone()).catch(() => {});
+    }
+    return response;
+}
+
 self.addEventListener('install', (event) => {
     event.waitUntil(
-        caches.open(CACHE).then((cache) => Promise.allSettled([
-            ...PRECACHE.map((u) => cache.add(precacheRequest(u))),
-        ])).then(() => self.skipWaiting())
+        caches.open(CACHE).then(async (cache) => {
+            await Promise.allSettled(PRECACHE.map((u) => cache.add(precacheRequest(u))));
+            await precacheUnits(cache).catch(() => {});
+        }).then(() => self.skipWaiting())
     );
 });
 
@@ -64,7 +99,10 @@ self.addEventListener('fetch', (event) => {
         event.waitUntil(network.then((res) => {
             if (!res.ok) return;
             const copy = res.clone();
-            return caches.open(CACHE).then((cache) => cache.put(req, copy));
+            return caches.open(CACHE).then((cache) => Promise.allSettled([
+                cache.put(req, copy),
+                precacheUnits(cache),
+            ]));
         }).catch(() => {}));
 
         const fallback = async () => {
@@ -83,6 +121,13 @@ self.addEventListener('fetch', (event) => {
                 .catch(async () => (await fallback()) || Response.error())
                 .finally(() => clearTimeout(timer))
         );
+    } else if (UNIT_FILE.test(url.pathname)) {
+        event.respondWith((async () => {
+            const cache = await caches.open(CACHE);
+            const hit = await cache.match(req);
+            if (hit) return hit;
+            return fetchUnit(cache, req);
+        })());
     } else {
         // 本站其他资源：网络优先（保证更新及时），失败回退缓存
         event.respondWith(

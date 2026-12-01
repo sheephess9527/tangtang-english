@@ -20,6 +20,7 @@
 - **无脚本提示**：禁用 JavaScript 时，首页 `index.html` 的 `<noscript>` 显示中文提示，引导访客启用 JavaScript 并刷新，或换用新版浏览器。
 - **弱网与离线打开**：首次成功加载后，页面可离线打开；导航优先用网络，等待约 3 秒后可回退到该网址或首页的缓存，没有缓存则继续等网络。离线缓存有上限（预缓存和单元 JSON 以外最多 30 条，同一文件不因查询串重复存）。
 - **PWA 安装**：清单用 `id: "/"` 保持安装身份稳定，提供独立的通用与抗裁切图标；支持丰富安装界面的浏览器可按需展示手机今日任务和桌面单词闯关截图。
+- **新版本提示**：新版 Service Worker 就绪后页首显示可关闭的中文提示，提醒先完成当前练习；只有点「立即刷新」的标签页会重载。首次安装不提示，其他标签页接管新版也不会打断当前练习。
 - **单元内容按需加载**：登录首屏只带单元索引；进入学习后按当前功能加载所需单元的笔记与题库。核心单元加载失败可重试；跨单元复习、薄弱单元和报告的补充内容按需加载，缺失时不阻塞页面。错题库可直接使用本地保存的错题。Service Worker 安装时分批预缓存全部 35 单元，完成后未打开过的单元也可离线学习。
 - **搜索与分享**：首页 `index.html` 的 `<head>` 提供中文搜索摘要、规范网址及 Open Graph / Twitter 大图卡片；卡片图 `og-image.jpg` 仅供分享抓取，不参与首屏加载或 SW 预缓存。仓库根目录的 `robots.txt` 允许常规搜索爬虫（包括 Baiduspider、PetalBot），并声明 `Sitemap: https://www.tangguo.us/sitemap.xml`。
 - **浏览器标签页图标**：首页显式引用 `/favicon.ico`；与 PWA / iOS 主屏幕图标使用同一设计。
@@ -60,6 +61,7 @@ npm run build
 `.github/workflows/ci.yml` 使用 Node.js 22 构建，检查哈希产物、`index.html` 和 `sw.js` 是否与提交一致（包括漏提交和已过时的文件）。本地运行 `npm ci && npm run build` 后，用 `npx playwright install chromium` 安装浏览器，再运行 `npm run test:smoke`。测试自动启动本地服务，读取 `_headers`，检查哈希和缓存响应头、PWA 清单及安装资源、首页、今日任务、单元按需加载和离线练习、控制台和 CSP，不部署站点。`npm run test:sw`（`tests/sw-cache.spec.js`，CI 也跑）检查 SW 缓存键去查询串、运行时条目上限与预缓存保留。其他功能及布局仍需单独验证；Python 静态服务器不会自动发送 `_headers` 中的响应头。
 
 ## 关键数据/组件位置（行号约值，改前用 grep 复核）
+- SW 更新：`src/main.js` 的 `watchServiceWorkerUpdates` 检查等待中的新版并监听 `controllerchange`；`index.html` 存放默认隐藏的提示条。`sw.js` 通常只在收到 `SKIP_WAITING` 后跳过等待；从模考前的 v5–v9 单元缓存迁移时直接激活新版，但不自动重载页面。测试在 `tests/sw-cache.spec.js`（`npm run test:sw`）。
 - 静态产物：`src/build.js` 以最终字节生成 SHA-256 文件名（前 16 位），同步更新页面引用、SW 预缓存路径及缓存名的哈希后缀。只有 `hashed-assets/` 中的哈希产物使用 `public, max-age=31536000, immutable`；`/`、`/index.html`、`/sw.js` 使用 `no-cache`。只改单元数据等非 JS/CSS 预缓存内容时，仍须手动提高 `sw.js` 的版本数字。
 - 单元数据：`unit-data/<单元>.json` 存 35 单元学习内容（`words` 含 w/m/d/ex/exCn）、700 道精选题（`questions`，无 meta/难度字段）及四套文章题库（`grammarFill` 空格带 tag、`reading` 题带 skill、`cloze`、`seven`）。原内联数据库已迁出。`unit-data/index.json` 共用于应用与 SW；`src/unit-data.js` 管理单元读取和缓存；`src/app.jsx` 的 `useRequiredUnits` / `useUnitAction` 协调界面和练习操作。
 - 其他数据仍在 `src/app.jsx`：`WRITING_DB` 写作宝典 · `EXAM_TIPS_DB` 每单元诀窍 · `SRS_INTERVALS` · `VOCAB_LADDER` 单词记忆阶梯 · `MISTAKE_CAUSES` 错因六分类 · `WRITING_TRAIN_DB` 写作四步训练3套。行号会漂移，用 rg 按符号定位。
@@ -149,10 +151,14 @@ npm run build
 - 用 Python+Pillow 生成。**文件名保持不变**（`apple-touch-icon.png`、`icon-192.png`、`icon-512.png` 和 `icon-maskable-*.png`），避免改引用。抗裁切图标使用不透明底色，字母 T 与星星在中心直径 80% 的安全圆内。
 - `manifest.json` 分开声明 `any` 和 `maskable` 图标；`sw.js` 预缓存两类图标。手机/桌面 WebP 安装截图（`screenshot-*.webp`）由浏览器按需加载，不加入预缓存。
 - `favicon.ico` 用 Pillow 从 `icon-512.png` 导出 16/32/48 像素的 BMP 帧，由 Cloudflare 静态资源服务并纳入 SW 预缓存；不修改 manifest 或 iOS 图标。
-- 提醒用户：iOS 主屏图标缓存极强，需删除旧图标→重新"添加到主屏幕"才更新；页面更新后也要完全关掉重开才能刷过 SW 缓存。
+- 提醒用户：iOS 主屏图标缓存极强，需删除旧图标→重新"添加到主屏幕"才更新；页面内容可通过更新提示刷新，无需为了更新内容重新添加图标。
 
 ## 更新日志（最新在上；每次改动后必须在此追加一条）
 > 格式：`提交简述 —— 做了什么 / 为什么`。这是给下一个 AI 的记忆，别省。
+
+- **12-01 兼容旧版单元缓存** —— 从 v5–v9 预缓存升级时直接激活新 SW 而不重载页面，Playwright 验证升级前旧缓存不能用查询串绕过、升级后能打开今日任务 / 防止新版应用读到缺少模考字段的旧题库。
+
+- **12-01 新版本更新提示（优化项 7）** —— SW 就绪后显示可关闭的中文提示，新版等待用户刷新或旧页面关闭；补上双标签页 Playwright 测试，禁用 SW 时不监听更新 / 避免自动重载打断练习。
 
 - **12-01 模考阅读解析** —— 逐题保留原始选项与字母 / 能把解析中提到的 A/B/C/D 对回选项。
 

@@ -29,8 +29,8 @@
 
 ## 3. 技术架构（一句话：本地预编译、静态部署）
 
-- `src/app.jsx` 保存应用组件与其他练习数据；原单元内容和精选题库拆到 `unit-data/`，由 `src/unit-data.js` 按需读取。`index.html` 保留页面壳、共享内联样式和 Service Worker 注册。
-- `src/main.js` 先导入 `src/globals.js`，设置 `window.React` / `window.ReactDOM.createRoot`，再导入应用。
+- `src/app.jsx` 保存应用组件与其他练习数据；原单元内容和精选题库拆到 `unit-data/`，由 `src/unit-data.js` 按需读取。`index.html` 保留页面壳、共享内联样式和默认隐藏的站点更新提示条。
+- `src/main.js` 先导入 `src/globals.js`，设置 `window.React` / `window.ReactDOM.createRoot`，再导入应用，并负责 Service Worker 注册和更新提示。
 - 依赖由 npm 锁文件固定：React / ReactDOM `18.3.1`、Tailwind CSS `3.4.16`、esbuild `0.28.2`。
 - `npm run build` 将生产 React 与 JSX 打包、压缩（Safari 14.1 目标），并生成 Tailwind CSS。构建按最终文件字节计算 SHA-256，取前 16 个十六进制字符写入文件名，更新 `index.html` 和 `sw.js` 的路径并移除旧产物。浏览器不再实时编译 JSX，也不下载远程框架脚本。
 - Tailwind 扫描 `index.html` 与 `src/**/*.jsx`；数据映射类名在 `tailwind.config.js` 额外 safelist。新增动态类名时须保证完整类名可被扫描或加入 safelist。
@@ -46,13 +46,13 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 
 | 文件 | 作用 |
 |---|---|
-| `index.html` | 页面壳、中文搜索摘要、规范网址、社交分享元数据、共享内联样式、静态资源引用和 SW 注册。 |
+| `index.html` | 页面壳、中文搜索摘要、规范网址、社交分享元数据、共享内联样式、静态资源引用和默认隐藏的更新提示条。 |
 | `og-image.jpg` | 社交分享卡片用图（1200 × 630），不参与首屏加载或 SW 预缓存。 |
 | `robots.txt` / `sitemap.xml` | 搜索爬虫规则与站点地图，由 Cloudflare 直接服务。 |
 | `src/app.jsx` | 应用数据、组件与学习逻辑的编辑入口。 |
 | `src/mock-exam.jsx` | 限时模考：按需组卷、倒计时、判卷和解析。 |
 | `src/unit-data.js` / `unit-data/` | 单元加载器、单元索引和 35 份由 Cloudflare 直接提供的同源静态 JSON。 |
-| `src/main.js` / `src/globals.js` | 打包入口与 React 全局初始化。 |
+| `src/main.js` / `src/globals.js` | 打包入口、SW 注册与更新流程、React 全局初始化。 |
 | `src/tailwind.css` / `tailwind.config.js` | 样式生成入口、扫描范围和 safelist。 |
 | `package.json` / `package-lock.json` | 固定依赖版本和生产构建命令。 |
 | `src/build.js` | 打包、生成内容哈希、更新引用并清理旧产物。 |
@@ -172,7 +172,7 @@ git add src/app.jsx hashed-assets/ index.html sw.js README.md CLAUDE.md
 
 ### CI 与浏览器冒烟测试
 
-GitHub Actions 在每个 PR 和推送到 `main` 时使用 Node.js 22 运行：按锁文件安装依赖并构建，确认已提交的哈希产物、`index.html` 和 `sw.js` 与构建结果一致，也检查新产物漏提交和旧产物未删除的情况。冒烟测试检查资源哈希及缓存响应头、PWA 清单和安装资源，并用 Chromium 验证首页、登录、今日任务、单元按需加载和离线练习，以及零控制台错误 / CSP 违规。`npm run test:sw` 另查 Service Worker 缓存键不带查询串、运行时条目不超过上限且包含哈希产物的预缓存保留。测试只访问本地站点，读取仓库 `_headers`，不需要部署、线上账号资料或 CI 密钥。
+GitHub Actions 在每个 PR 和推送到 `main` 时使用 Node.js 22 运行：按锁文件安装依赖并构建，确认已提交的哈希产物、`index.html` 和 `sw.js` 与构建结果一致，也检查新产物漏提交和旧产物未删除的情况。冒烟测试检查资源哈希及缓存响应头、PWA 清单和安装资源，并用 Chromium 验证首页、登录、今日任务、单元按需加载和离线练习，以及零控制台错误 / CSP 违规。`npm run test:sw` 另查 Service Worker 的缓存规则，以及新版本等待、手动激活、只刷新确认更新的标签页。测试只访问本地站点，读取仓库 `_headers`，不需要部署、线上账号资料或 CI 密钥。
 
 ```bash
 npm ci && npm run build
@@ -237,6 +237,7 @@ npm run test:sw
 - ✅ **进度/掌握度** 可视化（`mastery` tab）+ **连续学习打卡**（🔥 streak，任何学习动作自动记录）。
 - ✅ **PWA**：manifest + apple-touch-icon + 精致主屏图标，可"添加到主屏幕"像 App 一样用。
 - ✅ **离线可用**：`sw.js` Service Worker 缓存页面、图标和本地 JS/CSS，首次成功加载后可断网打开。
+- ✅ **新版本提示**：新版 Service Worker 等待时，页首显示「有新版本可用」；可点「稍后」继续练习。完成当前练习后再点「立即刷新」，因为未提交的答案可能丢失。首次安装不提示；即使其他标签页激活了新版，当前页也不会自动刷新。
 - ✅ **写作宝典**（`writing` tab）：8 大类应用文模板 + 读后续写技巧与素材库（对应浙江卷 40 分写作）。
 - ✅ **跨单元今日复习**（`review` tab）：汇总全书到期单词一键复习，SRS 真正闭环。
 - ✅ **数据导出/导入**：侧边栏按钮，下载/恢复 JSON 备份，防 localStorage 丢失。
@@ -279,6 +280,8 @@ npm run test:sw
 > 开发者寄语："找准单词记忆、短语掌握、句型掌握、阅读找答案的诀窍，反复利用好网站，就能快速提分。" 请带着"帮一个真实的高一学生提分"的目标来做每一处改动。
 
 ## 15. 更新日志
+
+- **2026-12-01 · 新版本更新提示（优化项 7）**：由 `src/main.js` 检查已经等待的 Service Worker、监听新安装和控制器切换。常规更新等待用户点「立即刷新」，接管后只刷新发起操作的页面。从模考前的 v5–v9 单元缓存升级是例外：需要立即换用新格式的题库，但不会自动重载页面。Playwright 覆盖双标签页和旧缓存升级；`script-src` 保持不允许内联脚本。
 
 - **2026-12-01 · 限时模考（优化项 13）**：新增四题型限时练习、到时自动交卷、逐题解析和错题库同步（重复错题重置回炉，不重复建卡）。将现有四类文章题库原样移入按需读取的单元 JSON，缩小初始脚本，保持离线支持和严格 CSP，不新增服务。
 

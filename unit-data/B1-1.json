@@ -60,5 +60,60 @@
     {"q":"Regular exercise can greatly ___ your physical and mental health.","opts":["remove","improve","approve","prove"],"ans":1,"source":"AI生成","rat":"improve health（改善健康）是固定搭配。remove 移除；approve 批准；prove 证明，均不符“改善健康”。"},
     {"q":"Taking part in ___ activities helps students develop skills beyond the classroom.","opts":["effective","external","extra-curricular","responsible"],"ans":2,"source":"AI生成","rat":"extra-curricular activities（课外活动）是高频固定搭配。effective 有效的；external 外部的；responsible 负责的，均不符“课外活动”。"},
     {"q":"The only ___ of the avalanche was a young climber who hid in a snow cave.","opts":["survival","survive","surviving","survivor"],"ans":3,"source":"AI生成","rat":"survivor（幸存者，人）作主语符合语义。survival 生存（状态，不指人）；survive 动词；surviving 分词，均不符。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "My New Life at Senior High",
+    "text": "Life in senior high school is full of challenges. On my first day, I was completely {1} (confuse) by the timetable, and the first maths problem was even more {2} (confuse). Luckily, my teacher gave me some {3} (use) advice. She told me to make a study schedule and follow it {4} (strict). Now I am getting used to {5} (manage) my time well. I also take part in extra-curricular {6} (activity), which help me relax. As a monitor, I should be responsible {7} the class. I am looking forward to {8} (improve) my English. With effort, every problem has a {9} (solve), and my teenage life will be busy but {10} (wonder).",
+    "blanks": [
+      {"hint":"confuse","ans":["confused"],"tag":"-ed 表感受者的状态（我感到困惑）"},
+      {"hint":"confuse","ans":["confusing"],"tag":"-ing 表引发感受的性质（令人困惑的）"},
+      {"hint":"use","ans":["useful"],"tag":"名词前用形容词"},
+      {"hint":"strict","ans":["strictly"],"tag":"修饰动词用副词"},
+      {"hint":"manage","ans":["managing"],"tag":"be used to 的 to 是介词+doing"},
+      {"hint":"activity","ans":["activities"],"tag":"可数名词复数"},
+      {"hint":"","ans":["for"],"tag":"be responsible for 固定搭配"},
+      {"hint":"improve","ans":["improving"],"tag":"look forward to + doing"},
+      {"hint":"solve","ans":["solution"],"tag":"冠词 a 后填名词"},
+      {"hint":"wonder","ans":["wonderful"],"tag":"表语用形容词"}
+    ]
+  },
+  "reading": {
+    "title": "Fitting In at Senior High",
+    "genre": "记叙文 · 成长",
+    "text": "When Li Ming started senior high school last September, he felt lost. The campus was three times bigger than his old school, and his new classmates all seemed smarter than him. In the first month, he failed two maths tests and thought about giving up his dream of college.\n\nEverything changed when his English teacher, Ms Chen, asked him to join the school radio station. \"Your voice is a gift,\" she said. At first, Li Ming refused because he was afraid of making mistakes. But Ms Chen told him something he still remembers: \"Confidence doesn't come before success — it comes from small steps.\" He started by reading a two-minute news report every Friday. Slowly, his English improved, and so did his other subjects.\n\nNow, one year later, Li Ming leads the radio station. When new students say they feel nervous, he always smiles and tells them his own story.",
+    "qs": [
+      {"q":"How did Li Ming feel when he first entered senior high school?","opts":["Confident and excited.","Bored with his classes.","Lost and stressed.","Angry with his teacher."],"ans":2,"skill":"细节题：回原文定位","rat":"定位第一段 \"he felt lost\"、\"failed two maths tests and thought about giving up\"——他感到迷茫、有压力。A 与原文相反；B、D 原文未提。"},
+      {"q":"Why did Li Ming refuse to join the radio station at first?","opts":["He feared making mistakes.","He disliked reading news.","He was too busy with maths.","His teacher forced him to study."],"ans":0,"skill":"细节题：because 后找原因","rat":"定位第二段 \"he refused because he was afraid of making mistakes\"，A 是原文同义改写（fear = be afraid of）。其余选项无原文依据。"},
+      {"q":"What does Ms Chen's advice suggest?","opts":["Confidence grows through small actions.","Success always comes quickly.","Talent matters more than effort.","Students should avoid difficult tasks."],"ans":0,"skill":"推断题：答案是原文的合理延伸","rat":"\"Confidence doesn't come before success — it comes from small steps\" 的合理延伸就是 A：自信从小行动中积累。B、C、D 都与这句话矛盾。"},
+      {"q":"What is the best title for the text?","opts":["A Famous School Radio Station","How to Pass Maths Tests","Small Steps, Big Changes","A Strict English Teacher"],"ans":2,"skill":"主旨题：首尾段+中心句","rat":"全文讲李明通过\"每周两分钟\"的小步骤走出迷茫、获得成长，C 概括全文。A、B、D 都只是局部细节，范围太窄。"}
+    ]
+  },
+  "cloze": {
+    "title": "The Speech That Changed Me",
+    "text": "When I entered senior high school, my biggest {1} was speaking in front of the class. In junior school I had once forgotten my words during a report, and everyone {2}. From then on, I always {3} any chance to speak publicly.\n\nThen our English teacher announced a speech contest, and everyone had to {4}. My heart sank. That evening I {5} my speech again and again in front of the mirror. My sister listened and gave me a piece of {6}: \"Speak to one friendly face, not to the whole room.\"\n\nOn the day of the contest, my legs were {7} as I walked onto the platform. I took a deep {8} and searched for my desk-mate, who was smiling and nodding at me. Slowly my voice grew {9}. I even made the class laugh — this time, {10} me, not at me.\n\nI didn't win the first prize, but I won something more {11}: confidence. Now I {12} that courage is not the absence of fear; it means moving forward {13} you are afraid. The stage that once frightened me has become a place I {14} standing on. Next term I will even {15} to host the school radio show.",
+    "qs": [
+      {"opts":["dream","task","fear","hobby"],"ans":2,"rat":"下文\"忘词被笑、从此逃避\"说明当众讲话是他最大的恐惧。"},
+      {"opts":["left","laughed","cried","clapped"],"ans":1,"rat":"呼应下文\"这次是 with me, not at me\"——当年大家是嘲笑。"},
+      {"opts":["avoided","took","enjoyed","created"],"ans":0,"rat":"被笑之后自然是\"回避\"一切公开发言的机会。"},
+      {"opts":["win","take part","watch","vote"],"ans":1,"rat":"正因\"人人必须参加\"，我才心里一沉。"},
+      {"opts":["wrote","read","copied","practised"],"ans":3,"rat":"对着镜子一遍遍地\"练习\"演讲。"},
+      {"opts":["advice","paper","news","work"],"ans":0,"rat":"引号里是姐姐给的具体建议；a piece of advice 固定搭配。"},
+      {"opts":["shaking","strong","still","warm"],"ans":0,"rat":"走上台紧张得腿在发抖，呼应前文的恐惧。"},
+      {"opts":["sleep","drink","look","breath"],"ans":3,"rat":"take a deep breath 深呼吸平复紧张，固定搭配。"},
+      {"opts":["weak","steady","loud","strange"],"ans":1,"rat":"看到朋友微笑点头后，声音渐渐\"稳定\"下来。"},
+      {"opts":["against","behind","with","without"],"ans":2,"rat":"laugh with me（同乐）与 laugh at me（嘲笑）对比。"},
+      {"opts":["expensive","common","valuable","difficult"],"ans":2,"rat":"冒号后点明：比奖项更\"宝贵\"的是自信。"},
+      {"opts":["understand","forget","doubt","refuse"],"ans":0,"rat":"经历之后\"明白\"了勇气的真义。"},
+      {"opts":["because","unless","until","although"],"ans":3,"rat":"勇气=尽管害怕仍前行，让步逻辑。"},
+      {"opts":["enjoy","hate","mind","stop"],"ans":0,"rat":"与\"曾经害怕\"对比：如今享受站在台上。"},
+      {"opts":["refuse","forget","volunteer","fail"],"ans":2,"rat":"升华结尾：主动\"自愿\"去主持电台，成长完成。"}
+    ]
+  },
+  "seven": {
+    "title": "Settling into Senior High",
+    "text": "Starting senior high school can feel like moving to a new city. {1} The good news is that a few simple habits will make the change much easier.\n\nFirst, get organized before you feel lost. {2} Checking it each evening takes two minutes and saves hours of panic.\n\nSecond, don't wait for friendship to find you. {3} A simple question about homework can open a conversation.\n\nThird, expect harder lessons and slower progress at the beginning. {4} Ask teachers early, before small holes become deep ones.\n\nFinally, protect your sleep and your mood. {5} After all, the goal of Grade One is not to win every race, but to become a runner who can finish all three years.",
+    "options": ["Write down every day's homework and test dates in one small notebook.","Everything is unfamiliar — the building, the pace, even your place among classmates.","Turn to the classmate beside you and introduce yourself first.","This doesn't mean you are less clever; it means the game has changed.","A tired brain learns nothing, and a bad mood doubles every difficulty.","Senior high subjects are actually much easier than junior ones.","Making friends online is safer than talking to classmates."],
+    "ans": [1,0,2,3,4],
+    "rats": ["话题词钩：上文比喻\"搬进新城市\"，\"一切都陌生\"承接比喻；下文 The good news 转折。","话题词钩：本段讲 get organized，\"记在小本上\"是具体做法；下文 it 指代这个本子。","逻辑钩：上句说\"别等友谊来找你\"，主动自我介绍是对应行动；下文\"问作业\"举例。","代词钩：This 指代上句\"进步慢\"；安慰句后接\"早问老师\"的建议。","逻辑钩：本段讲睡眠心情，该句给出\"为什么要保护\"的理由。"]
+  }
 }

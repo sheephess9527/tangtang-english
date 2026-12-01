@@ -49,5 +49,60 @@
     {"q":"Speaking a ___ language gives you a big advantage when living abroad.","opts":["fluent","native","global","major"],"ans":1,"source":"AI生成","rat":"native language（母语）符合“在国外生活有母语优势”。fluent 修饰人不修饰 language；global 全球的；major 主修的，均不符。"},
     {"q":"I would ___ it very much if you could reply to my letter soon.","opts":["express","struggle","appreciate","symbolize"],"ans":2,"source":"AI生成","rat":"appreciate it if...（如果……将不胜感激）是固定表达，appreciate 接 it 很固定。express 表达；struggle 挣扎；symbolize 象征，均不符。"},
     {"q":"Language ___ often appear when students from different countries first meet.","opts":["symbols","systems","struggles","barriers"],"ans":3,"source":"AI生成","rat":"language barriers（语言障碍）是固定搭配，符合“初次见面沟通困难”。symbols 象征；systems 系统；struggles 挣扎，均不符“障碍”。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "The Journey of Learning English",
+    "text": "English is a global language {1} which people from different countries communicate. At first, I found {2} difficult to remember so many new words. My teacher told me that vocabulary refers {3} the words we must master, and she showed me a system {4} which I could review words regularly. I really appreciate {5} (she) help. Now I have a positive {6} (attitude) towards learning. The word 'dragon', for example, is a {7} (symbol) of good luck in China, which shows language and culture are closely connected. Though I still struggle {8} grammar sometimes, I am becoming more {9} (fluence) than before. I would appreciate {10} if you could share your learning methods with me.",
+    "blanks": [
+      {"hint":"","ans":["through","with","in"],"tag":"介词+which：communicate through/with"},
+      {"hint":"","ans":["it"],"tag":"find it adj to do 形式宾语"},
+      {"hint":"","ans":["to"],"tag":"refer to 固定搭配"},
+      {"hint":"","ans":["with","by"],"tag":"介词+which：用这个系统复习"},
+      {"hint":"she","ans":["her"],"tag":"名词前用形容词性物主代词"},
+      {"hint":"attitude","ans":["attitude"],"tag":"原词：attitude towards（考搭配）","noChange":true},
+      {"hint":"symbol","ans":["symbol"],"tag":"原词：a symbol of（考搭配）","noChange":true},
+      {"hint":"","ans":["with"],"tag":"struggle with 固定搭配"},
+      {"hint":"fluence","ans":["fluent"],"tag":"more 后接形容词比较结构"},
+      {"hint":"","ans":["it"],"tag":"appreciate it if 固定句型"}
+    ]
+  },
+  "reading": {
+    "title": "Do You Speak \"Singlish\"?",
+    "genre": "说明文 · 语言文化",
+    "text": "When English travels around the world, it changes. In Singapore, many people speak \"Singlish\" — a lively mix of English, Chinese and Malay. A Singaporean might say \"Can lah!\" to mean \"Yes, no problem!\"\n\nLanguage experts hold different attitudes towards this. Some worry that Singlish may harm students' standard English, which they need for exams and international business. The government even started a \"Speak Good English\" movement in 2000. Others, however, argue that Singlish is a precious symbol of local identity. \"Standard English connects us to the world,\" says Professor Tan, \"but Singlish connects us to each other.\"\n\nInterestingly, research shows that most young Singaporeans can switch between the two: they use standard English in class and Singlish at the dinner table. Perhaps the real skill of a modern language user is not speaking one perfect English, but knowing which English to use, and when.",
+    "qs": [
+      {"q":"What is Singlish?","opts":["A test of standard English.","An ancient language of Malay.","A government movement.","A mix of several languages."],"ans":3,"skill":"细节题：破折号后是解释","rat":"首段破折号后直接解释：\"a lively mix of English, Chinese and Malay\"。破折号、括号、that is 后面常常是概念解释，出题率极高。"},
+      {"q":"Why do some experts worry about Singlish?","opts":["It is too hard to learn.","It connects people to the world.","It was banned by the government.","It may weaken students' standard English."],"ans":3,"skill":"细节题：观点对立各找各的","rat":"担忧派的理由：\"may harm students' standard English\"，D 是同义改写（weaken = harm）。B 是 Professor Tan 说标准英语的；文中没有\"禁止\"，C 过度引申。"},
+      {"q":"What does Professor Tan think of Singlish?","opts":["It should be given up soon.","It is bad for business.","It is better than standard English.","It holds people together locally."],"ans":3,"skill":"观点题：引语即态度","rat":"\"Singlish connects us to each other\" → D（维系本地人之间的情感）。C 走极端——他没有比较优劣，而是说两者作用不同。"},
+      {"q":"What is the author's conclusion about language use?","opts":["Knowing when to use which English matters most.","Everyone should speak perfect English.","Switching languages confuses young people.","Singlish will replace standard English."],"ans":0,"skill":"主旨题：末段 Perhaps 后是作者立场","rat":"末句 \"the real skill... is knowing which English to use, and when\" 就是作者结论，A 是同义改写。留意 Perhaps/In fact 等词后面常藏着作者真实观点。"}
+    ]
+  },
+  "cloze": {
+    "title": "More Than Words",
+    "text": "When Emma, an exchange student from Canada, became my desk-mate, I was both excited and {1}. My spoken English was poor, and I was afraid of making {2} in front of her.\n\nAt first, our conversations were short and awkward. I often {3} in the middle of a sentence, searching for the right word while my face turned red. Emma never laughed. Instead, she would {4} patiently, then gently offer the word I needed. \"Your English is much better than my Chinese,\" she always said to {5} me.\n\nOne day, she pointed at my lunch and asked what it was called. I taught her the word, and she taught me its English {6}. That small exchange soon grew into a daily {7}: I helped her with Chinese characters, and she helped me practise {8}. We made a rule — she could only speak Chinese to me, and I could only {9} in English to her.\n\nMy progress surprised everyone. In the end-of-term exam, my English scores {10} by twenty points. But the real change was {11}: I no longer treated English as a subject. It had become a {12} connecting me to a friend.\n\nEmma flew home last month. At the airport, she hugged me and said in perfect Chinese, \"Thank you, my teacher.\" I replied in English, without thinking, without {13}. We both laughed. Language learning, I now believe, is not about being {14}; it is about being brave enough to open your {15}.",
+    "qs": [
+      {"opts":["nervous","proud","tired","angry"],"ans":0,"rat":"口语差怕出错，兴奋之余更\"紧张\"。"},
+      {"opts":["friends","mistakes","money","plans"],"ans":1,"rat":"be afraid of making mistakes：怕在她面前\"犯错\"。"},
+      {"opts":["stopped","sang","laughed","shouted"],"ans":0,"rat":"说到一半\"停住\"找词，脸涨红。"},
+      {"opts":["leave","wait","interrupt","answer"],"ans":1,"rat":"与 patiently 搭配：她耐心\"等待\"，再轻轻提示。"},
+      {"opts":["warn","test","encourage","thank"],"ans":2,"rat":"\"你的英语比我的中文好多了\"是在\"鼓励\"我。"},
+      {"opts":["story","name","price","taste"],"ans":1,"rat":"我教她中文说法，她教我英文\"名称\"。"},
+      {"opts":["fight","problem","habit","dream"],"ans":2,"rat":"小小交换成长为每天的\"习惯\"。"},
+      {"opts":["writing","reading","speaking","spelling"],"ans":2,"rat":"呼应开头\"口语差\"：她帮我练\"口语\"。"},
+      {"opts":["think","write","read","reply"],"ans":3,"rat":"规则对仗：她只说中文，我只用英文\"回答\"。"},
+      {"opts":["fell","stayed","rose","moved"],"ans":2,"rat":"进步惊人：期末成绩\"上升\"了二十分。"},
+      {"opts":["smaller","deeper","slower","shorter"],"ans":1,"rat":"真正的变化更\"深\"：不再把英语当科目。"},
+      {"opts":["wall","test","rule","bridge"],"ans":3,"rat":"英语成了连接朋友的\"桥梁\"。"},
+      {"opts":["smiling","crying","waving","hesitating"],"ans":3,"rat":"脱口而出，不假思索、不再\"犹豫\"——照应曾经的卡壳。"},
+      {"opts":["quick","perfect","young","rich"],"ans":1,"rat":"学语言不是追求\"完美\"，呼应她也说过我不必怕错。"},
+      {"opts":["mouth","eyes","book","heart"],"ans":0,"rat":"勇敢\"开口\"才是关键，点明主旨。"}
+    ]
+  },
+  "seven": {
+    "title": "Learning a Language Without Leaving Home",
+    "text": "People often say the only way to master a language is to live abroad. {1} With today's tools, your bedroom can be a small immersion camp.\n\nSurround yourself with the language first. {2} Your brain starts picking up rhythm and common words without effort.\n\nNext, speak from day one, even alone. {3} It feels silly for a week; it builds fluency for years.\n\nThen find a language partner online. {4} You teach them Chinese for half an hour; they teach you English for another.\n\nFinally, accept mistakes as bricks, not walls. {5} The learners who advance fastest are simply the ones who collect corrections happily.",
+    "options": ["Describe what you are doing while cooking, or retell today's events in the shower.","Change your phone language, and play English podcasts during breakfast.","Exchange is the fairest school: both sides are teacher and student.","That advice is discouraging — and, happily, no longer true.","Every error you make and fix is one you will probably never repeat.","Grammar books are useless and should be thrown away.","Only children can really learn a foreign language well."],
+    "ans": [3,1,0,2,4],
+    "rats": ["转折钩：上句是\"必须出国\"的老说法，空后 With today's tools 唱反调——该句否定老建议。","话题词钩：本段讲\"让语言包围你\"，改手机语言、听播客是具体做法。","话题词钩：本段讲\"从第一天就开口\"，做饭时描述、洗澡时复述是\"独自说\"的例子；下文 It feels silly 呼应。","代词钩：上句说找语言伙伴，\"互为师生\"解释交换机制；下文半小时中文半小时英文展开。","话题词钩：本段讲\"错误是砖不是墙\"，该句解释为什么——改过的错不再犯。"]
+  }
 }

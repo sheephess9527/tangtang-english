@@ -49,5 +49,60 @@
     {"q":"A friendly ___ such as a wave can make others feel welcome.","opts":["barrier","gesture","favour","witness"],"ans":1,"source":"AI生成","rat":"gesture 取“姿态/表示”的生义（熟义是“手势”），a friendly gesture（友好的表示）。barrier 障碍；favour 偏袒；witness 目击者，均不符。"},
     {"q":"Good leaders know how to ___ different methods to solve problems.","opts":["witness","favour","employ","interpret"],"ans":2,"source":"AI生成","rat":"employ 取“运用/使用”的生义（熟义是“雇用”），employ different methods（运用不同方法）。witness 目击；favour 偏袒；interpret 诠释，均不符。"},
     {"q":"Body language is a key ___ of human communication.","opts":["barrier","favour","witness","component"],"ans":3,"source":"AI生成","rat":"component（组成部分/要素）符合“肢体语言是人类交流的关键组成部分”。barrier 障碍；favour 偏袒；witness 目击者，均不符。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "The Silent Language",
+    "text": "Body language plays an important role in communication, and people cannot avoid {1} (use) it. Different cultures, however, interpret gestures {2} (different). In some countries, nodding means agreement, while in others it {3} (do) mean the same thing — it can even mean \"no\"! My foreign friend Anna admitted {4} (feel) confused when she first came to China. She suggested {5} (make) a list of local gestures, which proved really helpful. Now she doesn't mind {6} (ask) about cultural differences at all; her hobby is {7} (observe) how people interact. Once, seeing me wave my hand, she thought I was angry, but I {8} explain that it was merely a greeting. It is appropriate {9} learners to keep practising {10} they master these unspoken rules.",
+    "blanks": [
+      {"hint":"use","ans":["using"],"tag":"avoid + doing"},
+      {"hint":"different","ans":["differently"],"tag":"修饰动词用副词"},
+      {"hint":"do","ans":["doesn't"],"tag":"do 否定强调（并不意味着）"},
+      {"hint":"feel","ans":["feeling","having felt"],"tag":"admit + doing"},
+      {"hint":"make","ans":["making"],"tag":"suggest + doing"},
+      {"hint":"ask","ans":["being asked"],"tag":"mind + being done（被问）"},
+      {"hint":"observe","ans":["observing"],"tag":"-ing作表语（爱好是观察）"},
+      {"hint":"","ans":["did"],"tag":"do/did 强调谓语（我确实解释了）"},
+      {"hint":"","ans":["for"],"tag":"It is appropriate for sb to do"},
+      {"hint":"","ans":["until","till","before"],"tag":"连词：直到掌握为止"}
+    ]
+  },
+  "reading": {
+    "title": "The Handshake Around the World",
+    "genre": "说明文 · 肢体语言",
+    "text": "A handshake seems like the simplest gesture on Earth, yet crossing a border can change its meaning completely.\n\nIn the United States, a firm, brief handshake signals confidence. In France, people prefer a lighter, quicker touch, and shaking hands twice a day with the same colleague is perfectly normal. In Japan, a handshake is often replaced by a bow — and if a handshake does happen, a gentle one shows respect, not weakness. In some Middle Eastern countries, a soft, longer handshake is polite, but offering the left hand is considered rude. In Thailand, people traditionally skip the handshake altogether: they press their palms together in front of the chest, a graceful greeting called the wai.\n\nTravellers who ignore these differences may send messages they never intend. A grip that means \"I am reliable\" at home can say \"I am aggressive\" abroad; a gentle touch meant as respect may be read as coldness.\n\nThe safest rule, experts suggest, is simple: watch first, then follow the locals.",
+    "qs": [
+      {"q":"What does a firm handshake usually mean in the United States?","opts":["Aggression.","Confidence.","Coldness.","Weakness."],"ans":1,"skill":"细节题：国家对号入座","rat":"\"In the United States, a firm, brief handshake signals confidence\" → B。多国对比的文章，先给每个国家标记，再按国家定位。"},
+      {"q":"Which of the following is NOT true according to the text?","opts":["French people may shake hands twice a day.","A gentle handshake shows respect in Japan.","The left hand is preferred in the Middle East.","Thai people traditionally greet with the wai."],"ans":2,"skill":"NOT题：三对一错","rat":"逐项核对：A ✓、B ✓、D ✓；C 与原文相反——\"offering the left hand is considered rude\"（左手是失礼的）。与原文矛盾的就是 NOT 题答案。"},
+      {"q":"What problem may travellers meet if they ignore these differences?","opts":["They may be charged extra money.","They may forget their own customs.","They may refuse all handshakes.","They may send unintended messages."],"ans":3,"skill":"细节题：同义改写","rat":"\"may send messages they never intend\" = 传递并非本意的信号（unintended = never intend）。后文的两个例子（可靠→咄咄逼人）是具体说明。"},
+      {"q":"What do experts advise travellers to do?","opts":["Always use a firm handshake.","Observe local people first, then follow them.","Avoid greeting strangers.","Learn the wai before travelling."],"ans":1,"skill":"建议题：suggest 后定位","rat":"末句 \"watch first, then follow the locals\" → B。建议/做法题找 suggest/advise/should 这类标记词。"}
+    ]
+  },
+  "cloze": {
+    "title": "The Thumbs-Up That Went Wrong",
+    "text": "Before my exchange term in the Middle East, I thought I was well prepared: I had memorized greetings, downloaded maps, and packed gifts. What I hadn't packed was knowledge of {1}.\n\nThe first week went smoothly until the school football match. When our host team scored, I jumped up and gave the players an enthusiastic thumbs-up — and the cheering around me suddenly {2}. My classmate Karim pulled me down. \"Here that gesture is very {3},\" he whispered. My face burned. I had insulted the whole team with one {4}.\n\nAt dinner, I apologized to everyone through Karim. To my surprise, the boys burst out laughing and the captain patted my shoulder: \"Now you are truly one of us — everyone makes this {5} once!\" The tension melted, but the lesson {6}.\n\nFrom that day, I became a student of the {7} language. I noticed how my host father placed his hand on his heart to show {8} instead of shaking hands with women; how standing too far from someone could seem {9}, while back home standing too close would. Karim taught me that here, showing the bottom of your shoes is rude, so I stopped {10} my legs on the sofa.\n\nSlowly, my body learned to \"speak\" {11}. When I said goodbye at the airport three months later, I placed my hand on my heart, and my host mother's eyes turned {12}.\n\nPeople often say language is the key to another culture. Now I would add: words are only {13} of the conversation. The rest is written in hands, eyes and distance — a silent dialect that no {14} teaches, but every traveller must learn, preferably {15} the first football match.",
+    "qs": [
+      {"opts":["history","weather","gestures","food"],"ans":2,"rat":"行李里没装的是关于\"手势\"的知识，点题。"},
+      {"opts":["died","grew","continued","started"],"ans":0,"rat":"欢呼声突然\"消失\"，气氛骤变。"},
+      {"opts":["common","funny","offensive","friendly"],"ans":2,"rat":"在当地这个手势非常\"冒犯\"。"},
+      {"opts":["word","look","gesture","song"],"ans":2,"rat":"一个\"手势\"得罪了全队。"},
+      {"opts":["friend","mistake","wish","goal"],"ans":1,"rat":"队长解围：每个人都会犯一次这个\"错误\"。"},
+      {"opts":["faded","changed","stayed","failed"],"ans":2,"rat":"尴尬化解了，但教训\"留下了\"。"},
+      {"opts":["written","foreign","silent","ancient"],"ans":2,"rat":"从此研究\"无声的\"语言——肢体语言。"},
+      {"opts":["anger","respect","power","doubt"],"ans":1,"rat":"手放胸口以示\"尊重\"。"},
+      {"opts":["polite","brave","normal","cold"],"ans":3,"rat":"站得太远显得\"冷淡\"，与家乡相反，对比文化差异。"},
+      {"opts":["moving","stretching","crossing","shaking"],"ans":2,"rat":"鞋底示人失礼，所以不再\"跷\"二郎腿。"},
+      {"opts":["loudly","quickly","freely","politely"],"ans":3,"rat":"身体学会了\"得体地\"表达。"},
+      {"opts":["cold","sharp","wet","dark"],"ans":2,"rat":"寄宿妈妈眼眶\"湿润\"，无声的感动。"},
+      {"opts":["all","half","none","most"],"ans":1,"rat":"语词只是交流的\"一半\"。"},
+      {"opts":["school","book","parent","passport"],"ans":1,"rat":"这门无声方言没有\"课本\"教。"},
+      {"opts":["before","after","during","without"],"ans":0,"rat":"幽默呼应开头：最好在第一场球赛\"之前\"学会。"}
+    ]
+  },
+  "seven": {
+    "title": "Body Language on Stage",
+    "text": "A speech is judged before the first sentence: audiences read bodies faster than they process words. {1}\n\nPlant your feet before you speak. {2} Wandering legs whisper nervousness even when the voice sounds calm.\n\nLet your hands draw the meaning. {3} Hidden hands, pocketed or clasped behind, quietly signal that something is being withheld.\n\nSweep the room with your eyes in a slow \"W\". {4} Each person touched by your glance feels personally addressed.\n\nAnd before you begin — breathe out, then smile. {5} Nerves and warmth are both contagious; you get to choose which one to spread.",
+    "options": ["Stand with feet shoulder-width apart, weight even, like a tree taking root.","Open palms build trust; a raised finger counts points; a wide arc paints the big picture.","The good news is that stage presence is a set of habits, not a gift.","Do not lock eyes with only the teacher or the friendly corner.","The audience mirrors the speaker's state within seconds.","Reading directly from your notes shows respect for the audience.","Crossing your arms makes you look more powerful and open."],
+    "ans": [2,0,1,3,4],
+    "rats": ["逻辑钩：观众先读身体的现象后，好消息转折——台风是习惯不是天赋，总起。","话题词钩：本段讲\"先站稳\"，两脚与肩同宽如树扎根是具体姿势；下文\"游走的腿\"对照。","话题词钩：本段讲手势达意，开掌/竖指/大弧线的功能清单展开；下文\"藏起来的手\"对照。","话题词钩：本段讲目光 W 形扫场，\"别只锁定老师或友好角落\"是常见错误提醒。","逻辑钩：呼气微笑之后，该句解释原理——观众几秒内镜像演讲者状态；下文\"选择传播哪种\"承接。"]
+  }
 }

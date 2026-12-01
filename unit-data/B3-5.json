@@ -49,5 +49,60 @@
     {"q":"Visitors must show their tickets before they gain ___ to the hall.","opts":["apology","admission","patience","fault"],"ans":1,"source":"AI生成","rat":"admission 取“准入”的派生义（来自 admit），gain admission to（获准进入）。apology 道歉；patience 耐心；fault 过失，均不符。"},
     {"q":"He was so ___ that he kept looking at his watch while waiting.","opts":["patient","patience","impatient","patiently"],"ans":2,"source":"AI生成","rat":"impatient（不耐烦的）派生自 patience，符合“等待时不停看表”。patient 耐心的（语义相反）；patience 名词；patiently 副词，均不符。"},
     {"q":"We should ___ a person by their character rather than their wealth.","opts":["bet","apologize","earn","judge"],"ans":3,"source":"AI生成","rat":"judge a person by（凭……评价人）符合“凭人品而非财富”。bet 打赌；apologize 道歉；earn 赚得，均不符。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "The Million Pound Bank Note",
+    "text": "Have you read The Million Pound Bank Note, a play {1} (write) by Mark Twain? Henry, a poor American, lands in London by accident. Without money or friends, he {2} (starve) on the street — but for a strange bet between two rich brothers, he would have remained penniless. They give him a million-pound note, and people's attitudes change {3} (immediate). Waiters who once judged him {4} his appearance now treat him like a king. The scene {5} the restaurant owner counts the money again and again is really {6} (amuse). The play shows that a large {7} (amount) of money can test human nature. Henry, {8} (honest) speaking, remains genuine and kind. If people today {9} (read) this play carefully, they would understand: good manners cost nothing, but {10} (patient) and honesty are priceless.",
+    "blanks": [
+      {"hint":"write","ans":["written"],"tag":"过去分词作后置定语（被写）"},
+      {"hint":"starve","ans":["is starving","starves"],"tag":"故事现在时叙述"},
+      {"hint":"immediate","ans":["immediately"],"tag":"修饰动词用副词"},
+      {"hint":"","ans":["by","from"],"tag":"judge by/from 固定搭配"},
+      {"hint":"","ans":["where","in which"],"tag":"定语从句（在场景里）"},
+      {"hint":"amuse","ans":["amusing"],"tag":"-ing 表引发感受的性质（令人发笑的）"},
+      {"hint":"amount","ans":["amount"],"tag":"a large amount of 固定搭配","noChange":true},
+      {"hint":"honest","ans":["honestly"],"tag":"honestly speaking 插入语"},
+      {"hint":"read","ans":["read"],"tag":"虚拟语气：对现在假设用过去式（read过去式同形）","noChange":true},
+      {"hint":"patient","ans":["patience"],"tag":"并列主语填名词"}
+    ]
+  },
+  "reading": {
+    "title": "The Lost Wallet Experiment",
+    "genre": "说明文 · 金钱与诚信",
+    "text": "If you found a wallet full of cash, would you return it? Scientists once tested this question for real. In a huge experiment, researchers \"lost\" more than 17,000 wallets in 40 countries, handing each one to a stranger at a bank, museum or post office and saying, \"Someone must have dropped this.\"\n\nBefore the test, most economists made a simple prediction: the more money a wallet held, the less likely people would give it back. The results shocked them. In almost every country, wallets with more money were returned more often, not less. When researchers raised the amount to nearly 100 dollars, the return rate rose even higher.\n\nWhy? Follow-up surveys pointed to two reasons. Keeping a little money may feel like nothing, but keeping a lot forces people to see themselves as thieves — and most people badly want to feel honest. Besides, many said they simply imagined the owner's worry.\n\nMoney, it turns out, tests our character less than it reveals it.",
+    "qs": [
+      {"q":"How did researchers carry out the experiment?","opts":["They handed in \"lost\" wallets to strangers.","They asked people questions online.","They watched bank workers secretly.","They dropped wallets on busy streets."],"ans":0,"skill":"细节题：方法句定位","rat":"\"handing each one to a stranger at a bank, museum or post office\"——是当面交给他人，不是丢在街上。D 偷换了方式，看清细节。"},
+      {"q":"What did most economists predict before the test?","opts":["All wallets would come back.","Rich countries would keep the wallets.","The results would shock the world.","More money would mean fewer returns."],"ans":3,"skill":"细节题：预测vs结果对比","rat":"\"the more money a wallet held, the less likely people would give it back\" → D。这类文章常考\"预测是什么/结果是什么\"两问，别把两者弄反。"},
+      {"q":"Why were wallets with more money returned more often?","opts":["People feared being caught by police.","The money inside was fake.","Banks offered rewards for returning them.","Keeping a lot would make people feel like thieves."],"ans":3,"skill":"推断题：答案有原文依据","rat":"\"keeping a lot forces people to see themselves as thieves — and most people badly want to feel honest\" → D。A 听起来合理但原文没提，推理题只认原文。"},
+      {"q":"What does the last sentence suggest about money?","opts":["Money shows what kind of person you already are.","Money makes everyone dishonest.","Money is the best test in science.","Money worries every wallet owner."],"ans":0,"skill":"主旨题：末句双关理解","rat":"\"tests our character less than it reveals it\"——金钱与其说考验人品，不如说暴露人品：人本来是什么样，面对钱就表现什么样。A 是同义转述。"}
+    ]
+  },
+  "cloze": {
+    "title": "The Price of a Shortcut",
+    "text": "The maths competition was one week away, and I was {1}. Everyone said I would win; my desk was buried under practice papers. Then, in the school library, I found a folder someone had left in the printer — next week's mock paper, with {2}.\n\nMy heart raced. Nobody had seen me. I could simply {3} it, study the questions, and walk into the exam like a king. I slipped the folder into my bag, telling myself I was just \"{4}\".\n\nThat night, the folder lay on my desk like a small {5}. I opened it, closed it, opened it again. If I used it, my prize would be a {6}; if I returned it, someone else with the same luck might not. \"Everyone would do the same,\" I whispered. But another voice asked: \"Then why are you {7} it from your parents?\"\n\nAt breakfast, Dad noticed my dark eye circles and asked what was {8}. I told him everything. He didn't scold me. He only said, \"Win or lose, the exam ends in two hours. The person you decide to be lasts {9}.\"\n\nI handed the folder to my teacher before class, my face {10} with embarrassment. She looked at me for a long moment, then smiled: \"Thank you. We'll change the paper. And — I'm glad it was you who found it.\"\n\nI came second in the competition. Standing on the stage, I felt no {11}; the medal was one hundred percent {12}. Years from now I may forget the questions, the score, even the prize, but I will remember that night when honesty won its quiet {13}. A shortcut, I learned, often charges the highest {14}: it costs you the right to fully {15} your own success.",
+    "qs": [
+      {"opts":["lazy","sick","nervous","bored"],"ans":2,"rat":"大赛在即、众望所归——压力山大很\"紧张\"。"},
+      {"opts":["questions","names","answers","scores"],"ans":2,"rat":"模拟卷还带着\"答案\"，诱惑加倍。"},
+      {"opts":["return","burn","copy","keep"],"ans":3,"rat":"没人看见，我大可\"留下\"它。"},
+      {"opts":["stealing","checking","winning","borrowing"],"ans":3,"rat":"自我安慰式措辞：只是\"借用\"，引号点出自欺。"},
+      {"opts":["gift","bomb","lamp","prize"],"ans":1,"rat":"文件夹像一颗小\"炸弹\"躺在桌上，煎熬具象化。"},
+      {"opts":["dream","lie","secret","joke"],"ans":1,"rat":"用了它，奖杯就是一个\"谎言\"。"},
+      {"opts":["taking","showing","hiding","protecting"],"ans":2,"rat":"内心反问：为何要\"瞒着\"父母？"},
+      {"opts":["funny","new","next","wrong"],"ans":3,"rat":"爸爸注意到黑眼圈，问\"怎么了\"。"},
+      {"opts":["shorter","twice","today","longer"],"ans":3,"rat":"考试两小时就结束，你决定成为的人伴随\"更久\"。"},
+      {"opts":["burning","pale","wet","calm"],"ans":0,"rat":"交出卷子时脸\"发烫\"，羞愧的生理描写。"},
+      {"opts":["pride","joy","regret","hope"],"ans":2,"rat":"只得第二却毫无\"遗憾\"。"},
+      {"opts":["gold","lucky","heavy","mine"],"ans":3,"rat":"奖牌百分之百是\"我自己的\"。"},
+      {"opts":["prize","song","battle","place"],"ans":2,"rat":"诚实赢下了它安静的\"一仗\"。"},
+      {"opts":["speed","price","interest","score"],"ans":1,"rat":"捷径收取最高的\"代价\"，点题。"},
+      {"opts":["forget","share","doubt","own"],"ans":3,"rat":"它让你失去完全\"拥有\"自己成功的权利。"}
+    ]
+  },
+  "seven": {
+    "title": "Pocket Money That Teaches",
+    "text": "Pocket money is many students' first economy, and how you handle it now shapes habits for life. {1}\n\nGive every yuan a name. {2} Money without a plan tends to vanish without a trace.\n\nPay yourself first. {3} Saving what is left over usually means saving nothing.\n\nWait before you want. For anything beyond daily costs, apply the three-day rule. {4}\n\nKeep a simple record, even just three lines a week. {5} Numbers do not judge you; they simply show you who you are becoming.",
+    "options": ["The moment money arrives, move a fixed share into savings — then spend the rest freely.","If you still want it after seventy-two hours, it may be worth it; most wishes quietly die by then.","Decide on paper what portions go to spending, saving and sharing.","The good news: managing it well is a skill, not a talent.","Reviewing where money actually went surprises almost everyone the first time.","Borrowing from classmates is the best way to buy sooner.","Spending everything quickly proves you are generous."],
+    "ans": [3,2,0,1,4],
+    "rats": ["逻辑钩：总起\"塑造一生习惯\"后，好消息转折——理财是技能不是天赋，人人可学。","话题词钩：本段\"给每一元命名\"，纸上分配花/存/分享三份是具体化；下文\"没计划的钱消失\"对照。","话题词钩：本段 Pay yourself first，到账先转固定比例进储蓄是定义；下文\"剩下才存=存不下\"对照。","话题词钩：本段三天法则，\"七十二小时后还想要\"是规则展开；多数愿望悄悄死掉。","逻辑钩：本段讲记账，该句说明作用——第一次复盘去向人人惊讶；下文\"数字不评判\"承接。"]
+  }
 }

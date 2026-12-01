@@ -49,5 +49,60 @@
     {"q":"She ___ her suitcase carefully and checked everything before leaving.","opts":["checked","packed","gazed","explored"],"ans":1,"source":"AI生成","rat":"pack（打包/整理行李）符合“整理行李箱”。check 检查（但与 suitcase 搭配不如 pack 自然）；gaze 凝视；explore 探索，均不符。"},
     {"q":"Travelling by public ___ is cheaper than taking a taxi in most big cities.","opts":["destination","accommodation","transport","sightseeing"],"ans":2,"source":"AI生成","rat":"public transport（公共交通）是固定搭配。destination 目的地；accommodation 住宿；sightseeing 观光，均不符。"},
     {"q":"I am writing to recommend some must-visit tourist ___ in my hometown.","opts":["accommodations","destinations","transports","attractions"],"ans":3,"source":"AI生成","rat":"tourist attractions（旅游景点）是固定搭配，符合“推荐必去景点”。accommodations 住宿；destinations 目的地；transports 一般不可数，均不符。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "A Trip to Singapore",
+    "text": "Dear Chris, I'm so excited! We {1} (fly) to Singapore this Saturday — the tickets have already been booked. Last month we applied {2} our visas, and yesterday they finally arrived. Look! Mum {3} (check) the weather report for the trip now. The tourist {4} (attract) there are said to be {5} (amaze), and we plan to go {6} (sightsee) in the old streets every morning. The hotel offers comfortable {7} (accommodate) at a good price. My brother stayed at home last summer, but this year he {8} (come) with us — he is packing his suitcase at the moment. It is best to pack light so that we can move around {9} (easy). I can hardly wait {10} (share) my photos with you!",
+    "blanks": [
+      {"hint":"fly","ans":["are flying","will fly","are going to fly"],"tag":"位移动词进行时表将来（已订票，最佳答案）"},
+      {"hint":"","ans":["for"],"tag":"apply for + 某物（申请签证）"},
+      {"hint":"check","ans":["is checking"],"tag":"now → 现在进行时"},
+      {"hint":"attract","ans":["attractions"],"tag":"形容词 tourist 后填名词复数"},
+      {"hint":"amaze","ans":["amazing"],"tag":"-ing 表引发感受的性质（令人惊叹的）"},
+      {"hint":"sightsee","ans":["sightseeing"],"tag":"go doing 固定搭配"},
+      {"hint":"accommodate","ans":["accommodation","accommodations"],"tag":"形容词后填名词"},
+      {"hint":"come","ans":["is coming"],"tag":"进行时表将来（对比 last summer）"},
+      {"hint":"easy","ans":["easily"],"tag":"修饰动词用副词"},
+      {"hint":"share","ans":["to share"],"tag":"wait to do 固定搭配"}
+    ]
+  },
+  "reading": {
+    "title": "Green Lake Weekend Tours",
+    "genre": "应用文 · 广告",
+    "text": "Looking for a weekend escape? Join our Green Lake Tours!\n\nTour A: Lakeside Walk (Saturday)\nEnjoy a guided 5-kilometre walk along the lake, visit the 800-year-old Stone Bridge, and taste local snacks at the fishing village. Departure: 8:30 a.m. Price: $25 per person.\n\nTour B: Mountain View (Sunday)\nTake the cable car up Cloud Mountain for a breathtaking view of the whole lake. The tour includes a picnic lunch. Departure: 9:00 a.m. Price: $40 per person, $30 for students with ID cards.\n\nBooking: Book online at least two days in advance. Groups of ten or more get a 20% discount on either tour. Children under six travel free with an adult.\n\nNote: Tour B may be cancelled in bad weather. In that case, visitors can get a full refund or change to Tour A for free.",
+    "qs": [
+      {"q":"How much should a student with an ID card pay for Tour B?","opts":["$40.","$25.","$30.","$20."],"ans":2,"skill":"数字题：直接定位价格","rat":"定位 Tour B 的价格行：\"$30 for students with ID cards\"。别被 $40（成人价）和 $25（Tour A 价格）干扰——数字题一定看清\"哪个项目、哪类人\"。"},
+      {"q":"What can visitors do on Tour A?","opts":["Take a cable car.","Visit an ancient bridge.","Have a picnic lunch.","Swim in the lake."],"ans":1,"skill":"细节题：按板块定位","rat":"Tour A 板块提到 \"visit the 800-year-old Stone Bridge\"，B 中 ancient 是 800-year-old 的同义改写。A、C 属于 Tour B；D 原文未提。"},
+      {"q":"If Tour B is cancelled because of rain, visitors can ______.","opts":["get a full refund or join Tour A free","get half of their money back","only wait for the next Sunday","complain to the tour guide"],"ans":0,"skill":"细节题：Note/注意事项必出题","rat":"广告类文章的 Note 部分几乎必出题：原文 \"get a full refund or change to Tour A for free\" 就是 A。B\"退一半\"篡改了数字，属于偷换细节。"},
+      {"q":"How can a group of twelve save money?","opts":["By booking on the departure day.","By using the group discount.","By bringing children under six.","By showing student ID cards."],"ans":1,"skill":"细节题：条件匹配","rat":"\"Groups of ten or more get a 20% discount\"——12 人满足\"十人及以上\"，用团体折扣。A 与\"提前两天预订\"矛盾；C、D 与\"12人团省钱\"无关。"}
+    ]
+  },
+  "cloze": {
+    "title": "Lost in a Foreign City",
+    "text": "Last summer, my family travelled to Thailand. On the third day, I decided to {1} the old town alone while my parents rested at the hotel. With a map in hand, I felt totally {2}.\n\nTwo hours later, the confidence was gone. The streets all looked {3}, and the signs were written in a language I couldn't read. Worse still, my phone had no {4}. I stood at a corner, trying hard not to {5}.\n\nAn old lady selling fruit noticed me. She spoke no English, but her {6} was warm. She pointed at my map, then at herself, meaning she wanted to {7}. I showed her the hotel's name card, which I luckily kept in my {8}. She studied it, took my hand, and {9} me through three narrow streets to a bus stop. She even talked to the {10} for me before waving goodbye.\n\nOn the bus, I suddenly realized I hadn't even asked her {11}. All I could do was wave through the window until her figure grew {12}.\n\nThat evening I told my parents about my {13}. \"You were lucky,\" Dad said. \"No,\" Mum smiled, \"kindness is never about {14}. It is everywhere, waiting for a traveller in trouble.\" I nodded, and secretly decided to be someone else's {15} old lady one day.",
+    "qs": [
+      {"opts":["draw","explore","clean","leave"],"ans":1,"rat":"独自\"探索\"老城区，切合旅行语境。"},
+      {"opts":["tired","nervous","confident","bored"],"ans":2,"rat":"与下文\"两小时后 confidence was gone\"呼应，先是自信满满。"},
+      {"opts":["new","wide","the same","clean"],"ans":2,"rat":"迷路的经典描写：街道看起来\"都一样\"。"},
+      {"opts":["signal","camera","music","game"],"ans":0,"rat":"雪上加霜：手机没\"信号\"，求助无门。"},
+      {"opts":["panic","smile","shout","sing"],"ans":0,"rat":"努力克制不让自己\"慌乱\"。"},
+      {"opts":["dress","voice","smile","fruit"],"ans":2,"rat":"语言不通但\"微笑\"传递善意；下文 pointed 是动作补充。"},
+      {"opts":["pay","help","sell","rest"],"ans":1,"rat":"指地图又指自己：表示她想\"帮忙\"。"},
+      {"opts":["room","pocket","suitcase","memory"],"ans":1,"rat":"幸好名片留在\"口袋\"里，随身可取。"},
+      {"opts":["led","pushed","followed","sent"],"ans":0,"rat":"拉起手\"带领\"我穿过三条小巷。"},
+      {"opts":["police","guide","driver","seller"],"ans":2,"rat":"在公交站，她自然是向\"司机\"交代情况。"},
+      {"opts":["her name","the time","the price","her age"],"ans":0,"rat":"车开了才想起连\"她的名字\"都没问，遗憾更显真情。"},
+      {"opts":["tall","clear","bright","small"],"ans":3,"rat":"车越走越远，身影越来越\"小\"。"},
+      {"opts":["plan","mistake","adventure","dream"],"ans":2,"rat":"把这段迷路经历称作一次\"冒险\"，向父母讲述。"},
+      {"opts":["money","language","luck","weather"],"ans":2,"rat":"回应爸爸那句 You were lucky：善意从不是\"运气\"。"},
+      {"opts":["strange","kind","rich","lucky"],"ans":1,"rat":"决心成为别人生命里那位\"善良的\"老奶奶，首尾呼应。"}
+    ]
+  },
+  "seven": {
+    "title": "Packing Smart for a Trip",
+    "text": "Experienced travellers all agree on one rule: pack light. {1} Here is how to do it without leaving anything important behind.\n\nStart with a list days before you leave. {2} Cross items off only when they are actually in the bag.\n\nNext, choose clothes that work together. {3} Three tops and two trousers can make six different outfits.\n\nRoll, don't fold. Rolled clothes take less space and wrinkle less. {4}\n\nFinally, leave some room empty. {5} Your shoulders — and the gifts you buy on the way — will thank you.",
+    "options": ["Put heavy things like shoes at the bottom, near the wheels.","A bag half full at departure is a bag exactly full on return.","Write it on your phone so you can add things whenever they come to mind.","Stick to two or three colours so everything matches everything.","A heavy suitcase can turn a dream holiday into a moving day.","Expensive suitcases always protect clothes better.","Never travel without at least four pairs of shoes."],
+    "ans": [4,2,3,0,1],
+    "rats": ["逻辑钩：上句提出\"轻装\"规则，该句解释为什么——重箱子毁掉假期；下文 how to do it 承接。","代词钩：下文 it 指代这份清单；\"随时想到随时加\"呼应 days before。","话题词钩：本段讲衣服搭配，\"限定两三种颜色\"是方法；下文举例三上衣两裤子。","话题词钩：本段讲装箱技巧，鞋子放底部承接\"卷衣服\"的空间话题。","逻辑钩：本段讲\"留空间\"，该句幽默点明出发半空=返程正满，呼应下文买礼物。"]
+  }
 }

@@ -49,5 +49,60 @@
     {"q":"Strong laws offer real ___ to these world-famous cultural sites.","opts":["protect","protection","protective","protecting"],"ans":1,"source":"AI生成","rat":"protection（名词：保护）派生自 protect，offer protection to（为……提供保护）。protect 动词；protective 形容词；protecting 分词，均不作名词宾语。"},
     {"q":"A special card is used for the ___ of every visitor to the heritage park.","opts":["identify","identified","identification","identifying"],"ans":2,"source":"AI生成","rat":"identification（名词：身份鉴定）派生自 identify，符合“用于游客身份识别”。identify 动词；identified 过去分词；identifying 分词，均不作名词。"},
     {"q":"The factory was finally stopped from ___ waste water into the river.","opts":["pour","being poured","poured","pouring"],"ans":3,"source":"AI生成","rat":"stop...from doing；factory 主动排放污水，用主动动名词 pouring。pour 原形；being poured 被动（主语是工厂，应主动）；poured 过去分词，均不符。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "Protecting Our Heritage",
+    "text": "Cultural heritage is the memory of a nation, so it is well worth {1} (protect). In my hometown, an ancient temple {2} (build) over 800 years ago still stands by the river. To prevent it {3} being damaged, the local government has taken many measures. Visitors are limited to 500 a day, and a digital copy of every wall painting {4} (create) last year. There is no doubt {5} these measures are effective. The temple, {6} attracts thousands of tourists, has become a symbol of the city. Experts also made a {7} (propose) to promote traditional crafts among young people. I strongly believe {8} keeping a balance between development and protection is possible. Nothing is more {9} (value) than passing our culture on to the next {10} (generate).",
+    "blanks": [
+      {"hint":"protect","ans":["protecting"],"tag":"be worth doing 死规定"},
+      {"hint":"build","ans":["built"],"tag":"过去分词作后置定语（被建造）"},
+      {"hint":"","ans":["from"],"tag":"prevent...from doing（被动from不省）"},
+      {"hint":"create","ans":["was created"],"tag":"过去时被动（last year）"},
+      {"hint":"","ans":["that"],"tag":"同位语从句（doubt 的内容）"},
+      {"hint":"","ans":["which"],"tag":"非限制性定语从句指物"},
+      {"hint":"propose","ans":["proposal"],"tag":"冠词 a 后填名词"},
+      {"hint":"","ans":["that"],"tag":"believe that 宾语从句（句子完整）"},
+      {"hint":"value","ans":["valuable"],"tag":"more 后接形容词"},
+      {"hint":"generate","ans":["generation"],"tag":"形容词 next 后填名词"}
+    ]
+  },
+  "reading": {
+    "title": "The Temple That Moved",
+    "genre": "说明文 · 文化遗产",
+    "text": "In the 1960s, Egypt planned to build a huge dam on the Nile River. The dam would bring water and electricity to millions of people — but it would also drown Abu Simbel, a group of stone temples built more than 3,000 years ago.\n\nGiving up the dam was impossible, but so was losing the temples. In 1964, fifty countries joined an unusual rescue led by the United Nations. Engineers cut the temples into over 1,000 huge blocks, each weighing up to 30 tons. Piece by piece, the blocks were lifted 65 metres up the cliff and put back together, exactly as before. The project took four years and cost about 40 million dollars.\n\nToday, visitors standing before the temples can hardly tell they were ever moved. More importantly, the rescue gave birth to a new idea: some treasures belong not to one country, but to the whole world.",
+    "qs": [
+      {"q":"Why were the temples in danger?","opts":["A new dam would put them under water.","They were over 3,000 years old.","Too many visitors damaged them.","The United Nations wanted to move them."],"ans":0,"skill":"细节题：原因在 but 后","rat":"第一段末句 \"it would also drown Abu Simbel\"——大坝会淹没神庙。B 只是年龄事实不是危险原因；C 无中生有；D 因果颠倒（搬迁是拯救不是威胁）。"},
+      {"q":"How was Abu Simbel saved?","opts":["The dam plan was given up.","A wall was built around it.","It was cut apart and rebuilt higher up.","It was moved to another country."],"ans":2,"skill":"细节题：措施在第二段","rat":"第二段：\"cut the temples into over 1,000 huge blocks... lifted 65 metres up the cliff and put back together\"。A 与 \"Giving up the dam was impossible\" 矛盾；B、D 无原文依据。"},
+      {"q":"Which number is correctly matched with its fact?","opts":["1,000 — years of the temples' history.","65 — the cost in million dollars.","40 — metres the blocks were lifted.","50 — countries that joined the rescue."],"ans":3,"skill":"数字题：防张冠李戴","rat":"\"fifty countries joined\" → D 正确。神庙历史是 3,000 年（不是1,000，那是石块数）；65 是提升的米数；40 是花费的百万美元数。数字题必须一一对应回原文。"},
+      {"q":"What new idea came from the rescue?","opts":["Dams should never be built near temples.","Old buildings must stay where they are.","Some treasures belong to all mankind.","Egypt owns the world's best temples."],"ans":2,"skill":"主旨题：末句升华","rat":"末句 \"some treasures belong not to one country, but to the whole world\" 的同义改写是 C。A、B 走极端；D 原文未提。"}
+    ]
+  },
+  "cloze": {
+    "title": "Grandpa's Paper World",
+    "text": "My grandpa is a master of paper-cutting, a folk art with a history of over 1,500 years. When I was little, I loved watching red paper {1} into birds and flowers in his hands. But as I grew up, video games seemed far more {2}, and the scissors lay forgotten in his drawer.\n\nLast Spring Festival, Grandpa fell ill. Sitting by his bed, I noticed how {3} his hands had become — the same hands that once danced with paper. \"Nobody wants to learn it now,\" he said quietly, staring at the ceiling. \"When I'm gone, it goes {4} me.\" His words hit me like a stone.\n\nThe next morning, I asked him to {5} me. His eyes lit up at once. Learning was much {6} than watching: my first \"bird\" looked like a potato, and I nearly gave up. But Grandpa was endlessly {7}. \"Slow is fast,\" he repeated. \"Every line must be cut with {8}.\"\n\nDay by day, my clumsy hands began to find the {9}. Before school reopened, I could finally cut a phoenix — not a great one, but alive with its own {10}. I posted a video of Grandpa and me cutting together online. To our surprise, it {11} 50,000 views in a week. Dozens of strangers left messages asking for {12}.\n\nNow every weekend, Grandpa teaches an online class, and I am his young {13}. His drawer is never closed now. I used to think heritage was something in {14}; now I know it lives in warm hands, passed from one {15} to the next.",
+    "qs": [
+      {"opts":["fall","break","turn","grow"],"ans":2,"rat":"红纸在手中\"变成\"鸟和花：turn into。"},
+      {"opts":["attractive","boring","difficult","expensive"],"ans":0,"rat":"长大后觉得游戏更\"有吸引力\"，剪刀被遗忘。"},
+      {"opts":["thin","strong","warm","dirty"],"ans":0,"rat":"病床边发现那双手变得多么\"消瘦\"，与当年起舞的手对比。"},
+      {"opts":["for","with","against","before"],"ans":1,"rat":"\"我走了它也随我而去\"——goes with me。"},
+      {"opts":["forgive","leave","teach","believe"],"ans":2,"rat":"转折点：请爷爷\"教\"我，他眼睛立刻亮了。"},
+      {"opts":["easier","cheaper","safer","harder"],"ans":3,"rat":"学比看\"难\"得多：第一只鸟像土豆。"},
+      {"opts":["patient","busy","strict","famous"],"ans":0,"rat":"我差点放弃，爷爷却无比\"耐心\"。"},
+      {"opts":["speed","care","luck","strength"],"ans":1,"rat":"每一刀都要用\"心\"剪：with care。"},
+      {"opts":["scissors","paper","money","rhythm"],"ans":3,"rat":"笨拙的手渐渐找到\"节奏\"。"},
+      {"opts":["colour","price","shadow","spirit"],"ans":3,"rat":"凤凰虽不完美，却有自己的\"神韵\"。"},
+      {"opts":["gained","lost","missed","paid"],"ans":0,"rat":"视频一周\"收获\"五万播放量。"},
+      {"opts":["photos","papers","gifts","lessons"],"ans":3,"rat":"陌生人留言想要\"课程\"，为下文网课铺垫。"},
+      {"opts":["doctor","student","assistant","fan"],"ans":2,"rat":"爷爷开网课，我是他的小\"助手\"。"},
+      {"opts":["hands","museums","stories","dreams"],"ans":1,"rat":"曾以为遗产躺在\"博物馆\"里，与下文 warm hands 对比。"},
+      {"opts":["generation","place","year","family"],"ans":0,"rat":"遗产在代际之间传递：one generation to the next。"}
+    ]
+  },
+  "seven": {
+    "title": "Why Old Buildings Matter",
+    "text": "In many growing cities, old streets disappear overnight, replaced by glass towers. Some people cheer the progress. {1}\n\nOld buildings are more than bricks. {2} Tear it down, and the story goes with it.\n\nThey also make cities different from one another. {3} Its old quarters are what make a city recognizable — and worth visiting.\n\nProtecting them, however, does not mean freezing them. {4} A hundred-year-old factory can live again as a bookshop or a gallery.\n\nThe choice is not between the past and the future. {5} A city wise enough to keep its memory is usually wise enough to plan its tomorrow.",
+    "options": ["The best protection is often careful new use.","Each carries the story of the people who lived, worked and dreamed inside it.","Others, however, feel that something precious is being lost.","Seen from a plane, modern business centres look almost the same everywhere.","It is between a city with a soul and a city without one.","Old houses are always colder and should be abandoned.","Glass towers never bring any benefit to a city."],
+    "ans": [2,1,3,0,4],
+    "rats": ["转折钩：Some people cheer 后需要 Others 对照——典型的观点对立结构。","逻辑钩：上句说老建筑不只是砖，该句说明\"是什么\"——承载故事；下文 the story 重复。","逻辑钩：本段讲城市辨识度，该句给反例——现代商务区千城一面；下文 old quarters 对比。","转折钩：上句说保护≠冻结，该句给出正解——善用；下文旧厂房变书店举例。","代词钩：上句否定\"过去 vs 未来\"的二选一，该句给出真正的选择——有无灵魂。"]
+  }
 }

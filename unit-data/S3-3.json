@@ -49,5 +49,60 @@
     {"q":"Protecting the environment is a ___ task that no country can ignore.","opts":["average","critical","fossil","sustainable"],"ans":1,"source":"AI生成","rat":"critical 取“极其重要的/关键的”生义，a critical task（关键任务）。average 平均的；fossil 化石的；sustainable 可持续的，均不如 critical 贴切。"},
     {"q":"Heavy traffic in big cities often ___ serious air pollution.","opts":["results from","comes from","results in","dates from"],"ans":2,"source":"AI生成","rat":"result in（导致，接结果）符合“交通拥堵导致空气污染”。results from、comes from 接原因；dates from 追溯到，均不符。"},
     {"q":"It is people's careless habits ___ have caused much of the pollution.","opts":["which","what","when","that"],"ans":3,"source":"AI生成","rat":"强调句 It is...that...，强调主语 people's careless habits，连接词用 that。which、what、when 不用于此强调结构，均不符。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "Our Fight Against Climate Change",
+    "text": "It is carbon emissions {1} have caused most of the global warming over the past decades. Greenhouse gases trap heat in the atmosphere, and scientists find it urgent {2} (cut) the use of fossil fuels. The warming has already resulted {3} more extreme weather — a comprehensive report shows that natural disasters have doubled since the 1980s. If we fail to act, the results could be a {4} (catastrophe) for the whole ecology. Fortunately, many governments have adopted new policies {5} (reduce) emissions. Clean energy, {6} costs keep falling, is spreading fast. As students, we can also make a difference: ride bicycles, save paper and avoid {7} (waste) food. {8} sounds like a small effort actually counts. Only by working together {9} we protect the planet — our one and only home, {10} all life depends.",
+    "blanks": [
+      {"hint":"","ans":["that"],"tag":"强调句 It is...that"},
+      {"hint":"cut","ans":["to cut"],"tag":"find it urgent to do 形式宾语"},
+      {"hint":"","ans":["in"],"tag":"result in（导致）"},
+      {"hint":"catastrophe","ans":["catastrophe"],"tag":"冠词后名词（灾难）","noChange":true},
+      {"hint":"reduce","ans":["to reduce"],"tag":"不定式作目的状语/定语"},
+      {"hint":"","ans":["whose"],"tag":"定语从句表所属（清洁能源的成本）"},
+      {"hint":"waste","ans":["wasting"],"tag":"avoid + doing"},
+      {"hint":"","ans":["what","whatever"],"tag":"What 主语从句（sounds 缺主语）"},
+      {"hint":"","ans":["can"],"tag":"Only+方式状语句首 → 倒装"},
+      {"hint":"","ans":["on","upon"],"tag":"介词+which：depend on"}
+    ]
+  },
+  "reading": {
+    "title": "A Wall of Trees Across Africa",
+    "genre": "说明文 · 环境保护",
+    "text": "The Sahara, the world's largest hot desert, is growing. Each year it pushes southwards, swallowing farmland and forcing families to leave villages their ancestors farmed for centuries.\n\nAfrica's answer is breathtaking in scale: the Great Green Wall, a belt of trees and restored land planned to stretch 8,000 kilometres across the continent, from Senegal in the west to Djibouti in the east. Launched in 2007 by the African Union, the project aims to restore 100 million hectares of dry land by 2030.\n\nProgress has been real, if uneven. Ethiopia reports billions of seedlings planted; in Senegal, restored land now produces vegetables where nothing grew a decade ago. Yet by 2023, only about 18 percent of the target had been reached, held back by shortage of money and by conflicts in several regions.\n\nSupporters insist the wall is about far more than trees. Restored land means jobs for young people, food for families, and reasons to stay rather than migrate. As one project leader puts it, \"We are not just planting trees. We are planting futures.\"",
+    "qs": [
+      {"q":"What problem does the Great Green Wall aim to solve?","opts":["Floods along the coast.","The spreading of the Sahara.","Too many trees in the west.","Cold weather in Africa."],"ans":1,"skill":"细节题：首段是问题段","rat":"首段：\"The Sahara... is growing. Each year it pushes southwards\"——绿墙就是对沙漠扩张的回应。问题-措施结构的文章，问题在开头。"},
+      {"q":"How long is the Great Green Wall planned to be?","opts":["800 kilometres.","100 million kilometres.","18 kilometres.","8,000 kilometres."],"ans":3,"skill":"数字题：单位与对象核对","rat":"\"planned to stretch 8,000 kilometres\" → D。1 亿是公顷数（restore 100 million hectares），18% 是完成度，数字各有归属。"},
+      {"q":"Why does the author mention Senegal's vegetables?","opts":["To prove vegetables grow best in deserts.","To show the project has made real progress.","To criticize Ethiopia's seedlings.","To explain why families migrate."],"ans":1,"skill":"例子作用题：往上找观点","rat":"例子前的观点句：\"Progress has been real, if uneven\"——塞内加尔的菜地是\"进展真实\"的证据。例子作用题答它支撑的观点，不答例子本身。"},
+      {"q":"What does \"We are planting futures\" mean?","opts":["Trees grow faster in the future.","Future generations must plant more.","Seeds are stored for the future.","The project brings jobs, food and hope beyond trees."],"ans":3,"skill":"句意理解题：往上找解释","rat":"上文列举：\"jobs for young people, food for families, and reasons to stay\"——种下的不只是树，更是生计与希望。D 概括到位。"}
+    ]
+  },
+  "cloze": {
+    "title": "The Bins That Divided Us",
+    "text": "When our community announced compulsory waste-sorting last spring, the notice board became a {1}. \"Too much trouble!\" some wrote. \"Four bins? I can't even tell them {2}!\"\n\nMy own family was no exception. Dad kept throwing fish bones into the \"dry\" bin; Mum secretly bagged everything together at {3}. As the community's student volunteer, I stood by the bins every evening wearing a red vest, feeling like the most {4} person in the neighbourhood.\n\nChange began with an unlikely {5}: old Mrs Wu from Building 3. She sorted her waste perfectly from day one. When I asked her why, she said, \"I grew up by the river. I watched it turn black in the 1990s, and I watched people spend twenty years making it {6} again. Never again.\" I recorded her story and, with her permission, posted it in the community group {7}.\n\nSomething shifted. People began asking her questions instead of {8} the policy. The property office, encouraged, set up a \"green account\": correct sorting earned points, and points became {9} — soap, buses cards, even potted plants. Kids competed to sort for their {10}; grandparents followed the kids.\n\nBy autumn, our community's accuracy rate rose from 30% to 85%, and the city chose us as a {11} site for others to visit. Reporters asked me for the secret. I pointed at Mrs Wu, at the kids, at the points board: \"No secret. People don't change for {12}; they change for stories, for games, and for each other.\"\n\nThe river Mrs Wu loves is clear today. Our bins are just four boxes of plastic, but what they really {13} is a habit of thinking about tomorrow. Environmental protection, I've come to believe, doesn't start with a giant {14}; it starts when ordinary people stop saying \"someone should\" and start saying \"{15} will\".",
+    "qs": [
+      {"opts":["garden","battlefield","gallery","market"],"ans":1,"rat":"公告栏变成了\"战场\"，反对声一片。"},
+      {"opts":["apart","away","off","out"],"ans":0,"rat":"tell them apart 分不清四个桶。"},
+      {"opts":["noon","dawn","night","once"],"ans":2,"rat":"妈妈\"半夜\"偷偷混装垃圾，偷懒的细节。"},
+      {"opts":["important","famous","careful","unwelcome"],"ans":3,"rat":"穿红马甲站桶边，觉得自己是小区最\"不受欢迎\"的人。"},
+      {"opts":["hero","enemy","plan","law"],"ans":0,"rat":"改变始于一位意想不到的\"英雄\"——吴奶奶。"},
+      {"opts":["clean","black","wide","deep"],"ans":0,"rat":"看着人们花二十年让河重新\"干净\"。"},
+      {"opts":["chat","meeting","party","library"],"ans":0,"rat":"征得同意后发到社区\"群聊\"里。"},
+      {"opts":["reading","writing","praising","fighting"],"ans":3,"rat":"人们开始提问而不是\"对抗\"政策。"},
+      {"opts":["money","rewards","papers","trees"],"ans":1,"rat":"积分变\"奖励\"：肥皂、公交卡、盆栽。"},
+      {"opts":["schools","points","families","fun"],"ans":2,"rat":"孩子们争着替\"全家\"分类，带动祖辈。"},
+      {"opts":["test","model","tourist","secret"],"ans":1,"rat":"准确率85%，被选为\"示范\"点。"},
+      {"opts":["stories","games","lectures","gifts"],"ans":2,"rat":"人不为\"说教\"改变——与后文故事/游戏/彼此对照。"},
+      {"opts":["train","cost","hold","hide"],"ans":0,"rat":"四个塑料桶真正\"训练\"的是为明天着想的习惯。"},
+      {"opts":["gesture","step","factory","river"],"ans":0,"rat":"环保不始于宏大\"姿态\"。"},
+      {"opts":["You","I","They","We all"],"ans":1,"rat":"从\"总得有人做\"到\"\"我\"来做\"，点题金句。"}
+    ]
+  },
+  "seven": {
+    "title": "Saving Energy Starts at Home",
+    "text": "When people hear \"climate action\", they picture governments and giant factories. {1}\n\nHunt the invisible \"vampires\". {2} Unplugging them, or using one switchable strip, quietly saves a surprising share of a family's bill.\n\nMake temperature a family agreement. {3} Each degree of restraint cuts cooling energy by roughly ten percent.\n\nRethink the shortest journeys. {4} The planet feels every engine that starts for less than two kilometres.\n\nNone of this feels heroic, and that is exactly the point. {5} When millions of households each turn one small dial, the sum is a power plant that never needs to be built.",
+    "options": ["Chargers, boxes and screens sip electricity all night while \"off\".","Climate care is less about grand gestures than about steady habits.","Yet a large slice of the world's energy is spent inside ordinary homes.","Set air conditioning one degree warmer in summer and one cooler in winter.","Walking and cycling fit exactly where cars perform worst.","One household's effort makes all national policies unnecessary.","Turning off lights actually shortens their working life."],
+    "ans": [2,0,3,4,1],
+    "rats": ["转折钩：想到政府和工厂之后，Yet 转折——世界能源的一大块花在普通家庭里，总起。","话题词钩：本段讲\"吸血鬼\"电器，充电器机顶盒待机整夜吸电是谜底；下文拔插头呼应。","话题词钩：本段讲温度协议，\"夏调高一度冬调低一度\"是协议内容；下文每度省约10%承接。","话题词钩：本段讲最短出行，\"步行骑行恰好补上汽车表现最差的场景\"点题；下文两公里呼应。","逻辑钩：不觉得英雄恰是重点，该句升华——气候行动重在稳定习惯而非宏大姿态。"]
+  }
 }

@@ -1,5 +1,6 @@
 const { createHash } = require('node:crypto');
 const { once } = require('node:events');
+const { readFile } = require('node:fs/promises');
 const { test, expect } = require('@playwright/test');
 const { createSiteServer } = require('./site-server');
 const unitKeys = require('../unit-data/index.json');
@@ -165,6 +166,125 @@ test.describe('with service workers disabled', () => {
     await expect(page.getByText(firstUnit.msg, { exact: true })).toBeVisible();
     expect(requests).toEqual(['B1-1.json', 'B1-1.json', 'B1-2.json']);
   });
+
+  test('timed mock grades all four formats and syncs only answered mistakes once per attempt', async ({ page }) => {
+    const errors = [];
+    page.on('pageerror', error => errors.push(error.message));
+    await page.addInitScript(() => {
+      window.mockCspViolations = [];
+      document.addEventListener('securitypolicyviolation', event => window.mockCspViolations.push(event.violatedDirective));
+    });
+    await page.goto(origin);
+    await page.getByPlaceholder('请输入密码').fill('9999');
+    await page.getByRole('button', { name: '进入学习' }).click();
+    await expect(page.getByRole('heading', { name: '今天的自适应学习路线' })).toBeVisible();
+
+    const sidebar = page.locator('aside');
+    const main = page.locator('main');
+    const sections = main.getByRole('navigation', { name: '模考题型' });
+    const openMock = () => sidebar.getByRole('button', { name: '限时模考', exact: true }).click();
+    const submit = async accept => {
+      page.once('dialog', dialog => accept ? dialog.accept() : dialog.dismiss());
+      await main.getByRole('button', { name: '交卷', exact: true }).click();
+    };
+    const cards = () => page.evaluate(() => JSON.parse(localStorage.getItem('tt_all_users_v2'))?.baba?.mistakes);
+    await openMock();
+    await main.getByRole('button', { name: '开始模考' }).click();
+    await expect(main.getByRole('timer')).toHaveText(/^10:00$|^09:5\d$/);
+    await main.getByRole('textbox', { name: /语法填空 · 第 1 空/ }).fill(' CoNFUsed ');
+    await main.getByRole('textbox', { name: /语法填空 · 第 2 空/ }).fill('wrong');
+    await sections.getByRole('button', { name: /完形填空/ }).click();
+    await main.getByRole('group', { name: '第 1 空', exact: true }).getByRole('radio', { name: 'C. fear' }).check();
+    await sections.getByRole('button', { name: /阅读理解/ }).click();
+    await main.getByRole('radio', { name: 'A. Confident and excited.' }).check();
+    await sections.getByRole('button', { name: /七选五/ }).click();
+    await main.getByRole('combobox', { name: '七选五 · 第 1 空' }).selectOption('0');
+    await expect(main.getByRole('combobox', { name: '七选五 · 第 2 空' }).getByRole('option', { name: 'A' })).toBeDisabled();
+    await expect(main.getByText('已答 5/16 题')).toBeVisible();
+    await expect(main.getByText('正确答案：', { exact: false })).toHaveCount(0);
+    await sections.getByRole('button', { name: /语法填空/ }).click();
+    await expect(main.getByRole('textbox', { name: /语法填空 · 第 1 空/ })).toHaveValue(' CoNFUsed ');
+    await submit(false);
+    await expect(main.getByRole('timer')).toBeVisible();
+    await submit(true);
+    await expect(main.getByText('得分 2/16 · 正确率 13%')).toBeVisible();
+    await expect(main.getByText(/未作答 11 题/)).toBeVisible();
+    await expect(main.getByText('解析：' + firstUnit.cloze.qs[0].rat)).toBeVisible();
+    const reading = firstUnit.reading.qs[0];
+    const readingResult = main.locator('ol > li').filter({ hasText: reading.q });
+    await expect(readingResult.getByRole('listitem')).toHaveText(reading.opts.map((option, index) => 'ABCD'[index] + '. ' + option));
+    await expect(readingResult.getByText('解析：' + reading.rat)).toBeVisible();
+    await expect.poll(async () => (await cards())?.map(card => card.mockKey)).toEqual(['B1-1:grammar-2', 'B1-1:reading-1', 'B1-1:seven-1']);
+    expect((await cards()).map(card => card.id)).toEqual(['mock:B1-1:grammar-2', 'mock:B1-1:reading-1', 'mock:B1-1:seven-1']);
+    const [original] = await cards();
+    expect(original).toMatchObject({ unitKey: 'B1-1', srsBox: 1, lapses: 1, wrongOpt: 'wrong', correctOpt: 'confusing' });
+
+    await main.getByRole('button', { name: '打开错题库' }).click();
+    const notebookCard = main.getByRole('button', { name: /My New Life at Senior High · 第 2 空/ });
+    await notebookCard.click();
+    await expect(main.getByText(/On my first day, I was completely confused/)).toBeVisible();
+    await expect(main.getByText('正确答案：', { exact: false })).toHaveCount(0);
+    const download = page.waitForEvent('download');
+    await main.getByRole('button', { name: /导出 TXT/ }).click();
+    const report = await readFile(await (await download).path(), 'utf8');
+    expect(report).toContain('原文：' + original.context.replace(/\n/g, '\n      '));
+    await openMock();
+    await main.getByRole('button', { name: '返回模考设置' }).click();
+    await main.getByRole('button', { name: '开始模考' }).click();
+    await main.getByRole('textbox', { name: /语法填空 · 第 2 空/ }).fill('still wrong');
+    await submit(true);
+    await expect.poll(async () => (await cards())?.[0]).toMatchObject({ id: original.id, lapses: 2, wrongOpt: 'still wrong' });
+    expect(await cards()).toHaveLength(3);
+    expect(await page.evaluate(() => window.mockCspViolations)).toEqual([]);
+    expect(errors).toEqual([]);
+  });
+
+  test('mobile mock loads the selected unit on start and auto-submits while on another tab', async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 812 });
+    await page.clock.install();
+    let requests = 0;
+    await page.route('**/unit-data/B1-2.json', route => ++requests === 1 ? route.fulfill({ status: 503 }) : route.continue());
+    await page.goto(origin);
+    await page.getByPlaceholder('请输入密码').fill('9999');
+    await page.getByRole('button', { name: '进入学习' }).click();
+    await expect(page.getByRole('heading', { name: '今天的自适应学习路线' })).toBeVisible();
+
+    const main = page.locator('main');
+    const menu = page.getByRole('button', { name: '打开学习菜单' });
+    const openMock = async () => {
+      await menu.click();
+      await page.getByRole('button', { name: '限时模考', exact: true }).click();
+    };
+    await openMock();
+    await menu.click();
+    await page.getByRole('combobox').nth(1).selectOption('2');
+    await expect(main.getByText('综合训练 · B1-2')).toBeVisible();
+    expect(requests).toBe(0);
+    await main.getByRole('radio', { name: /15 分钟/ }).check();
+    await main.getByRole('button', { name: '开始模考' }).click();
+    await expect(main.getByRole('alert')).toContainText('未开始计时');
+    await expect(main.getByRole('timer')).toHaveCount(0);
+    await main.getByRole('button', { name: '重试加载题库' }).click();
+    await expect(main.getByRole('timer')).toHaveText(/^15:00$|^14:5\d$/);
+    expect(requests).toBe(2);
+    await main.getByRole('textbox', { name: /语法填空 · 第 1 空/ }).fill('wrong');
+    await expect(main.getByText('已答 1/23 题')).toBeVisible();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(375);
+    await page.clock.fastForward(60_000);
+    await expect(main.getByRole('timer')).toHaveText(/^14:00$|^13:5\d$/);
+    await menu.click();
+    await page.getByRole('button', { name: '今日任务', exact: true }).first().click();
+    await expect(main.getByRole('heading', { name: '今天的自适应学习路线' })).toBeVisible();
+    await page.clock.fastForward(14 * 60_000);
+    await expect.poll(() => page.evaluate(() => {
+      const cards = JSON.parse(localStorage.getItem('tt_all_users_v2'))?.baba?.mistakes;
+      return cards?.map(card => card.mockKey);
+    })).toEqual(['B1-2:grammar-1']);
+    await openMock();
+    await expect(main.getByText('B1-2 · 时间到，已自动交卷')).toBeVisible();
+    await expect(main.getByText('得分 0/23 · 正确率 0%')).toBeVisible();
+    await expect(main.getByText(/未作答 22 题/)).toBeVisible();
+  });
 });
 
 test('unopened units, cross-unit review and original mistake options work offline', async ({ page, context }) => {
@@ -216,6 +336,11 @@ test('unopened units, cross-unit review and original mistake options work offlin
   await expect(page.locator('main').getByText('AI生成', { exact: true })).toBeVisible();
   await sidebar.getByRole('button', { name: '核心笔记', exact: true }).click();
   await expect(page.getByText(thirdUnit.msg, { exact: true })).toBeVisible();
+  await sidebar.getByRole('button', { name: '限时模考', exact: true }).click();
+  await page.getByRole('radio', { name: /20 分钟/ }).check();
+  await page.getByRole('button', { name: '开始模考' }).click();
+  await expect(page.getByText('已答 0/34 题')).toBeVisible();
+  await expect(page.getByRole('heading', { name: thirdUnit.grammarFill.title })).toBeVisible();
 });
 
 test('an online navigation repairs a missed precache before the unopened unit is used offline', async ({ page, context }) => {

@@ -49,5 +49,60 @@
     {"q":"The ___ soldiers were carried away from the battlefield for treatment.","opts":["honoured","wounded","declared","surrendered"],"ans":1,"source":"AI生成","rat":"wounded（受伤的）派生自 wound，the wounded soldiers（受伤的士兵）。honoured 受尊敬的；declared 宣布的；surrendered 投降的，均不符。"},
     {"q":"The war finally ended, bringing ___ to the people who had suffered.","opts":["conflict","violence","liberation","memorial"],"ans":2,"source":"AI生成","rat":"liberation（解放）派生自 liberate，符合“战争结束给受苦的人民带来解放”。conflict 冲突；violence 暴力；memorial 纪念碑，均不符。"},
     {"q":"___ from the war, the old soldier still remembered his fallen friends.","opts":["Returned","To return","Return","Returning"],"ans":3,"source":"AI生成","rat":"return 与逻辑主语 soldier 是主动关系（他归来），用现在分词 Returning 作状语。Returned（被动/完成不合此处主动义）、To return、Return 均不符主动状语用法。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "Remembering the Past, Choosing Peace",
+    "text": "Standing in front of the war memorial, I felt the weight of history. In 1937, war {1} (declare) on this land, and millions of innocent people suffered. {2} (visit) the museum last year, I saw letters written by young soldiers, many of {3} never returned home. They sacrificed their lives at the cost {4} everything they had, defending justice and their homeland. One letter, {5} (write) by a 19-year-old, said: \"If I fall, tell my mother I fought with honor.\" Reading those words, {6} could hold back tears. The exhibition reminds us {7} peace should never be taken for granted. Today, some countries still suffer from conflicts and violence, {8} makes remembering history more meaningful. {9} (build) a peaceful world, every nation needs moral courage — the courage to declare: never again. May the victims rest in peace, and may we, the living, guard peace {10} (firm).",
+    "blanks": [
+      {"hint":"declare","ans":["was declared"],"tag":"过去时被动（战争被宣布）"},
+      {"hint":"visit","ans":["visiting"],"tag":"现在分词作状语（主语我主动参观）"},
+      {"hint":"","ans":["whom"],"tag":"many of whom（介词后指人）"},
+      {"hint":"","ans":["of"],"tag":"at the cost of 固定搭配"},
+      {"hint":"write","ans":["written"],"tag":"过去分词作定语（被写）"},
+      {"hint":"","ans":["nobody","no one","few"],"tag":"语义：没人能忍住眼泪"},
+      {"hint":"","ans":["that"],"tag":"remind sb that 宾语从句"},
+      {"hint":"","ans":["which"],"tag":"非限制性定语从句指代整件事"},
+      {"hint":"build","ans":["to build"],"tag":"不定式作目的状语"},
+      {"hint":"firm","ans":["firmly"],"tag":"修饰动词用副词"}
+    ]
+  },
+  "reading": {
+    "title": "The Night the Guns Fell Silent",
+    "genre": "历史记叙 · 战争与和平",
+    "text": "On Christmas Eve of 1914, the first winter of World War I, something happened along the Western Front that no general had ordered and no textbook had predicted.\n\nBritish soldiers, shivering in their muddy trenches, heard singing float across the darkness. The Germans, only a hundred metres away, were singing Silent Night. The British answered with a carol of their own. When morning came, soldiers on both sides slowly climbed out — unarmed — into the strip of land between the trenches.\n\nEnemies who had been shooting at each other the day before now shook hands, swapped cigarettes and buttons, and showed one another photographs of families back home. In several places, they even played football with empty cans and borrowed balls. Letters written by soldiers that week describe laughter, shared meals, and joint burials for the fallen of both sides.\n\nThe generals were furious. Orders soon came down forbidding any repeat, and the war ground on for four more bloody years.\n\nThe truce changed nothing on the map — and yet it is remembered more than many battles, perhaps because it proved something quietly extraordinary: peace broke out on its own, the moment men were allowed to see each other as men.",
+    "qs": [
+      {"q":"How did the truce begin?","opts":["Generals from both sides signed it.","A football match was arranged.","Both armies ran out of weapons.","It started with Christmas songs across the front."],"ans":3,"skill":"细节题：事件起点定位","rat":"德军唱《平安夜》，英军以颂歌回应——歌声是起点。A 与\"no general had ordered\"直接矛盾；B 是后来发生的事。"},
+      {"q":"What did soldiers NOT do during the truce?","opts":["Exchange cigarettes and buttons.","Exchange their weapons.","Show family photographs.","Play football."],"ans":1,"skill":"NOT题：三对一错","rat":"交换香烟纽扣 ✓、看家人照片 ✓、踢球 ✓，都在原文；交换武器没有——他们是 unarmed（不带武器）爬出战壕的。"},
+      {"q":"How did the generals react to the truce?","opts":["They joined the football game.","They ended the war early.","They gave the soldiers medals.","They were angry and forbade any repeat."],"ans":3,"skill":"细节题：态度词定位","rat":"\"The generals were furious. Orders soon came down forbidding any repeat\" → D。B 与\"war ground on for four more years\"相反。"},
+      {"q":"Why is the truce remembered, according to the author?","opts":["It changed the map of Europe.","It showed peace can appear when enemies see each other as human.","It was the biggest battle of 1914.","It invented modern football."],"ans":1,"skill":"写作目的/主旨题：末句","rat":"末句：\"peace broke out on its own, the moment men were allowed to see each other as men\" → B。A 与\"changed nothing on the map\"相反。作者写此文正是为了这层反思。"}
+    ]
+  },
+  "cloze": {
+    "title": "The Medal in the Drawer",
+    "text": "For a history project on \"living memory\", I was assigned to interview a veteran. That was how, one Saturday, I found myself in the small, tidy apartment of ninety-two-year-old Grandpa Xu, my recorder {1} on the table between us.\n\nHe answered my prepared questions {2}: dates, places, army units. But when I asked, \"What was the war really like?\", he was silent for so long that I thought he hadn't {3}. Then he stood, opened a drawer, and laid an old medal on the table — followed by a faded photo of nine young men, arms around each other, laughing at the {4}.\n\n\"Everyone asks about the medal,\" he said. \"Nobody asks about {5}.\" His finger moved across the photo, name by name. \"Da-Zhuang, gone at the river crossing. Xiao-Shan, gone that same winter...\" Of the nine, only he had {6} to see the peace they fought for.\n\n\"Are you proud of the medal?\" I asked quietly. He thought about it. \"Proud, yes. But medals are for the {7}. The dead only need us to remember they were young once, and afraid, and still went {8}.\" He told me they had all been under twenty, and that the bravest of them used to cry for his mother in his {9} — then guard the bridge alone the next morning.\n\nBefore I left, Grandpa Xu showed me his most precious {10}: not the medal, but a modern photo of a night market — crowds, lights, children eating candied fruit. \"Sometimes I walk there and just {11},\" he said. \"Noise, lights, nobody afraid. This is what they {12} for. Tell your classmates: peace is not quiet. Peace is this beautiful {13}.\"\n\nMy report won no prize, but on the last page my teacher wrote: \"Some homework is really a {14}.\" She was right. History, I finally understood, is not a subject; it is a debt of memory — and remembering is how the living {15} it.",
+    "qs": [
+      {"opts":["hidden","broken","left","running"],"ans":3,"rat":"采访开始：录音笔在桌上\"运行\"。"},
+      {"opts":["angrily","smoothly","proudly","slowly"],"ans":1,"rat":"准备好的问题他答得\"流畅\"：日期、地点、部队。"},
+      {"opts":["slept","agreed","heard","finished"],"ans":2,"rat":"沉默太久，我以为他没\"听见\"。"},
+      {"opts":["medal","camera","war","sky"],"ans":1,"rat":"九个年轻人搂着肩对着\"镜头\"大笑。"},
+      {"opts":["us","me","them","it"],"ans":2,"rat":"人人问奖章，没人问\"他们\"——照片上的战友。"},
+      {"opts":["lived","fought","wanted","happened"],"ans":0,"rat":"九人中只有他\"活着\"看到了和平。"},
+      {"opts":["brave","living","young","strong"],"ans":1,"rat":"奖章是给\"活人\"的，与下文 the dead 对照。"},
+      {"opts":["home","anyway","first","back"],"ans":1,"rat":"他们也害怕，但\"依然\"上了战场（still went anyway）。"},
+      {"opts":["letters","sleep","twenties","songs"],"ans":1,"rat":"最勇敢的那个会在\"梦里\"哭着喊妈妈——次日清晨独守桥头。"},
+      {"opts":["possession","memory","secret","weapon"],"ans":0,"rat":"最珍贵的\"收藏\"不是奖章，是夜市照片。"},
+      {"opts":["cry","wait","listen","shop"],"ans":2,"rat":"有时走到那里只是\"听一听\"：喧闹、灯光、无人恐惧。"},
+      {"opts":["died","paid","looked","asked"],"ans":0,"rat":"这就是他们\"以生命换来\"的（what they died for）。"},
+      {"opts":["silence","light","dream","noise"],"ans":3,"rat":"\"和平不是安静，和平是这美丽的\"喧嚣\"\"，点题金句。"},
+      {"opts":["burden","game","test","gift"],"ans":3,"rat":"老师批语：有些作业其实是一份\"礼物\"。"},
+      {"opts":["forget","count","avoid","repay"],"ans":3,"rat":"历史是记忆之债，铭记是生者\"偿还\"之道。"}
+    ]
+  },
+  "seven": {
+    "title": "Why Peace Museums Matter",
+    "text": "Cities build war memorials to remember victory; a quieter kind of museum remembers something harder. {1}\n\nPeace museums begin where glory ends. {2} A child's burnt schoolbag speaks louder than any statistics of armies.\n\nThey guard voices that history books compress. {3} One recorded sentence from a survivor outweighs a page of dates.\n\nThey also refuse easy hatred. The best exhibitions show suffering on all sides. {4}\n\nVisit one, and the effect is strangely personal. {5} That discomfort is the museum working — because peace, unlike war, has to be rebuilt in every single generation.",
+    "options": ["Their halls display not medals but consequences.","Visitors leave asking not \"Who should I hate?\" but \"What must I protect?\"","The price of war, and the daily work of preventing it.","You walk in a tourist and walk out strangely quiet, counting the ordinary things you own.","Textbooks give the numbers; these rooms give the names, the letters, the voices.","Peace museums prove that wars never happen again.","Such museums are built mainly to display captured weapons."],
+    "ans": [2,0,4,1,3],
+    "rats": ["逻辑钩：胜利纪念馆 vs \"更难记住的东西\"，该句揭晓——战争的代价与防止它的日常工作。","对照钩：本段讲从荣耀结束处开始，\"陈列的不是奖章而是后果\"对仗点题；下文烧焦书包呼应。","话题词钩：本段讲守护被压缩的声音，\"课本给数字，这些展厅给名字、信件、声音\"展开。","话题词钩：本段讲拒绝廉价仇恨，\"离馆时问的不是恨谁而是守护什么\"是效果句。","话题词钩：本段讲个人化的后效，\"游客进来、安静出去、清点自己拥有的平凡\"具体化；下文 discomfort 指代。"]
+  }
 }

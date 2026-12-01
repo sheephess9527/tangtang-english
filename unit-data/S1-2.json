@@ -49,5 +49,60 @@
     {"q":"Farmers can now control the machines from home with a ___ device.","opts":["efficient","remote","relevant","available"],"ans":1,"source":"AI生成","rat":"remote 取“远程（控制）的”生义（熟义是“遥远的”），a remote device（远程设备）。efficient 高效的；relevant 相关的；available 可获得的，均不符。"},
     {"q":"The doctor noticed something ___ in the patient's test results.","opts":["normal","normally","abnormal","normalize"],"ans":2,"source":"AI生成","rat":"abnormal（反常的）是 normal 的反义派生词，符合“检查结果异常”。normal 正常的（语义相反）；normally 副词；normalize 动词，均不符。"},
     {"q":"The smart home system can ___ all the lights and doors of the house.","opts":["predict","warn","detect","control"],"ans":3,"source":"AI生成","rat":"control（控制）符合“智能系统控制全屋灯光门窗”。predict 预测；warn 警告；detect 查明，均不符。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "Life in 2050",
+    "text": "What will life be like in 2050? Scientists predict that by then, people {1} (live) in smart houses with everything connected. At this time next year, engineers {2} (test) driverless buses in our city. AI doctors are likely {3} (detect) diseases much earlier than humans, and warnings {4} (send) to patients' watches automatically. With technology {5} (develop) so fast, many jobs will disappear, {6} others will be created. Some people worry about security, and their concern is {7} (understand). However, an efficient system with strict rules {8} (design) right now to protect privacy. It is predicted that clean energy, {9} is both cheap and endless, will power our homes. The future belongs to those who prepare for it {10} (innovative).",
+    "blanks": [
+      {"hint":"live","ans":["will be living","will live"],"tag":"将来(进行)时：by then"},
+      {"hint":"test","ans":["will be testing"],"tag":"at this time next year → 将来进行时"},
+      {"hint":"detect","ans":["to detect"],"tag":"be likely to do"},
+      {"hint":"send","ans":["will be sent"],"tag":"将来时被动（被发送）"},
+      {"hint":"develop","ans":["developing"],"tag":"with复合结构（技术主动发展）"},
+      {"hint":"","ans":["while","but","and"],"tag":"连词表对比/并列"},
+      {"hint":"understand","ans":["understandable"],"tag":"表语形容词（可以理解的）"},
+      {"hint":"design","ans":["is being designed"],"tag":"现在进行时被动（right now）"},
+      {"hint":"","ans":["which"],"tag":"非限制性定语从句指物"},
+      {"hint":"innovative","ans":["innovatively"],"tag":"修饰动词用副词"}
+    ]
+  },
+  "reading": {
+    "title": "Will We Live Under the Sea?",
+    "genre": "科普 · 未来展望",
+    "text": "Two thirds of our planet is covered by water, yet humans have built almost nothing beneath it. That may be changing.\n\nOff the coast of Japan, engineers have designed \"Ocean Spiral\", a floating underwater city for 5,000 people. Shaped like a giant ball connected to the seabed by a long tube, the city would get its energy from the temperature difference between deep and shallow water. Food would come from fish farms around the sphere.\n\nSupporters argue that ocean cities could answer two problems at once: rising sea levels and crowded coastal cities. However, the challenges are equally deep. Sunlight disappears quickly underwater, and long stays in closed spaces can harm mental health. The project would also cost an estimated 26 billion dollars — money that critics say could improve life on land for far more people.\n\nWill anyone actually move in? The designers admit their city will not be ready before 2035. Until then, the underwater dream remains exactly that: a dream, but one worth watching.",
+    "qs": [
+      {"q":"Where would Ocean Spiral get its energy?","opts":["From the temperature difference in seawater.","From burning fish waste.","From underwater volcanoes.","From cables connected to Japan."],"ans":0,"skill":"细节题：定位能源句","rat":"\"get its energy from the temperature difference between deep and shallow water\" → A。其余选项均无原文依据。"},
+      {"q":"What two problems could ocean cities help solve?","opts":["Cold weather and food shortage.","Air pollution and unemployment.","Rising seas and crowded coastal cities.","Earthquakes and storms."],"ans":2,"skill":"细节题：冒号后列举","rat":"\"answer two problems at once: rising sea levels and crowded coastal cities\"——冒号后就是列举的两个问题，直接对应 C。"},
+      {"q":"Which is mentioned as a challenge for underwater living?","opts":["Harm to mental health in closed spaces.","Fish attacking the city.","Too much sunlight.","Cheap building costs."],"ans":0,"skill":"细节题：However 后找困难","rat":"\"long stays in closed spaces can harm mental health\" → A。C 与\"阳光很快消失\"相反；D 与 260 亿美元造价相反。困难都藏在 However 之后。"},
+      {"q":"What is the author's attitude towards Ocean Spiral?","opts":["Blindly enthusiastic.","Completely against it.","Totally uninterested.","Interested but cautious."],"ans":3,"skill":"态度题：结尾定调","rat":"末句 \"a dream, but one worth watching\"——既指出它还只是梦想（谨慎），又认为值得关注（兴趣）。文中同时呈现支持与质疑，也是中立偏谨慎的信号。"}
+    ]
+  },
+  "cloze": {
+    "title": "Teaching Grandma the Future",
+    "text": "When Grandma moved in with us, she brought a radio, three photo albums, and a deep {1} of anything with a screen. \"Machines that watch you back,\" she called our phones.\n\nThe problem was, the world had moved {2}. At the hospital, registration was by app; at the market, young sellers looked confused by {3}; even her beloved opera now lived inside a video platform. Twice she walked home in the rain because she couldn't {4} a taxi the new way.\n\nI decided to become her {5}. Our first lesson — making a video call — lasted two hours. Grandma held the phone like a piece of {6} that might explode, and wrote every step in a little notebook: \"Press the green circle. Do not be {7}.\"\n\nProgress was slow, and I often had to fight my {8}. When I sighed at her fifth mistake, she said quietly, \"I taught you to hold chopsticks. You dropped them for a whole {9}.\" I never sighed again — just as she had never given up on {10}.\n\nVictory came on a Tuesday. My phone rang: it was a video call {11} Grandma. Her face filled the screen at a strange angle, mostly ceiling, but her smile was enormous: \"I did it! By {12}!\"\n\nNow she pays, books and video-chats like a pro, and even follows three opera channels. Last week I found a new note in her notebook, and my nose suddenly stung. It read: \"Technology is not for young people. It is for people who are not afraid to be a {13} again.\"\n\nWe worry that the future may leave the old behind. But the future is not a train that {14} for no one; it is a hand that the young can choose to {15} — one green circle at a time.",
+    "qs": [
+      {"opts":["distrust","love","knowledge","memory"],"ans":0,"rat":"\"会反过来盯着你的机器\"——对屏幕的深深\"不信任\"。"},
+      {"opts":["back","slowly","on","nowhere"],"ans":2,"rat":"问题在于世界已经\"向前\"走了。"},
+      {"opts":["cards","cash","apps","coins"],"ans":1,"rat":"年轻摊主看到\"现金\"反而困惑，时代反差。"},
+      {"opts":["drive","catch","call","pay"],"ans":2,"rat":"不会用新方式\"叫\"车，冒雨走回家。"},
+      {"opts":["teacher","doctor","driver","reader"],"ans":0,"rat":"我决定当她的\"老师\"，翻转身份。"},
+      {"opts":["glass","cake","gold","ice"],"ans":0,"rat":"像捧着会爆炸的\"玻璃\"，紧张具象化。"},
+      {"opts":["slow","afraid","late","loud"],"ans":1,"rat":"笔记本上写给自己：\"不要\"害怕\"\"。"},
+      {"opts":["impatience","hunger","fear","laughter"],"ans":0,"rat":"进度慢，我常要压住\"不耐烦\"。"},
+      {"opts":["month","day","meal","year"],"ans":0,"rat":"\"你学筷子掉了一整个\"月\"\"——温柔的反将一军。"},
+      {"opts":["me","us","them","it"],"ans":0,"rat":"正如当年她从未放弃\"我\"。"},
+      {"opts":["for","with","about","from"],"ans":3,"rat":"a call from Grandma：来\"自\"奶奶的视频电话。"},
+      {"opts":["myself","hand","heart","chance"],"ans":0,"rat":"\"我自己\"做到的！（By myself）"},
+      {"opts":["child","winner","beginner","student"],"ans":2,"rat":"科技属于不怕重新当\"新手\"的人，点题句。"},
+      {"opts":["stops","waits","runs","whistles"],"ans":1,"rat":"未来不是一列不\"等\"人的火车。"},
+      {"opts":["wave","shake","hold out","pull back"],"ans":2,"rat":"而是年轻人可以选择\"伸出\"的一只手。"}
+    ]
+  },
+  "seven": {
+    "title": "Skills the Future Cannot Replace",
+    "text": "Machines now write, drive and diagnose. Students naturally ask: what should we learn that will still matter? {1}\n\nLearn to learn — fast. Knowledge expires, but the skill of gaining it never does. {2}\n\nStrengthen what machines lack. {3} These \"soft\" abilities are proving to be the hardest to automate.\n\nGo deep somewhere. A shallow knowledge of everything is exactly what machines already offer. {4}\n\nAbove all, stay a question-asker. {5} In a world where answers are cheap, the person holding the right question owns the compass.",
+    "options": ["Empathy, teamwork and the courage to make judgement calls remain stubbornly human.","The answer is less about subjects and more about abilities.","Your value begins where the search engine's summary ends.","Computers answer brilliantly, but they still wait to be asked.","The best learners today treat every new tool as a two-week challenge, not a threat.","Memorizing more facts is the safest strategy for the future.","Choosing the right university guarantees a lifelong career."],
+    "ans": [1,4,0,2,3],
+    "rats": ["设问钩：学生的问题需要一个总答案——重点不是科目而是能力，统领全文。","话题词钩：本段讲快速学习力，\"把新工具当两周挑战\"是 learner 的画像。","话题词钩：本段讲机器缺什么，共情、协作、判断力正是\"人类顽固保留\"的清单。","逻辑钩：上句说浅知识机器已提供，该句给出对策价值——你的价值从搜索摘要结束处开始。","话题词钩：本段讲保持提问，\"计算机答得好但等着被问\"点明人机分工；下文 compass 呼应。"]
+  }
 }

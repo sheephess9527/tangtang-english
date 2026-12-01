@@ -49,5 +49,60 @@
     {"q":"Repeated lines form a clear ___ that runs through the whole poem.","opts":["format","pattern","minimum","reputation"],"ans":1,"source":"AI生成","rat":"pattern 取“模式/格律”的生义（熟义是“图案”），a clear pattern（清晰的格律）。format 格式（语义近但 pattern 更指贯穿全诗的规律）；minimum 最小；reputation 名誉，均不符。"},
     {"q":"A skilled poet can ___ ordinary words into beautiful lines.","opts":["rhyme","repeat","transform","translate"],"ans":2,"source":"AI生成","rat":"transform 取“彻底改变/使改观”的生义，transform...into（把……变成）。rhyme 押韵；repeat 重复；translate 翻译，均不符。"},
     {"q":"Never before ___ such a moving poem about ordinary people's lives.","opts":["I have read","I read","read I","have I read"],"ans":3,"source":"AI生成","rat":"否定副词 Never before 置于句首，主句部分倒装，故 have I read。I have read、I read 未倒装；read I 完全倒装不符。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "The Magic of Poetry",
+    "text": "Poetry is a special form of language {1} conveys emotions that ordinary words cannot express. The belief {2} poems must rhyme is not always true — modern poetry is quite flexible in format. A good poem uses concrete images: instead of saying \"I am sad\", a poet writes, \"The rain knocks {3} my window all night.\" The {4} (repeat) of key words creates a rhythmic effect, which makes poems easy {5} (remember). By no means {6} poetry only for poets; everyone can enjoy it. Last week our class tried {7} (translate) an English poem into Chinese, and we found that a minimum of words can carry a maximum of {8} (emotional). The news {9} our translation won a school prize delighted everyone. Poetry, {10} (honest) speaking, has opened a new window for us.",
+    "blanks": [
+      {"hint":"","ans":["that","which"],"tag":"定语从句指物作主语"},
+      {"hint":"","ans":["that"],"tag":"同位语从句解释 belief（不能用which）"},
+      {"hint":"","ans":["on","at"],"tag":"knock on/at 固定搭配"},
+      {"hint":"repeat","ans":["repetition"],"tag":"冠词后填名词"},
+      {"hint":"remember","ans":["to remember"],"tag":"easy to do 固定结构"},
+      {"hint":"","ans":["is"],"tag":"by no means 句首 → 倒装"},
+      {"hint":"translate","ans":["translating","to translate"],"tag":"try doing尝试/try to do设法"},
+      {"hint":"emotional","ans":["emotion","emotions"],"tag":"of 后填名词"},
+      {"hint":"","ans":["that"],"tag":"同位语从句解释 news"},
+      {"hint":"honest","ans":["honestly"],"tag":"honestly speaking 插入语"}
+    ]
+  },
+  "reading": {
+    "title": "Seventeen Syllables of Silence",
+    "genre": "说明文 · 诗歌",
+    "text": "An old pond—\na frog jumps in:\nthe sound of water.\n\nThis tiny poem by Matsuo Basho is perhaps the most famous haiku ever written. Born in Japan in the 17th century, haiku is among the shortest poetic forms on Earth: traditionally just seventeen syllables, arranged in three lines of five, seven and five.\n\nYet smallness is exactly its power. A haiku does not explain feelings; it presents one sharp image — a frog, a pond, a splash — and trusts the reader to feel the rest. Classic haiku also contains a season word: cherry blossoms suggest spring, snow points to winter. In Basho's poem, the frog itself signals spring, when frogs return to the water.\n\nNotice what surrounds the splash: silence. The old pond is quiet before the jump and quiet after it. That single drop of sound makes the stillness deeper — a trick poets call \"hearing the silence\".\n\nToday, haiku has jumped its own pond. Poets from Brazil to Finland write haiku in their languages, proving that seventeen syllables need no passport.",
+    "qs": [
+      {"q":"What is the traditional form of a haiku?","opts":["Seventeen lines of five words.","Three lines of 5, 7 and 5 syllables.","Seven lines of three syllables.","One line of seventeen words."],"ans":1,"skill":"数字题：结构对应","rat":"\"seventeen syllables, arranged in three lines of five, seven and five\" → B。数字打乱重组是干扰项惯用手法，对应回原文。"},
+      {"q":"How does a haiku express feelings?","opts":["By presenting one sharp image.","By explaining them in detail.","By asking the reader questions.","By repeating the same word."],"ans":0,"skill":"细节题：not...but 结构","rat":"\"does not explain feelings; it presents one sharp image... and trusts the reader to feel the rest\" → A。B 恰是被否定的一半。"},
+      {"q":"What does the frog tell readers in Basho's poem?","opts":["The pond is dangerous.","The season is spring.","The water is deep.","The poet is lonely."],"ans":1,"skill":"细节题：例证回指","rat":"\"the frog itself signals spring, when frogs return to the water\" → B。季语（season word）是俳句的规则，青蛙=春天。"},
+      {"q":"What does \"hearing the silence\" mean in the poem?","opts":["Frogs make no sound in water.","The splash makes the quiet feel deeper.","Readers should read the poem silently.","Old ponds are always noisy."],"ans":1,"skill":"修辞理解题：上文找解释","rat":"\"That single drop of sound makes the stillness deeper\"——一声水响反而衬托出更深的寂静，这就是\"听见寂静\"。以声衬静，中文诗也有同款（蝉噪林逾静）。"}
+    ]
+  },
+  "cloze": {
+    "title": "The Poem in My Pocket",
+    "text": "I used to think poetry was a museum piece — beautiful, {1}, and completely useless. Then came the poetry-recital week, when every student had to {2} one poem and read it to the class.\n\nI chose the shortest one I could find, a four-line poem about a snowy evening, purely to {3} effort. But short did not mean easy. To read it well, I had to understand it; to understand it, I had to slow {4}. Why \"the woods are lovely, dark and deep\"? Why does the traveller stop, and why must he {5} on?\n\nThe night before the recital, something odd happened. Reading the poem for perhaps the fortieth time, I suddenly saw not words but a {6}: falling snow, a tired man, a quiet wish to rest, and the pull of promises still {7}. My chest felt tight in a way no textbook had ever managed. So this, I thought, is what poetry {8} — the largest feelings folded into the smallest space.\n\nMy recital went well, but that was no longer the {9}. I began copying poems into the back of my notebook: two lines for tired days, four lines for {10} ones. Before the maths final, I read Frost's \"miles to go before I sleep\" and, strangely, my {11} steadied.\n\nMs Lin says poetry is language {12} — everything unnecessary boiled away, only the essence left. I would put it more simply: a poem is a {13} you can carry in your pocket. Life will be long, with many snowy {14}. I plan to walk them the poet's way: stopping to look, then moving on — but never {15} to look.",
+    "qs": [
+      {"opts":["cheap","modern","simple","distant"],"ans":3,"rat":"博物馆展品式的看法：美丽、\"遥远\"、无用。"},
+      {"opts":["memorize","write","copy","buy"],"ans":0,"rat":"朗诵周任务：每人\"背诵\"一首诗。"},
+      {"opts":["make","save","show","praise"],"ans":1,"rat":"选最短的纯粹为了\"省\"事。"},
+      {"opts":["up","down","off","away"],"ans":1,"rat":"要读懂就必须\"慢\"下来（slow down）。"},
+      {"opts":["sleep","move","hold","look"],"ans":1,"rat":"旅人为何驻足、又为何必须\"继续前行\"。"},
+      {"opts":["word","scene","test","snow"],"ans":1,"rat":"第四十遍时看见的不是字而是一幅\"画面\"。"},
+      {"opts":["broken","unkept","sweet","small"],"ans":1,"rat":"尚未兑现的承诺的牵引（promises to keep）。"},
+      {"opts":["costs","does","hides","says"],"ans":1,"rat":"这就是诗的\"作用\"：最大的情感折进最小的空间。"},
+      {"opts":["task","prize","end","point"],"ans":3,"rat":"朗诵顺利已不再是\"重点\"。"},
+      {"opts":["darker","shorter","lucky","snowy"],"ans":0,"rat":"与 tired days 递进：更\"晦暗\"的日子读四行。"},
+      {"opts":["hands","breath","score","pen"],"ans":1,"rat":"数学考前读弗罗斯特，\"呼吸\"竟平稳下来。"},
+      {"opts":["forgotten","concentrated","translated","decorated"],"ans":1,"rat":"诗是\"浓缩\"的语言：煮去多余只剩精华。"},
+      {"opts":["song","coin","map","friend"],"ans":3,"rat":"诗是可以装进口袋的一位\"朋友\"，呼应标题。"},
+      {"opts":["mornings","roads","exams","evenings"],"ans":3,"rat":"呼应雪\"夜\"意象：人生many snowy evenings。"},
+      {"opts":["forgetting","stopping","starting","daring"],"ans":0,"rat":"停下来看，再前行——但永不\"忘记\"看。"}
+    ]
+  },
+  "seven": {
+    "title": "Reading a Poem Without Fear",
+    "text": "Many students open a poem the way they open a maths problem: hunting for the single hidden answer. {1}\n\nRead it aloud first. {2} Rhythm and sound carry half a poem's meaning, and the ear catches what the eye skips.\n\nLet images arrive before ideas. {3} See them first; theories can wait.\n\nCircle the turn. Nearly every poem changes direction somewhere — a \"but\", a shift of scene. {4}\n\nFinally, connect it to one moment of your own life. {5} The day a line follows you home from school, the poem has done its work.",
+    "options": ["A poem about falling snow needs you to watch the snow, not decode it.","Poems are not locks; they are rooms you are invited to walk around in.","Find that hinge, and the poem's heart is usually hiding right beside it.","Poetry printed silent on the page was almost always born as sound.","Great poems are less about the poet's life than about yours.","Every word in a poem has exactly one correct interpretation.","Memorizing rhyme schemes matters more than feeling anything."],
+    "ans": [1,3,0,2,4],
+    "rats": ["比喻钩：像解数学题找唯一答案的读法之后，该句纠正——诗不是锁，是请你漫步的房间。","话题词钩：本段讲先朗读，\"纸上无声的诗几乎都生为声音\"给理由；下文韵律承半义呼应。","话题词钩：本段讲先意象后观点，\"写落雪的诗要你看雪而非破译雪\"是例证。","话题词钩：本段讲圈出转折，\"找到那个铰链，诗心就藏在旁边\"承接 but/换景。","话题词钩：本段讲连接自己的生活，\"好诗与其说关于诗人不如说关于你\"点题；下文\"诗句跟你回家\"呼应。"]
+  }
 }

@@ -49,5 +49,60 @@
     {"q":"The teacher ___ out several mistakes in my English composition.","opts":["sought","pointed","escaped","claimed"],"ans":1,"source":"AI生成","rat":"point out（指出）是固定搭配，符合“指出作文中的错误”。seek 寻找；escape 逃避；claim 宣称，均不与 out 构成此意。"},
     {"q":"Many ___ came to this country a century ago to start a new life.","opts":["minorities","fortunes","immigrants","series"],"ans":2,"source":"AI生成","rat":"immigrant（移民，人）派生自 immigrate，符合“一个世纪前来到这个国家”。minorities 少数群体（语义近但 immigrants 更准确指“移民”）；fortunes 财富；series 系列，均不如 immigrants 贴切。"},
     {"q":"Living in a ___ city, she has made friends from all over the world.","opts":["minority","historical","fortunate","diverse"],"ans":3,"source":"AI生成","rat":"a diverse city（多元化的城市）符合“结交世界各地的朋友”。minority 少数；historical 历史的；fortunate 幸运的，均不符。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "A City of Many Cultures",
+    "text": "San Francisco is a city {1} diverse cultures live in harmony. When {2} (visit) Chinatown last year, I was amazed by its lively atmosphere. The district, {3} history goes back to the 1850s, is home to thousands of Chinese Americans. Many of them admit {4} (miss) their hometown, but they have also earned respect through hard work. If {5} (give) a chance, I would love to stay longer. A local guide told us that early immigrants sought gold here, and a small {6} (minor) of them made a fortune. Their descendants keep the traditions {7} (alive) today. What impressed me most was a museum {8} (build) to record this history. Though {9} (tire), I felt the trip was worthwhile — the city taught me {10} diversity means.",
+    "blanks": [
+      {"hint":"","ans":["where"],"tag":"where 引导定语从句（在城市里）"},
+      {"hint":"visit","ans":["visiting"],"tag":"状从省略：When (I was) visiting"},
+      {"hint":"","ans":["whose"],"tag":"定语从句表所属（街区的历史）"},
+      {"hint":"miss","ans":["missing"],"tag":"admit + doing"},
+      {"hint":"give","ans":["given"],"tag":"状从省略：If (I were) given（被给予）"},
+      {"hint":"minor","ans":["minority"],"tag":"冠词+形容词后填名词"},
+      {"hint":"alive","ans":["alive"],"tag":"keep + 宾语 + 形容词","noChange":true},
+      {"hint":"build","ans":["built"],"tag":"过去分词作后置定语"},
+      {"hint":"tire","ans":["tired"],"tag":"状从省略：Though (I was) tired"},
+      {"hint":"","ans":["what"],"tag":"宾语从句缺宾语用 what"}
+    ]
+  },
+  "reading": {
+    "title": "One City, A Hundred Kitchens",
+    "genre": "说明文 · 多元文化",
+    "text": "Walk down Gerrard Street in Toronto and your nose will travel faster than your feet: Indian spices from one door, Chinese roast duck from the next, and Italian coffee across the road.\n\nToronto is one of the most diverse cities on Earth — more than half of its residents were born outside Canada. Food is where this mixture shows first. \"My grandmother's recipes are my homeland,\" says Amira, who runs a small Syrian restaurant. \"When customers enjoy them, I feel my culture is respected.\"\n\nFor local student Jake, the food streets are a classroom. \"I learned more about India from eating with my neighbours than from any textbook,\" he laughs.\n\nOf course, living together is not always easy. Cultures sometimes misunderstand each other. But as city officer Maria Santos puts it, \"Nobody argues at a shared dinner table. Food is the shortest bridge between strangers.\"",
+    "qs": [
+      {"q":"What shows Toronto's diversity first, according to the text?","opts":["Its schools.","Its food.","Its weather.","Its buildings."],"ans":1,"skill":"细节题：核心句定位","rat":"\"Food is where this mixture shows first\" → B。首段的气味描写也在铺垫\"食物\"这个主线。"},
+      {"q":"How does Amira feel when customers enjoy her dishes?","opts":["Her culture is being respected.","Her cooking needs improvement.","She misses her grandmother less.","She wants to return to Syria."],"ans":0,"skill":"观点题：According to X 只看 X","rat":"Amira 的原话：\"I feel my culture is respected\"。多人观点的文章，问谁就定位谁的引语，绝不混用别人的话。"},
+      {"q":"What does Jake mean by calling the food streets \"a classroom\"?","opts":["He attends cooking classes there.","His school is on Gerrard Street.","Textbooks are sold in restaurants.","Eating with neighbours taught him about other cultures."],"ans":3,"skill":"句意理解题：比喻看下文","rat":"他接着解释：\"I learned more about India from eating with my neighbours than from any textbook\"——街道像课堂是因为能学到文化。A、B 按字面理解比喻，典型错误。"},
+      {"q":"What is Maria Santos's point about food?","opts":["It ends all arguments in the city.","It connects people from different cultures.","It is cheaper than building bridges.","It causes misunderstandings."],"ans":1,"skill":"句意理解题：比喻→本义","rat":"\"Food is the shortest bridge between strangers\"——桥=连接，即食物拉近陌生人/不同文化。A 走极端（end all）；C 按字面理解 bridge。"}
+    ]
+  },
+  "cloze": {
+    "title": "The New Girl From the Mountains",
+    "text": "When Ayi first walked into our classroom, whispers followed her. She came from a small mountain village, wore clothes that were clean but {1}, and spoke Mandarin with a heavy accent. At lunch, she always sat {2}.\n\nOur teacher paired her with me for the geography project, and I secretly {3}. But my attitude began to change the day we studied maps of mountain areas. Ayi's finger flew across the page: \"This line means a cliff. My father and I {4} one like this every autumn to collect herbs.\" She spoke of mountains the way I spoke of subway {5} — as everyday life.\n\nOur project was about mountain rescue routes. While I searched online, Ayi drew from {6}: which slopes held loose rocks, why streams matter more than paths, how to read weather from clouds. Our teacher's eyes {7} as she presented. We got the highest grade, and classmates began asking her {8} at lunch.\n\nAyi changed too. She joined the recital contest, standing straight despite her {9}. \"Laugh if you want,\" she said calmly beforehand, \"my accent carries my hometown, and I'm not {10} of it.\" Nobody laughed. When she finished, the applause lasted longer than for {11} else.\n\nLooking back, I feel {12} of those first whispers. We had treated \"different\" as \"less\", when actually different simply means carrying a {13} we haven't read. Now Ayi teaches us mountain songs on the bus to school, and our class map on the wall has a new red dot — her {14}, which we all hope to {15} together next summer.",
+    "qs": [
+      {"opts":["modern","bright","expensive","faded"],"ans":3,"rat":"干净但\"洗得发白\"，山村孩子的形象。"},
+      {"opts":["alone","first","nearby","upright"],"ans":0,"rat":"午餐总是\"独自\"坐，融入前的孤立。"},
+      {"opts":["agreed","cheered","promised","complained"],"ans":3,"rat":"被分到一组，我私下\"抱怨\"，为后文态度转变作铺垫。"},
+      {"opts":["avoid","draw","watch","climb"],"ans":3,"rat":"每年秋天和父亲\"爬\"这样的悬崖采药。"},
+      {"opts":["maps","tickets","lines","doors"],"ans":2,"rat":"她说山如我说地铁\"线路\"——都是日常。"},
+      {"opts":["books","internet","class","memory"],"ans":3,"rat":"我查网络，她凭\"记忆\"画图，对比结构。"},
+      {"opts":["closed","watered","widened","rolled"],"ans":2,"rat":"老师听她展示时眼睛\"睁大\"，惊叹。"},
+      {"opts":["questions","favours","money","notes"],"ans":0,"rat":"同学们午餐时开始\"提问\"围着她，孤立结束。"},
+      {"opts":["height","accent","clothes","fear"],"ans":1,"rat":"尽管有\"口音\"仍挺直站上朗诵台，呼应开头。"},
+      {"opts":["proud","ashamed","aware","tired"],"ans":1,"rat":"口音承载家乡，我不\"羞愧\"。"},
+      {"opts":["anyone","nobody","someone","everyone"],"ans":0,"rat":"掌声比给\"任何\"人的都长：longer than for anyone else。"},
+      {"opts":["proud","afraid","ashamed","sure"],"ans":2,"rat":"回望最初的窃窃私语，我感到\"羞愧\"。"},
+      {"opts":["bag","story","map","song"],"ans":1,"rat":"\"不同\"只是带着一个我们没读过的\"故事\"。"},
+      {"opts":["school","name","village","mountain"],"ans":2,"rat":"墙上地图新增红点——她的\"村庄\"。"},
+      {"opts":["leave","mark","visit","remember"],"ans":2,"rat":"相约明年夏天一起去\"探访\"，温暖收尾。"}
+    ]
+  },
+  "seven": {
+    "title": "Making Friends Across Cultures",
+    "text": "A new classmate from another country can feel like a puzzle. {1} A few habits turn that distance into discovery.\n\nStart with curiosity, not assumptions. {2} Questions asked with a smile are welcome almost everywhere.\n\nShare, don't just study. Friendship is not fieldwork. {3}\n\nExpect awkward moments — and laugh at them together. {4} Treated lightly, they become the funny stories you retell for years.\n\nGive the friendship time. Deep trust crosses cultures more slowly than jokes do. {5} One day you will notice the \"foreign\" friend has simply become — a friend.",
+    "options": ["Invite them into your world too: your snacks, your slang, your favourite corner of the city.","You will misread signals; they will misuse words.","Instead of guessing what their culture \"must\" be like, ask them about real life at home.","Keep showing up through festivals, exams and ordinary Tuesdays.","Different languages, different habits — where do you even begin?","Avoid asking foreign classmates any questions at all.","True friendship is only possible within one's own culture."],
+    "ans": [4,2,0,1,3],
+    "rats": ["设问钩：puzzle 之后该句用疑问具体化困惑——语言习惯都不同，从哪开始？下文\"几个习惯\"作答。","话题词钩：本段讲好奇而非预设，该句对照——别猜\"必定如何\"，直接问真实生活。","逻辑钩：上句说友谊不是田野调查（只观察），该句给出对策——把对方请进你的世界。","话题词钩：本段讲尴尬时刻，该句具体化——你会错读信号、他会用错词；下文\"变成笑谈\"呼应。","话题词钩：本段讲给时间，\"节日、考试、平常的周二都在场\"是时间的具体化。"]
+  }
 }

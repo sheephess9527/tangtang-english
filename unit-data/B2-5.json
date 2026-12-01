@@ -49,5 +49,60 @@
     {"q":"She sang with great ___ and won the love of the whole audience.","opts":["confident","confidence","confidently","confide"],"ans":1,"source":"AI生成","rat":"confidence（名词：信心）派生自 confident，with great confidence（满怀自信）。confident 形容词；confidently 副词；confide 动词，均不作名词。"},
     {"q":"The festival offers a wide ___ of music styles for everyone to enjoy.","opts":["various","vary","variety","variously"],"ans":2,"source":"AI生成","rat":"variety（名词：多样化）派生自 various，a wide variety of（各种各样的）。various 形容词；vary 动词；variously 副词，均不作名词。"},
     {"q":"___ with the result, the young pianist smiled and bowed to the crowd.","opts":["Satisfy","Satisfying","To satisfy","Satisfied"],"ans":3,"source":"AI生成","rat":"be satisfied with（对……满意）为被动，逻辑主语 pianist 用过去分词 Satisfied 作状语。Satisfying 表“令人满意”；Satisfy、To satisfy 形式错误。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "The Power of Music",
+    "text": "{1} (move) by the beautiful melody, the audience stood up and applauded. This was young pianist Lin Yao's first {2} (perform) on the big stage. Born in an ordinary family, Lin showed extraordinary {3} (talented) at the age of five. It suddenly occurred to her father {4} the girl deserved a chance. To everyone's {5} (relieve), years of hard training finally paid off. {6} (compare) with other players, Lin has more previous experience of failure, {7} makes her calmer in competitions. When asked about her secret, she smiled: \"Practice, and never react {8} (nervous) to mistakes.\" Her original works {9} (perform) by many musicians since last year. Music, she believes, is a language {10} everyone can understand.",
+    "blanks": [
+      {"hint":"move","ans":["moved"],"tag":"句首-ed作状语（观众被感动）"},
+      {"hint":"perform","ans":["performance"],"tag":"序数词后填名词"},
+      {"hint":"talented","ans":["talent"],"tag":"形容词后填名词"},
+      {"hint":"","ans":["that"],"tag":"It occurred to sb that 固定句型"},
+      {"hint":"relieve","ans":["relief"],"tag":"to one's + 情感名词"},
+      {"hint":"compare","ans":["compared"],"tag":"Compared with 句首作状语"},
+      {"hint":"","ans":["which"],"tag":"非限制性定语从句指代整件事"},
+      {"hint":"nervous","ans":["nervously"],"tag":"修饰动词用副词"},
+      {"hint":"perform","ans":["have been performed"],"tag":"since → 完成时被动"},
+      {"hint":"","ans":["that","which"],"tag":"定语从句作宾语（understand的宾语）"}
+    ]
+  },
+  "reading": {
+    "title": "The Landfill Orchestra",
+    "genre": "记叙文 · 音乐励志",
+    "text": "Cateura, a small town in Paraguay, was built on a landfill. Many families there make a living by selling things they find in the rubbish. Musical instruments were a distant dream — a violin costs more than a house in Cateura.\n\nThen Favio Chávez, a local worker who loved music, had a bold idea. With the help of a clever carpenter, he began turning rubbish into instruments: violins from oil cans, guitars from old boxes, flutes from water pipes. In 2012, the \"Recycled Orchestra\" was born.\n\nAt first, some people laughed at the children and their strange instruments. But when the orchestra played its first concert abroad, the laughter turned into tears and applause. The children have now performed in over thirty countries.\n\n\"The world sends us rubbish,\" Chávez likes to say, \"and we send back music.\" For the children of Cateura, that sentence is more than a slogan — it is their future.",
+    "qs": [
+      {"q":"Why were instruments a \"distant dream\" in Cateura?","opts":["People could not afford them.","Music was not allowed there.","No one wanted to learn music.","The town had no teachers."],"ans":0,"skill":"推断题：紧跟的解释句","rat":"破折号后解释：\"a violin costs more than a house\"——买不起。A 是这句话的合理推断。B、C、D 都无原文依据。"},
+      {"q":"What were the violins made from?","opts":["Oil cans.","Water pipes.","Old boxes.","House doors."],"ans":0,"skill":"细节题：一一对应","rat":"\"violins from oil cans, guitars from old boxes, flutes from water pipes\"——小提琴对油桶。选项把三组搭配打乱考验定位，逐一对应即可。"},
+      {"q":"How did people's attitude towards the orchestra change?","opts":["From crying to laughing.","From loving to hating.","From laughing to being moved.","It never changed."],"ans":2,"skill":"心理变化题：转折前后各一半","rat":"转折词 But 前是 \"laughed at\"，后是 \"the laughter turned into tears and applause\"——从嘲笑到感动。心理变化题就找转折点两侧的情绪词。"},
+      {"q":"What does Chávez's saying mainly express?","opts":["Rubbish is worth a lot of money.","The town needs more rubbish.","Music is easier to make than money.","They turn what they are given into something beautiful."],"ans":3,"skill":"句意理解题：结合全文主题","rat":"\"世界送来垃圾，我们送回音乐\"——把被给予的废弃之物变成美好，正是全文故事的浓缩。A、C 按字面理解；B 荒谬。"}
+    ]
+  },
+  "cloze": {
+    "title": "The Empty Seat in the Band",
+    "text": "Our school band had practised for months for the city youth concert. As the lead violinist, Lin Xiao was the {1} of our performance — until she broke her arm two weeks before the big day.\n\nThe news left the whole band in {2}. Nobody said it aloud, but we all thought the same thing: without her, we should probably {3}. Then Mr Chen, our conductor, tapped his stand. \"The concert will go on,\" he said. \"Music is not about one player. It is about what we build {4}.\"\n\nWe rearranged every piece. The flutes took over the main {5}; the drums softened to support them. I moved from the second row to the first, my hands {6} at the thought of it. Lin Xiao, arm in plaster, came to every practice and coached us with her {7} — \"lighter here\", \"slower there\" — like a general who could no longer hold a sword but still knew the whole {8}.\n\nOn the night of the concert, the hall was {9}. Before we began, Mr Chen turned to the audience: \"Tonight's first chair belongs to a player who cannot play. This performance is {10} to her.\" A single spotlight fell on the empty seat, where her violin lay {11}.\n\nWe played as one breath, one heartbeat. When the last note faded, the audience rose to their {12}. Lin Xiao was crying and laughing at the same time. That night we didn't win the first prize; we won something {13} — the knowledge that a team is strongest not when everyone {14}, but when everyone gives what they can, even from an {15} seat.",
+    "qs": [
+      {"opts":["problem","prize","heart","guest"],"ans":2,"rat":"首席小提琴是整场演出的\"核心\"。"},
+      {"opts":["laughter","action","silence","order"],"ans":2,"rat":"噩耗让全队陷入\"沉默\"。"},
+      {"opts":["win","quit","start","sing"],"ans":1,"rat":"没人说出口的共同念头：也许该\"退出\"。"},
+      {"opts":["alone","together","quickly","first"],"ans":1,"rat":"音乐不是一个人的事，而是大家\"一起\"构建的。"},
+      {"opts":["seat","cost","melody","rule"],"ans":2,"rat":"长笛接过主\"旋律\"，鼓声放轻来衬托。"},
+      {"opts":["clapping","waving","resting","trembling"],"ans":3,"rat":"想到要坐第一排，双手\"发抖\"。"},
+      {"opts":["voice","arm","violin","smile"],"ans":0,"rat":"手臂打了石膏，只能用\"声音\"指导大家。"},
+      {"opts":["hall","battle","song","team"],"ans":1,"rat":"比喻：握不了剑却仍通晓整场\"战役\"的将军。"},
+      {"opts":["empty","dark","cold","full"],"ans":3,"rat":"音乐会当晚座无虚席（full）。"},
+      {"opts":["compared","sold","dedicated","moved"],"ans":2,"rat":"be dedicated to her：这场演出\"献给\"她。"},
+      {"opts":["broken","hidden","silent","shining"],"ans":2,"rat":"聚光灯下空椅上小提琴\"静静\"躺着，画面感。"},
+      {"opts":["knees","seats","feet","hands"],"ans":2,"rat":"rise to their feet 起立致敬。"},
+      {"opts":["smaller","greater","cheaper","newer"],"ans":1,"rat":"没拿一等奖，却赢得\"更大\"的东西。"},
+      {"opts":["agrees","pays","shines","rests"],"ans":2,"rat":"团队最强不在人人\"闪耀\"时。"},
+      {"opts":["expensive","open","extra","empty"],"ans":3,"rat":"哪怕坐在\"空\"椅上也能贡献力量，呼应标题。"}
+    ]
+  },
+  "seven": {
+    "title": "What Music Does to Us",
+    "text": "Long before writing existed, every human tribe already had songs. {1} Modern science is now explaining what our ancestors simply felt.\n\nMusic moves the body without permission. {2} That is why gyms rarely train in silence.\n\nIt also carries feelings words cannot hold. {3} Three minutes of the right song can say what a whole letter fails to.\n\nMusic glues people together, too. Singing in a group releases trust chemicals in the brain. {4}\n\nBest of all, music is medicine with no side effects. {5} Next time stress rises, remember: the cheapest therapy in the world is already in your pocket.",
+    "options": ["A steady beat makes hearts sync and feet tap before we even notice.","Hospitals now use it to lower pain and calm patients before operations.","That may be why armies march to drums and fans sing as one crowd.","This is hardly an accident: music seems wired into human nature.","When words end, as one composer put it, music begins.","Only trained musicians can truly enjoy music.","Loud music is always harmful and should be banned."],
+    "ans": [3,0,4,2,1],
+    "rats": ["逻辑钩：所有部落都有歌的事实后，该句下判断——音乐写进人性；下文\"科学正在解释\"承接。","话题词钩：本段讲音乐驱动身体，该句具体化——心跳同步、脚打拍子；下文健身房呼应。","引用钩：本段讲音乐承载言语外的情感，作曲家名言\"言语尽处音乐始\"点题。","代词钩：上句说合唱释放信任激素，That 承接并举例——军队随鼓行军、球迷齐唱。","话题词钩：本段讲音乐是无副作用的药，医院用它镇痛安神是证据；下文 therapy 呼应。"]
+  }
 }

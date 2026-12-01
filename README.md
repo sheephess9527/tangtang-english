@@ -59,6 +59,7 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 | `manifest.json` | PWA 清单（名称、图标、`display: standalone`、主题色 `#6366f1`）。 |
 | `apple-touch-icon.png` (180²) | iOS 主屏幕图标。 |
 | `icon-192.png` / `icon-512.png` | PWA / Android 图标（`purpose: any maskable`）。 |
+| `favicon.ico` (16² / 32² / 48²) | 浏览器标签页图标，首页显式引用。 |
 | `sw.js` | **Service Worker**：安装时先预缓存页面、图标及本地 JS/CSS，再分批预缓存单元 JSON；后续在线导航成功时在后台只补下载缺失的单元。单元数据缓存优先，未命中时联网并回填。其他本站资源网络优先，失败回退缓存；导航约 3 秒后也可回退到该网址的缓存或首页缓存，无缓存则继续等网络。跨域请求（有道音频、统计信标脚本）一律直通不缓存；运行时缓存键去掉查询串，只存成功响应，预缓存和单元 JSON 以外最多 30 条，超出删最早写入的；HTML 预缓存保留 `cache: 'reload'` 和 `Accept: text/html`。 |
 | `_headers` | Cloudflare 静态资源安全响应头：脚本和连接默认仅允许本站，另外只放行 Cloudflare Web Analytics（`script-src https://static.cloudflareinsights.com`、`connect-src https://cloudflareinsights.com`）；保留必要内联脚本/样式及有道音频，不允许动态代码求值。 |
 | `wrangler.jsonc` | Cloudflare 部署配置（`name: tangtang-english`，静态资源目录 `.`）。 |
@@ -189,6 +190,7 @@ npm run test:sw
 主屏幕图标用 **Python + Pillow** 程序化生成（高分辨率超采样后缩放）：深靛蓝→紫罗兰→暖玫红对角渐变 + 左上光源 + 暗角 + 顶部高光 + 立体圆角字母"T" + 投影 + 右上四角星 + 双层细圆环。全幅满版无透明（iOS 自己做圆角遮罩）。
 - 生成方式：`pip install Pillow`，渲染 master 2048px，导出 180/192/512。
 - 改图标后**文件名保持不变**（`apple-touch-icon.png`/`icon-192.png`/`icon-512.png`），这样 `index.html` 和 `manifest.json` 的引用不用动。
+- 更新 `icon-512.png` 后，用 Pillow 从它重新导出 16/32/48 像素的 `favicon.ico`（`bitmap_format="bmp"`），保留路径 `/favicon.ico`。
 - ⚠️ iOS 对已添加到主屏的图标缓存极强：用户需**删除旧图标→重新"添加到主屏幕"**才能看到新图标。
 
 ---
@@ -267,6 +269,8 @@ npm run test:sw
 > 开发者寄语："找准单词记忆、短语掌握、句型掌握、阅读找答案的诀窍，反复利用好网站，就能快速提分。" 请带着"帮一个真实的高一学生提分"的目标来做每一处改动。
 
 ## 15. 更新日志
+
+- **2026-11-30 · 浏览器标签页图标**：从现有站点图标生成 `/favicon.ico`，避免浏览器请求该路径时收到 404；首页显式引用，Service Worker 将其加入预缓存，冒烟测试检查 HTTP 200、图标 MIME 类型与 ICO 文件签名。
 
 - **2026-11-30 · Service Worker 缓存上限与清理死代码**：此前 `sw.js` 按完整网址（含查询串）缓存每个同源响应，`?utm=…`、`?v=…` 会把同一文件存成无数份，404 等失败响应也会写入，缓存无上限；另有一段跨域"缓存优先"分支，在 CDN 移除后已不会命中（站点运行时的跨域请求只有已直通的有道音频和统计信标）。现在：跨域请求统一直通；缓存键为 `origin + pathname`；只缓存 `ok` 响应；预缓存清单和单元 JSON 以外的运行时条目上限 `RUNTIME_MAX_ENTRIES = 30`，超出删最早写入的；缓存版本升到 `tt-cache-v6-capped`，激活时删除旧缓存。`/robots.txt` 直通、HTML 预缓存的 `Accept: text/html`、导航约 3 秒回退不变。验证：`npm run build`、`npm run test:smoke`、新增 `npm run test:sw`（45 个不同同源资源后只剩最新 30 条、20 次 `/app.js?v=N` 只留一条无查询串键、预缓存保留；旧版 `sw.js` 下该测试失败）。
 

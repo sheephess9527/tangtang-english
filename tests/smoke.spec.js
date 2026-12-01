@@ -26,6 +26,13 @@ test.afterAll(async () => {
 
 test.afterEach(() => unavailable.clear());
 
+test('favicon is served as an ICO image', async ({ request }) => {
+  const response = await request.get(origin + '/favicon.ico');
+  expect(response.status()).toBe(200);
+  expect(response.headers()['content-type']).toMatch(/^image\/(x-icon|vnd\.microsoft\.icon)(?:;|$)/);
+  expect((await response.body()).subarray(0, 4)).toEqual(Buffer.from([0, 0, 1, 0]));
+});
+
 test('homepage login opens Today’s Tasks without console or CSP errors', async ({ page, context }) => {
   const errors = [];
   page.on('console', (message) => {

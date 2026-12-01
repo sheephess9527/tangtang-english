@@ -2,7 +2,7 @@
   "name": "tangtang-english",
   "private": true,
   "scripts": {
-    "build": "esbuild src/main.js --bundle --minify --define:process.env.NODE_ENV=\\\"production\\\" --target=safari14.1 --outfile=app.js && tailwindcss -i src/tailwind.css -o tailwind.css --minify",
+    "build": "node src/build.js",
     "test:smoke": "playwright test tests/smoke.spec.js --workers=1",
     "test:sw": "playwright test tests/sw-cache.spec.js --workers=1"
   },

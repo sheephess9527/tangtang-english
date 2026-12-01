@@ -22,8 +22,12 @@ jobs:
         run: npm ci && npm run build
       - name: Verify committed build artifacts
         run: |
-          git ls-files --error-unmatch app.js tailwind.css
-          git diff --exit-code HEAD -- app.js tailwind.css
+          git ls-files --error-unmatch index.html sw.js hashed-assets/*.js hashed-assets/*.css
+          changes="$(git status --porcelain --untracked-files=all -- index.html sw.js hashed-assets app.js tailwind.css)"
+          if [ -n "$changes" ]; then
+            printf 'Run npm run build and commit the resulting artifact changes:\n%s\n' "$changes"
+            exit 1
+          fi
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
       - name: Run smoke test

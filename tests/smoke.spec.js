@@ -1,3 +1,4 @@
+const { createHash } = require('node:crypto');
 const { once } = require('node:events');
 const { test, expect } = require('@playwright/test');
 const { createSiteServer } = require('./site-server');
@@ -25,6 +26,28 @@ test.afterAll(async () => {
 });
 
 test.afterEach(() => unavailable.clear());
+
+test('hashed bundles are immutable while the page and worker revalidate', async ({ request }) => {
+  const shell = await request.get(origin + '/');
+  for (const response of [shell, await request.get(origin + '/index.html'), await request.get(origin + '/sw.js')]) {
+    expect(response.status()).toBe(200);
+    expect(response.headers()['cache-control']).toBe('no-cache');
+  }
+  const html = await shell.text();
+  for (const [pattern, type] of [
+    [/src="(\/hashed-assets\/app\.([a-f0-9]{16})\.js)"/, 'text/javascript'],
+    [/href="(\/hashed-assets\/tailwind\.([a-f0-9]{16})\.css)"/, 'text/css'],
+  ]) {
+    const match = html.match(pattern);
+    expect(match).not.toBeNull();
+    const [, path, digest] = match;
+    const response = await request.get(origin + path);
+    expect(response.status()).toBe(200);
+    expect(response.headers()['content-type']).toBe(type);
+    expect(response.headers()['cache-control']).toBe('public, max-age=31536000, immutable');
+    expect(createHash('sha256').update(await response.body()).digest('hex')).toMatch(new RegExp('^' + digest));
+  }
+});
 
 test('PWA manifest declares a stable identity and serves install images', async ({ request }) => {
   const response = await request.get(origin + '/manifest.json');

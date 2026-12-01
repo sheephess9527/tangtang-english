@@ -210,6 +210,10 @@ test.describe('with service workers disabled', () => {
     await expect(main.getByText('得分 2/16 · 正确率 13%')).toBeVisible();
     await expect(main.getByText(/未作答 11 题/)).toBeVisible();
     await expect(main.getByText('解析：' + firstUnit.cloze.qs[0].rat)).toBeVisible();
+    const reading = firstUnit.reading.qs[0];
+    const readingResult = main.locator('ol > li').filter({ hasText: reading.q });
+    await expect(readingResult.getByRole('listitem')).toHaveText(reading.opts.map((option, index) => 'ABCD'[index] + '. ' + option));
+    await expect(readingResult.getByText('解析：' + reading.rat)).toBeVisible();
     await expect.poll(async () => (await cards())?.map(card => card.mockKey)).toEqual(['B1-1:grammar-2', 'B1-1:reading-1', 'B1-1:seven-1']);
     expect((await cards()).map(card => card.id)).toEqual(['mock:B1-1:grammar-2', 'mock:B1-1:reading-1', 'mock:B1-1:seven-1']);
     const [original] = await cards();

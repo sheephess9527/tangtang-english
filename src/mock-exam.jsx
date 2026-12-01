@@ -165,6 +165,11 @@ function ExamResult({ result, heading, onReset, onOpenMistakes }) {
                         {section.rows.map(row => (
                             <li key={row.id} className="break-words rounded-xl bg-slate-50 p-3 text-sm">
                                 <p className="font-bold">{row.prompt} · <span className={row.correct ? 'text-emerald-700' : 'text-rose-700'}>{row.correct ? '正确' : row.answered ? '答错' : '未作答'}</span></p>
+                                {section.kind === 'reading' && (
+                                    <ul className="mt-2 space-y-1 text-slate-600" lang="en">
+                                        {row.options.map((option, i) => <li key={i}><b>{LETTERS[i]}.</b> {option}</li>)}
+                                    </ul>
+                                )}
                                 {row.answered && <p className="mt-1 text-slate-600">你的答案：<span lang="en">{row.wrongOpt}</span></p>}
                                 <p className="mt-1 text-emerald-800">正确答案：<span lang="en">{row.expected}</span></p>
                                 <p className="mt-1 leading-relaxed text-slate-700">解析：{row.explanation}</p>

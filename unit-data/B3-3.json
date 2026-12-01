@@ -1,0 +1,53 @@
+{
+  "title": "Diverse Cultures (多元文化)",
+  "msg": "糖糖，文化是多元的，语法也可以“偷懒”。掌握状语从句的“省略”技巧，让你的英语表达更简洁高级！",
+  "words": [
+    {"w":"diverse","m":"adj.多样的","d":"diversity n.","ex":"China is home to 56 ethnic groups with diverse cultures and traditions.","exCn":"中国有56个民族，拥有多元的文化和传统。"},
+    {"w":"fortune","m":"n.财富/运气","d":"fortunate adj.","ex":"Many young people dream of making a fortune by starting their own business.","exCn":"许多年轻人梦想通过创业发家致富。"},
+    {"w":"admission","m":"n.准入","d":"admit v.","ex":"Getting admission to a top university requires both good grades and strong skills.","exCn":"考取顶尖大学既需要好成绩，也需要过硬的能力。"},
+    {"w":"claim","m":"v.宣称","d":"claim to do","ex":"The scientist claimed that the new drug could cure certain types of cancer.","exCn":"这位科学家声称，这种新药可以治疗某些类型的癌症。"},
+    {"w":"series","m":"n.系列","d":"a series of","ex":"She read the whole series of books over the summer holiday.","exCn":"她在暑假里读完了整套书。"},
+    {"w":"escape","m":"v.逃脱","d":"escape doing","ex":"Reading is a wonderful way to escape from the stress of daily life.","exCn":"阅读是逃离日常压力的一种绝佳方式。"},
+    {"w":"minority","m":"n.少数","d":"majority 反义","ex":"The government works hard to protect the rights of minority groups.","exCn":"政府努力保护少数群体的权利。"},
+    {"w":"seek","m":"v.寻找","d":"seek for","ex":"More and more young people are seeking opportunities to study abroad.","exCn":"越来越多的年轻人在寻求出国留学的机会。"},
+    {"w":"historical","m":"adj.历史的","d":"historic adj.","ex":"The museum displayed many historical artefacts from the Han Dynasty.","exCn":"博物馆展出了许多来自汉代的历史文物。"},
+    {"w":"earn","m":"v.赚得","d":"earn money","ex":"She earned the respect of her team through her hard work and dedication.","exCn":"她凭借勤奋和奉献精神赢得了团队的尊重。"}
+  ],
+  "l2": [
+    {"w":"fold","m":"熟义:折叠；生义:(数量)倍(如twofold)"},
+    {"w":"point","m":"搭配: point out(指出)"},
+    {"w":"immigrate","m":"派生: immigrant(移民)"},
+    {"w":"culture","m":"派生: multicultural(多元文化的)"}
+  ],
+  "grammar": [
+    {"t":"状语从句的省略（懒人智慧）","r":"当 if, when, though 引导的小句子，主语和主句一致且含 be 动词时，主语和 be 可以一起省略。","p":"When (he was) asked, he said nothing -> Asked, he said nothing."},
+    {"t":"admit doing","r":"承认做过某事，只能接 doing。","p":"He admitted stealing the money."},
+    {"t":"where 引导的定语从句","r":"先行词是地点，且关系词在从句中作状语。","p":"This is the city where I was born."}
+  ],
+  "sentences": [
+    {"e":"Living in a multicultural society, we should appreciate diversity.","z":"生活在多元文化社会，应欣赏多样性。"},
+    {"e":"It is the diverse cultures that make the world colorful.","z":"是多元文化让世界多姿多彩。"}
+  ],
+  "questions": [
+    {"q":"When ___ about his future plans, the boy just smiled and said nothing.","opts":["asked","asking","ask","to ask"],"ans":0,"source":"AI生成","rat":"状语从句省略，When (he was) asked，主语与主句一致且为被动，用过去分词 asked。asking 表主动；ask、to ask 形式错误。"},
+    {"q":"Though ___ many times, the volunteer never lost her warm smile.","opts":["tiring","tired","tire","to tire"],"ans":1,"source":"AI生成","rat":"状语从句省略，Though (she was) tired，主语为“感到累”（被动状态），用过去分词 tired。tiring 表“令人累的”；tire、to tire 形式错误。"},
+    {"q":"While ___ in the city, he learned to respect different cultures.","opts":["lived","live","living","to live"],"ans":2,"source":"AI生成","rat":"状语从句省略，While (he was) living，live 与主语 he 是主动关系，用现在分词 living。lived、live、to live 均不符省略后主动进行的形式。"},
+    {"q":"The young man finally admitted ___ the wallet on the bus.","opts":["take","to take","taken","taking"],"ans":3,"source":"AI生成","rat":"admit 后只能接动名词 doing，选 taking。take 原形；to take 不定式；taken 过去分词，均不符 admit doing。"},
+    {"q":"He couldn't escape ___ the difficult question from the reporters.","opts":["answering","answer","to answer","answered"],"ans":0,"source":"AI生成","rat":"escape 后接动名词 doing，escape answering（逃避回答）。answer 原形；to answer 不定式；answered 过去分词，均不符。"},
+    {"q":"Shanghai is the city ___ I spent my happy childhood.","opts":["which","where","that","when"],"ans":1,"source":"AI生成","rat":"先行词 city 表地点，关系词在从句中作地点状语，用 where。which、that 须作主宾语；when 表时间，均不符。"},
+    {"q":"This is the small town ___ many famous artists were born.","opts":["which","that","where","who"],"ans":2,"source":"AI生成","rat":"先行词 town 表地点，关系词作地点状语（be born in the town），用 where。which、that 须作主宾语；who 指人，均不符。"},
+    {"q":"Many young people come to big cities to ___ better job opportunities.","opts":["escape","claim","retire","seek"],"ans":3,"source":"AI生成","rat":"seek（寻找）与 opportunities 搭配，符合“到大城市找机会”。escape 逃避；claim 宣称；retire 退休，均不符。"},
+    {"q":"We live in a ___ society where people of many cultures live together.","opts":["diverse","historical","minority","fortunate"],"ans":0,"source":"AI生成","rat":"a diverse society（多元社会）符合“多种文化共处”。historical 历史的；minority 少数；fortunate 幸运的，均不符。"},
+    {"q":"She was ___ enough to get a place at her dream university.","opts":["diverse","fortunate","historical","conventional"],"ans":1,"source":"AI生成","rat":"fortunate（幸运的）符合“有幸进入理想大学”。diverse 多样的；historical 历史的；conventional 传统的，均不符。"},
+    {"q":"After a hard interview, she finally gained ___ to the college.","opts":["fortune","minority","admission","series"],"ans":2,"source":"AI生成","rat":"gain admission to（获得……的准入）符合“被学院录取”。fortune 财富；minority 少数；series 系列，均不符。"},
+    {"q":"The company ___ that its new product is the best on the market.","opts":["seeks","escapes","earns","claims"],"ans":3,"source":"AI生成","rat":"claim that（宣称）符合“公司宣称产品最好”。seek 寻找；escape 逃避；earn 赚得，均不符。"},
+    {"q":"He read a ___ of books about different cultures last summer.","opts":["series","minority","fortune","admission"],"ans":0,"source":"AI生成","rat":"a series of（一系列）符合“读了一系列书”。minority 少数；fortune 财富；admission 准入，均不符。"},
+    {"q":"Only a small ___ of students chose to study abroad that year.","opts":["series","minority","fortune","admission"],"ans":1,"source":"AI生成","rat":"a small minority of（少数）符合“只有少数学生出国”。series 系列；fortune 财富；admission 准入，均不符。"},
+    {"q":"He works hard to ___ enough money to support his big family.","opts":["escape","claim","earn","admit"],"ans":2,"source":"AI生成","rat":"earn money（赚钱）符合“养活大家庭”。escape 逃避；claim 宣称；admit 承认，均不符。"},
+    {"q":"The city has many ___ buildings that record its long past.","opts":["diverse","fortunate","minority","historical"],"ans":3,"source":"AI生成","rat":"historical buildings（历史建筑）符合“记录漫长过去”。diverse 多样的；fortunate 幸运的；minority 少数的，均不符。"},
+    {"q":"The price of the house has risen two ___ over the last ten years.","opts":["fold","point","series","fortune"],"ans":0,"source":"AI生成","rat":"fold 取“倍”的生义（如 twofold），two fold 表“两倍”。point 点；series 系列；fortune 财富，均不符。"},
+    {"q":"The teacher ___ out several mistakes in my English composition.","opts":["sought","pointed","escaped","claimed"],"ans":1,"source":"AI生成","rat":"point out（指出）是固定搭配，符合“指出作文中的错误”。seek 寻找；escape 逃避；claim 宣称，均不与 out 构成此意。"},
+    {"q":"Many ___ came to this country a century ago to start a new life.","opts":["minorities","fortunes","immigrants","series"],"ans":2,"source":"AI生成","rat":"immigrant（移民，人）派生自 immigrate，符合“一个世纪前来到这个国家”。minorities 少数群体（语义近但 immigrants 更准确指“移民”）；fortunes 财富；series 系列，均不如 immigrants 贴切。"},
+    {"q":"Living in a ___ city, she has made friends from all over the world.","opts":["minority","historical","fortunate","diverse"],"ans":3,"source":"AI生成","rat":"a diverse city（多元化的城市）符合“结交世界各地的朋友”。minority 少数；historical 历史的；fortunate 幸运的，均不符。"}
+  ]
+}

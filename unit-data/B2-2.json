@@ -1,0 +1,53 @@
+{
+  "title": "Wildlife Protection (野生动物保护)",
+  "msg": "糖糖，野生动物需要保护，我们的语法也需要升级！掌握“现在进行时的被动”，你的作文会更具画面感！",
+  "words": [
+    {"w":"wildlife","m":"n.野生动植物","d":"wild adj.","ex":"The national park was created to protect the local wildlife.","exCn":"这座国家公园是为了保护当地野生动物而建立的。"},
+    {"w":"habitat","m":"n.栖息地","d":"natural habitat","ex":"Deforestation destroys the natural habitat of countless species.","exCn":"滥砍滥伐破坏了无数物种的自然栖息地。"},
+    {"w":"threaten","m":"v.威胁","d":"threat n.","ex":"Pollution threatens the survival of many marine animals.","exCn":"污染威胁着许多海洋动物的生存。"},
+    {"w":"reserve","m":"n.保护区","d":"nature reserve","ex":"The giant pandas live in a nature reserve in Sichuan Province.","exCn":"大熊猫生活在四川省的一个自然保护区里。"},
+    {"w":"illegal","m":"adj.非法的","d":"legal 反义(il-)","ex":"Hunting endangered animals is illegal in most countries.","exCn":"在大多数国家，猎杀濒危动物是违法的。"},
+    {"w":"extinct","m":"adj.灭绝的","d":"extinction n.","ex":"The dinosaurs became extinct about 66 million years ago.","exCn":"恐龙大约在6600万年前灭绝了。"},
+    {"w":"alarm","m":"n.警报","d":"alarming adj.","ex":"Scientists raised the alarm about the rapid decline of bee populations.","exCn":"科学家们对蜜蜂种群数量的急剧下降发出了警报。"},
+    {"w":"measure","m":"n.措施","d":"take measures","ex":"The government took strong measures to protect the coral reef.","exCn":"政府采取了有力措施来保护珊瑚礁。"},
+    {"w":"reduce","m":"v.减少","d":"reduction n.","ex":"We can all do our part to reduce plastic waste in the ocean.","exCn":"我们都能尽自己的一份力，减少海洋中的塑料废物。"},
+    {"w":"effective","m":"adj.有效的","d":"effect n.","ex":"The most effective way to protect wildlife is to protect its habitat.","exCn":"保护野生动物最有效的方法是保护它们的栖息地。"}
+  ],
+  "l2": [
+    {"w":"nature","m":"熟义:大自然；生义:天性/性质"},
+    {"w":"observe","m":"熟义:观察；生义:遵守/庆祝"},
+    {"w":"dangerous","m":"派生: endanger(使遭危险)"},
+    {"w":"hunt","m":"派生: hunter(猎人)"}
+  ],
+  "grammar": [
+    {"t":"现在进行时的被动语态","r":"表示“此时此刻正在被做”。结构：am/is/are + being + done。","p":"Look! The panda is being fed by the keeper."},
+    {"t":"It is high time that...","r":"是时候该做某事了。从句的谓语动词必须用过去式 (did) 或 should do。","p":"It is high time that we took action."},
+    {"t":"反义词前缀规律","r":"很多以 l 开头的词，反义词都是加 il-。如：legal -> illegal, logical -> illogical。","p":"Hunting elephants for ivory is strictly illegal."}
+  ],
+  "sentences": [
+    {"e":"It is high time that we lived in harmony with wildlife.","z":"是我们与野生动物和谐相处的时候了。"},
+    {"e":"Effective measures are being taken to protect animals.","z":"人们正采取有效措施保护动物。"}
+  ],
+  "questions": [
+    {"q":"Look! The giant panda ___ by the keeper right now.","opts":["is being fed","is feeding","feeds","has fed"],"ans":0,"source":"AI生成","rat":"由 Look 和 right now 知用现在进行时被动 is being fed（正在被喂）。is feeding 主动；feeds 一般现在；has fed 完成时，均不符。"},
+    {"q":"Be quiet! A documentary about tigers ___ in the next room now.","opts":["is making","is being made","makes","has made"],"ans":1,"source":"AI生成","rat":"now 表此刻，documentary 是被制作，用现在进行时被动 is being made。is making 主动；makes 一般现在；has made 完成时，均不符。"},
+    {"q":"Listen! Some new measures ___ to protect the rare birds at the moment.","opts":["are discussing","discuss","are being discussed","have discussed"],"ans":2,"source":"AI生成","rat":"at the moment 表此刻，measures 是被讨论，用现在进行时被动 are being discussed。其余为主动或非进行时态，均不符。"},
+    {"q":"It is high time that we ___ effective measures to protect wildlife.","opts":["take","will take","taking","took"],"ans":3,"source":"AI生成","rat":"It is high time that 从句谓语用一般过去时 took（或 should take）。take 原形；will take 将来时；taking 动名词，均不符。"},
+    {"q":"It is high time that the local people ___ to live in harmony with nature.","opts":["learned","learn","will learn","learning"],"ans":0,"source":"AI生成","rat":"It is high time that 从句用一般过去时 learned（虚拟语气）。learn 原形；will learn 将来时；learning 动名词，均不符该结构。"},
+    {"q":"Hunting these rare animals for their fur is strictly ___.","opts":["unlegal","illegal","inlegal","dislegal"],"ans":1,"source":"AI生成","rat":"legal 的反义词加前缀 il- 构成 illegal（非法的）。unlegal、inlegal、dislegal 均非正确构词。"},
+    {"q":"His behaviour was completely ___ and against the school rules.","opts":["unlogical","dislogical","illogical","inlogical"],"ans":2,"source":"AI生成","rat":"logical 的反义词加前缀 il- 构成 illogical（不合逻辑的）。unlogical、dislogical、inlogical 均非正确构词。"},
+    {"q":"The local government has taken effective ___ to reduce air pollution.","opts":["measure","measuring","measured","measures"],"ans":3,"source":"AI生成","rat":"take measures to do（采取措施）中 measures 用复数。单数 measure、measuring、measured 均不符该固定搭配。"},
+    {"q":"Many wild animals are losing their natural ___ because of human activity.","opts":["habitat","measure","alarm","reserve"],"ans":0,"source":"AI生成","rat":"natural habitat（自然栖息地）是固定搭配，符合“因人类活动失去栖息地”。measure 措施；alarm 警报；reserve 保护区，均不符。"},
+    {"q":"This kind of tiger may soon become ___ if no action is taken.","opts":["illegal","extinct","effective","alarming"],"ans":1,"source":"AI生成","rat":"become extinct（灭绝）符合“若不行动将很快灭绝”。illegal 非法的；effective 有效的；alarming 令人担忧的，均不符“灭绝”。"},
+    {"q":"The sharp drop in the number of bees is truly ___.","opts":["illegal","extinct","alarming","effective"],"ans":2,"source":"AI生成","rat":"alarming（令人担忧的）是 alarm 的派生形容词，修饰事物“蜜蜂数量骤减”令人担忧。illegal 非法；extinct 灭绝（修饰物种）；effective 有效，均不符。"},
+    {"q":"A large nature ___ was set up to protect the endangered pandas.","opts":["measure","alarm","habitat","reserve"],"ans":3,"source":"AI生成","rat":"nature reserve（自然保护区）是固定搭配。measure 措施；alarm 警报；habitat 栖息地（语义近但 set up a nature reserve 更准确），均不如 reserve 贴切。"},
+    {"q":"We must work together to ___ the use of plastic bags in daily life.","opts":["reduce","threaten","reserve","alarm"],"ans":0,"source":"AI生成","rat":"reduce（减少）符合“减少塑料袋使用”。threaten 威胁；reserve 保留；alarm 使惊恐，均不符。"},
+    {"q":"Cutting down forests seriously ___ the survival of many species.","opts":["reduces","threatens","reserves","measures"],"ans":1,"source":"AI生成","rat":"threaten（威胁）符合“砍伐森林威胁物种生存”。reduce 减少（语义不合）；reserve 保留；measure 测量，均不符。"},
+    {"q":"Many people doubt whether these new rules will be ___ in saving wildlife.","opts":["extinct","illegal","effective","alarming"],"ans":2,"source":"AI生成","rat":"effective（有效的）符合“规则在保护野生动物上是否有效”。extinct 灭绝的；illegal 非法的；alarming 令人担忧的，均不符。"},
+    {"q":"It is human ___ to be curious about the unknown world.","opts":["measure","reserve","alarm","nature"],"ans":3,"source":"AI生成","rat":"nature 取“天性”的生义（熟义是“大自然”），human nature（人的天性）。measure 措施；reserve 保护区；alarm 警报，均不符。"},
+    {"q":"Visitors to the park are required to ___ all the rules strictly.","opts":["observe","threaten","reduce","measure"],"ans":0,"source":"AI生成","rat":"observe 取“遵守”的生义（熟义是“观察”），observe the rules（遵守规则）。threaten 威胁；reduce 减少；measure 测量，均不符。"},
+    {"q":"Cutting down too many trees will ___ the homes of wild animals.","opts":["dangerous","endanger","danger","dangerously"],"ans":1,"source":"AI生成","rat":"endanger（动词：使遭危险）派生自 danger/dangerous，符合“危及野生动物的家园”。dangerous 形容词；danger 名词；dangerously 副词，均不能作谓语动词。"},
+    {"q":"The ___ killed several elephants illegally for their ivory.","opts":["hunt","hunted","hunters","hunting"],"ans":2,"source":"AI生成","rat":"hunter（猎人，人）派生自 hunt，作主语指人。hunt 动词；hunted 过去分词；hunting 动名词，均不作主语指人。"},
+    {"q":"Quiet, please! The lions ___ by the workers in the cage right now.","opts":["are feeding","feed","have fed","are being fed"],"ans":3,"source":"AI生成","rat":"right now 表此刻，lions 是被喂，用现在进行时被动 are being fed。are feeding 主动；feed 一般现在；have fed 完成时，均不符。"}
+  ]
+}

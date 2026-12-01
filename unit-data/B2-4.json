@@ -1,0 +1,53 @@
+{
+  "title": "History and Traditions (历史与传统)",
+  "msg": "糖糖，探索历史的奥秘！一定要牢记“belong to”永远没有被动语态，这可是高考的终极陷阱，跨过去就是胜利！",
+  "words": [
+    {"w":"kingdom","m":"n.王国","d":"king n.","ex":"The United Kingdom consists of England, Scotland, Wales, and Northern Ireland.","exCn":"英国由英格兰、苏格兰、威尔士和北爱尔兰组成。"},
+    {"w":"tradition","m":"n.传统","d":"traditional adj.","ex":"Exchanging red envelopes is a beloved tradition during the Spring Festival.","exCn":"春节期间互赠红包是一项深受喜爱的传统习俗。"},
+    {"w":"puzzle","m":"n./v.谜/困惑","d":"puzzled adj.","ex":"The ancient inscription remained a puzzle that no one could solve.","exCn":"那段古老的铭文至今仍是一个无人能解的谜。"},
+    {"w":"belong","m":"v.属于","d":"belong to (无被动)","ex":"These paintings belong to the royal collection and cannot be sold.","exCn":"这些画作属于皇家收藏，不得出售。"},
+    {"w":"curious","m":"adj.好奇的","d":"curiosity n.","ex":"She was curious about the history behind the unusual stone carvings.","exCn":"她对那些不寻常石雕背后的历史充满了好奇。"},
+    {"w":"defense","m":"n.防御","d":"defend v.","ex":"The Great Wall was originally built as a defense against enemy attacks.","exCn":"长城最初是作为抵御敌人进攻的防御工事而修建的。"},
+    {"w":"architecture","m":"n.建筑","d":"architect n.","ex":"The architecture of the old city hall blends Eastern and Western styles.","exCn":"老市政厅的建筑风格融合了东西方的特色。"},
+    {"w":"generous","m":"adj.慷慨的","d":"generosity n.","ex":"The museum was very generous in sharing its collection with other galleries.","exCn":"这家博物馆非常慷慨地与其他画廊分享了它的藏品。"},
+    {"w":"collection","m":"n.收藏","d":"collect v.","ex":"The museum has a magnificent collection of ancient bronze vessels.","exCn":"这家博物馆收藏着一批精美的古代青铜器。"},
+    {"w":"unusual","m":"adj.不寻常的","d":"usual 反义","ex":"The building's unusual design attracted attention from around the world.","exCn":"这座建筑独特的设计吸引了来自世界各地的目光。"}
+  ],
+  "l2": [
+    {"w":"puzzle","m":"熟义:拼图；生义:使困惑(v.)"},
+    {"w":"approach","m":"熟义:靠近；生义:方法/途径(n.)"},
+    {"w":"describe","m":"派生: description(描述)"},
+    {"w":"historical","m":"派生: historic(具有历史意义的)"}
+  ],
+  "grammar": [
+    {"t":"belong to 的绝对禁忌","r":"这个词永远没有被动语态！永远没有 -ing 形式（进行时）！","p":"The map belongs to my grandfather. (不用 is belonged)"},
+    {"t":"过去分词 (-ed) 作定语/表语","r":"用来形容“已经完成”或“被动”的状态。","p":"The bridge built in 1900 is still in use."},
+    {"t":"what 引导的表语从句","r":"what 在从句中必须充当主语或宾语，意为“……的事物”。","p":"That is what I want to tell you."}
+  ],
+  "sentences": [
+    {"e":"I am writing to introduce the long history of China.","z":"我写信介绍中国悠久的历史。"},
+    {"e":"It is fascinating to explore the ancient architecture.","z":"探索古代建筑令人着迷。"}
+  ],
+  "questions": [
+    {"q":"This ancient map ___ to my grandfather; please don't take it away.","opts":["belongs","is belonged","is belonging","has been belonged"],"ans":0,"source":"AI生成","rat":"belong to 没有被动语态也没有进行时，只用一般时态 belongs。is belonged、is belonging、has been belonged 均违反该规则。"},
+    {"q":"These priceless paintings ___ to the national museum, not to any person.","opts":["are belonged","belong","are belonging","have been belonged"],"ans":1,"source":"AI生成","rat":"belong to 无被动、无进行，用一般现在时 belong。其余三项均违反“belong 无被动无进行”的规则。"},
+    {"q":"The bridge ___ in 1900 is still in good use today.","opts":["building","to build","built","builds"],"ans":2,"source":"AI生成","rat":"bridge 与 build 是被动且已完成的关系，用过去分词 built 作定语。building 表主动/进行；to build 表将来；builds 是谓语形式，均不符。"},
+    {"q":"The letter ___ by the famous king is now kept in the museum.","opts":["writing","to write","writes","written"],"ans":3,"source":"AI生成","rat":"letter 与 write 是被动关系（信是被写的），用过去分词 written 作后置定语。writing 主动；to write 不定式；writes 谓语形式，均不符。"},
+    {"q":"Honesty and kindness are exactly ___ I want you to learn.","opts":["what","that","which","how"],"ans":0,"source":"AI生成","rat":"表语从句缺宾语（learn 的宾语），用 what。that 引导表语从句时不作成分；which、how 不合语义，均不符。"},
+    {"q":"A strong sense of duty is ___ makes him a respected leader.","opts":["that","what","which","where"],"ans":1,"source":"AI生成","rat":"表语从句缺主语，用 what（……的东西）。that、which、where 不能引导缺主语的表语从句，均不符。"},
+    {"q":"Children are naturally ___ about everything around them.","opts":["generous","unusual","curious","ancient"],"ans":2,"source":"AI生成","rat":"be curious about（对……好奇）符合儿童天性。generous 慷慨；unusual 不寻常；ancient 古老，均不与 about 搭配此意。"},
+    {"q":"The Great Wall was built as a strong line of ___ against enemies.","opts":["tradition","collection","puzzle","defense"],"ans":3,"source":"AI生成","rat":"a line of defense（一道防线）符合“抵御敌人”。tradition 传统；collection 收藏；puzzle 谜，均不符。"},
+    {"q":"The old man is so ___ that he often gives money to people in need.","opts":["generous","curious","unusual","ancient"],"ans":0,"source":"AI生成","rat":"generous（慷慨的）符合“常常给需要的人钱”。curious 好奇的；unusual 不寻常的；ancient 古老的，均不符。"},
+    {"q":"This museum has a rich ___ of ancient Chinese pottery.","opts":["defense","collection","tradition","puzzle"],"ans":1,"source":"AI生成","rat":"a rich collection of（丰富的收藏）符合“古代陶器的收藏”。defense 防御；tradition 传统；puzzle 谜，均不符。"},
+    {"q":"Spring Festival is an important ___ that Chinese families value greatly.","opts":["defense","collection","tradition","kingdom"],"ans":2,"source":"AI生成","rat":"tradition（传统）符合“中国家庭重视的春节传统”。defense 防御；collection 收藏；kingdom 王国，均不符。"},
+    {"q":"The beautiful ___ of the old temple shows great wisdom of the past.","opts":["tradition","defense","collection","architecture"],"ans":3,"source":"AI生成","rat":"architecture（建筑/建筑风格）符合“古庙的建筑展现智慧”。tradition 传统；defense 防御；collection 收藏，均不符。"},
+    {"q":"It is ___ for such a small town to have so many famous artists.","opts":["unusual","generous","curious","ancient"],"ans":0,"source":"AI生成","rat":"unusual（不寻常的）符合“小镇有这么多名家很罕见”。generous 慷慨；curious 好奇；ancient 古老，均不符。"},
+    {"q":"The story of the lost city has ___ historians for many years.","opts":["belonged","puzzled","collected","defended"],"ans":1,"source":"AI生成","rat":"puzzle 取“使困惑”的生义（熟义是“拼图”），have puzzled historians（使史学家困惑）。belong 属于；collect 收集；defend 防御，均不符。"},
+    {"q":"Scientists are trying a new ___ to studying ancient human history.","opts":["puzzle","defense","approach","collection"],"ans":2,"source":"AI生成","rat":"approach 取“方法/途径”的生义（熟义是“靠近”），an approach to（……的方法），to 是介词。puzzle 谜；defense 防御；collection 收藏，均不符。"},
+    {"q":"The guide gave us a clear ___ of how the palace was built.","opts":["describe","described","describing","description"],"ans":3,"source":"AI生成","rat":"description（名词：描述）派生自 describe，a clear description of。describe 动词；described 过去分词；describing 分词，均不作名词。"},
+    {"q":"The old town is famous as a ___ site where a great battle once took place.","opts":["historic","historical","history","historically"],"ans":0,"source":"AI生成","rat":"historic（有历史意义的）修饰“发生过大战役的遗址”。historical（历史的，与历史有关）语义偏弱；history 名词；historically 副词，均不如 historic 贴切。"},
+    {"q":"The golden crown ___ to the ancient king who ruled this land.","opts":["is belonged","belonged","was belonging","has been belonged"],"ans":1,"source":"AI生成","rat":"belong to 无被动、无进行，用一般过去时 belonged。is belonged、was belonging、has been belonged 均违反“belong 无被动无进行”规则。"},
+    {"q":"The temple ___ over a thousand years ago still stands today.","opts":["designing","to design","designed","designs"],"ans":2,"source":"AI生成","rat":"temple 与 design 是被动且已完成的关系，用过去分词 designed 作定语。designing 主动；to design 不定式；designs 谓语形式，均不符。"},
+    {"q":"What the guide told us is ___ we had never heard before.","opts":["that","which","how","what"],"ans":3,"source":"AI生成","rat":"表语从句缺宾语（heard 的宾语），用 what。that 引导表语从句不作成分；which、how 不合语义，均不符。"}
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Looking into Future (展望未来)",
+  "msg": "糖糖，科技改变未来！掌握“将来进行时”，把未来的画面生动地描绘出来，你的作文会充满科技感！",
+  "words": [
+    {"w":"efficient","m":"adj.高效的","d":"efficiency n.","ex":"Using a study plan makes your revision much more efficient.","exCn":"制定学习计划能让你的复习效率大大提高。"},
+    {"w":"monitor","m":"v.监控","d":"monitor health","ex":"The system can monitor air quality in real time across the city.","exCn":"该系统能够实时监测全市的空气质量。"},
+    {"w":"available","m":"adj.可获得的","d":"availability n.","ex":"Free online courses are now available to anyone with an internet connection.","exCn":"任何有网络连接的人现在都可以免费使用在线课程。"},
+    {"w":"relevant","m":"adj.相关的","d":"be relevant to","ex":"Always check whether the information you find is relevant and up to date.","exCn":"请务必核查所找到的信息是否相关且是最新的。"},
+    {"w":"security","m":"n.安全","d":"secure adj.","ex":"The airport has strict security checks to keep all passengers safe.","exCn":"机场有严格的安全检查，以保障所有旅客的安全。"},
+    {"w":"automatic","m":"adj.自动的","d":"automatically adv.","ex":"The doors are automatic, so they open and close on their own.","exCn":"这扇门是自动的，会自动开关。"},
+    {"w":"detect","m":"v.查明","d":"detection n.","ex":"Smoke detectors can detect a fire within seconds and sound the alarm.","exCn":"烟雾探测器能在数秒内发现火情并发出警报。"},
+    {"w":"warning","m":"n.警告","d":"warn v.","ex":"The government issued a warning about the approaching typhoon.","exCn":"政府就即将来临的台风发出了警告。"},
+    {"w":"predict","m":"v.预测","d":"prediction n.","ex":"Scientists use powerful computers to predict the weather with greater accuracy.","exCn":"科学家们使用强大的计算机更准确地预测天气。"},
+    {"w":"innovative","m":"adj.创新的","d":"innovation n.","ex":"The company is known for its innovative approach to product design.","exCn":"这家公司以其创新的产品设计方式而闻名。"}
+  ],
+  "l2": [
+    {"w":"mode","m":"生义:模式/方式(如sleep mode)"},
+    {"w":"remote","m":"熟义:遥远的；生义:(控制)远程的"},
+    {"w":"integrated","m":"生义:综合的/集成的"},
+    {"w":"abnormal","m":"派生: 反常的(normal反义词)"}
+  ],
+  "grammar": [
+    {"t":"将来进行时 (will be doing)","r":"表示在将来某一具体时刻或某段时间正在进行的动作。比 will do 更有画面感。","p":"At this time tomorrow, I will be flying to Beijing."},
+    {"t":"be likely to do","r":"极有可能做某事，主语可以是人也可以是物。","p":"AI is likely to change our lives completely."},
+    {"t":"with 复合结构","r":"with + 宾语 + 宾补(doing/done/adj)，常作伴随状语。","p":"With technology developing rapidly, life becomes easier."}
+  ],
+  "sentences": [
+    {"e":"I am writing to share my views on how AI will be changing our lives.","z":"我写信分享我对AI将如何改变我们生活的看法。"},
+    {"e":"The door opened the instant I arrived.","z":"我一到门就开了。"}
+  ],
+  "questions": [
+    {"q":"At this time tomorrow, I ___ over the Pacific Ocean to New York.","opts":["will be flying","will fly","fly","am flying"],"ans":0,"source":"AI生成","rat":"At this time tomorrow 表将来某刻正在进行，用将来进行时 will be flying。will fly、fly、am flying 不能表达该含义。"},
+    {"q":"This time next week, the students ___ exams in the big hall.","opts":["will take","will be taking","take","are taking"],"ans":1,"source":"AI生成","rat":"This time next week 表将来某刻正在进行，用将来进行时 will be taking。will take、take、are taking 不能表达“那时正在进行”。"},
+    {"q":"Don't call me at eight tonight; I ___ a online meeting then.","opts":["will have","have","will be having","am having"],"ans":2,"source":"AI生成","rat":"at eight tonight 表将来某刻正在进行，用将来进行时 will be having。will have、have、am having 不能准确表达“那时正在开会”。"},
+    {"q":"Experts say that AI ___ to change the way we live in the future.","opts":["is possible","is probable","maybe","is likely"],"ans":3,"source":"AI生成","rat":"be likely to do（很可能做某事）主语可为物。possible、probable 不接 to do（须用 It is possible/probable that）；maybe 是副词，均不符。"},
+    {"q":"With prices rising, more families ___ to cut their daily spending.","opts":["are likely","are possible","are probable","are maybe"],"ans":0,"source":"AI生成","rat":"be likely to do（很可能）符合语境，主语 families。possible、probable 不接 to do；are maybe 结构错误，均不符。"},
+    {"q":"With technology ___ so fast, our daily life becomes more convenient.","opts":["develop","developing","developed","to develop"],"ans":1,"source":"AI生成","rat":"with 复合结构中 technology 与 develop 是主动关系，用现在分词 developing。develop、developed、to develop 不符主动进行的逻辑。"},
+    {"q":"With all the work ___, she finally went home for a good rest.","opts":["do","doing","done","to do"],"ans":2,"source":"AI生成","rat":"with 复合结构中 work 与 do 是被动且已完成的关系，用过去分词 done。do、doing 表主动；to do 表将来未做，均不符。"},
+    {"q":"The newly designed system is far more ___ than the old one, saving us time.","opts":["relevant","automatic","available","efficient"],"ans":3,"source":"AI生成","rat":"由“saving us time”知强调“高效”，用 efficient。relevant 相关；automatic 自动；available 可获得，均不符“省时”的对比语境。"},
+    {"q":"Smart watches can ___ your heart rate and tell you when to rest.","opts":["monitor","predict","detect","warn"],"ans":0,"source":"AI生成","rat":"monitor（监控/监测）符合“监测心率”。predict 预测；detect 查明（侧重发现）；warn 警告，均不如 monitor 贴切。"},
+    {"q":"These data are not ___ to our topic, so we'd better leave them out.","opts":["efficient","relevant","automatic","innovative"],"ans":1,"source":"AI生成","rat":"be relevant to（与……相关）符合“与主题无关，最好删去”。efficient 高效的；automatic 自动的；innovative 创新的，均不符。"},
+    {"q":"The doors of the new building open ___ when someone comes near.","opts":["efficiently","relevantly","automatically","securely"],"ans":2,"source":"AI生成","rat":"open automatically（自动打开）符合“有人靠近就自动开门”。efficiently 高效地；relevantly 相关地；securely 安全地，均不符。"},
+    {"q":"This app can ___ a fire early and send a warning to your phone.","opts":["monitor","predict","warn","detect"],"ans":3,"source":"AI生成","rat":"detect（查明/检测到）符合“及早检测到火情”。monitor 持续监控；predict 预测；warn 警告，均不如 detect 表“发现”贴切。"},
+    {"q":"Scientists can now ___ the weather quite accurately for the coming week.","opts":["predict","detect","monitor","warn"],"ans":0,"source":"AI生成","rat":"predict the weather（预测天气）符合“准确预测下周天气”。detect 查明；monitor 监控；warn 警告，均不符。"},
+    {"q":"The system will give a ___ when the temperature rises too high.","opts":["security","warning","mode","prediction"],"ans":1,"source":"AI生成","rat":"give a warning（发出警告）符合“温度过高时发出警告”。security 安全；mode 模式；prediction 预测，均不符。"},
+    {"q":"This ___ idea changed the whole way people communicate with each other.","opts":["relevant","available","innovative","automatic"],"ans":2,"source":"AI生成","rat":"an innovative idea（创新的想法）符合“改变了人们交流的方式”。relevant 相关的；available 可获得的；automatic 自动的，均不符。"},
+    {"q":"The latest model of the phone is now ___ in stores across the country.","opts":["efficient","relevant","automatic","available"],"ans":3,"source":"AI生成","rat":"be available（可获得的/有售）符合“全国门店均有售”。efficient 高效的；relevant 相关的；automatic 自动的，均不符。"},
+    {"q":"When you don't use the phone, put it into sleep ___ to save power.","opts":["mode","security","warning","prediction"],"ans":0,"source":"AI生成","rat":"mode 取“模式”的生义，sleep mode（睡眠模式）符合“省电”。security 安全；warning 警告；prediction 预测，均不符。"},
+    {"q":"Farmers can now control the machines from home with a ___ device.","opts":["efficient","remote","relevant","available"],"ans":1,"source":"AI生成","rat":"remote 取“远程（控制）的”生义（熟义是“遥远的”），a remote device（远程设备）。efficient 高效的；relevant 相关的；available 可获得的，均不符。"},
+    {"q":"The doctor noticed something ___ in the patient's test results.","opts":["normal","normally","abnormal","normalize"],"ans":2,"source":"AI生成","rat":"abnormal（反常的）是 normal 的反义派生词，符合“检查结果异常”。normal 正常的（语义相反）；normally 副词；normalize 动词，均不符。"},
+    {"q":"The smart home system can ___ all the lights and doors of the house.","opts":["predict","warn","detect","control"],"ans":3,"source":"AI生成","rat":"control（控制）符合“智能系统控制全屋灯光门窗”。predict 预测；warn 警告；detect 查明，均不符。"}
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Festivals (节日与庆典)",
+  "msg": "糖糖，必修三是思维升级的开始！名词性从句的“That和What”大对决来了，分清它们，你就能在长句中游刃有余！",
+  "words": [
+    {"w":"origin","m":"n.起源","d":"original adj.","ex":"The origin of the Mid-Autumn Festival dates back over a thousand years.","exCn":"中秋节的起源可以追溯到一千多年前。"},
+    {"w":"celebration","m":"n.庆祝","d":"celebrate v.","ex":"The Spring Festival celebration lasts for fifteen days in China.","exCn":"中国的春节庆祝活动持续十五天。"},
+    {"w":"belief","m":"n.信仰","d":"believe v.","ex":"A common belief in many cultures is that sharing food brings good luck.","exCn":"许多文化中有一种共同的信念，认为分享食物会带来好运。"},
+    {"w":"gather","m":"v.聚集","d":"gathering n.","ex":"Families gather together to eat dumplings on Chinese New Year's Eve.","exCn":"除夕夜，家人们聚在一起包饺子、吃团圆饭。"},
+    {"w":"custom","m":"n.习俗","d":"customary adj.","ex":"It is a custom in some parts of China to wear red during the New Year.","exCn":"在中国部分地区，过年期间穿红色是一种习俗。"},
+    {"w":"feature","m":"n.特色","d":"feature v.","ex":"One special feature of the Lantern Festival is the riddle-guessing activity.","exCn":"元宵节的一个特色活动是猜灯谜。"},
+    {"w":"decorate","m":"v.装饰","d":"decoration n.","ex":"People decorate their homes with red lanterns and paper cuttings for the New Year.","exCn":"人们用红灯笼和剪纸装饰家园迎接新年。"},
+    {"w":"range","m":"n.范围","d":"range from","ex":"Traditional festivals in China range from the very ancient to the relatively modern.","exCn":"中国的传统节日从极为古老到相对现代，种类繁多。"},
+    {"w":"typical","m":"adj.典型的","d":"typically adv.","ex":"Moon cakes are a typical food eaten during the Mid-Autumn Festival.","exCn":"月饼是中秋节典型的食品。"},
+    {"w":"atmosphere","m":"n.气氛","d":"festive atmosphere","ex":"The whole city was filled with a festive atmosphere during the Spring Festival.","exCn":"春节期间，整座城市洋溢着节日的气氛。"}
+  ],
+  "l2": [
+    {"w":"figure","m":"熟义:身材/数字；生义:人物/伟人"},
+    {"w":"dress","m":"搭配: dress up(乔装打扮)"},
+    {"w":"agriculture","m":"派生: agricultural(农业的)"},
+    {"w":"religion","m":"派生: religious(宗教的)"}
+  ],
+  "grammar": [
+    {"t":"名词性从句 (That vs What) 大对决","r":"第一步看从句缺不缺成分。如果什么都不缺填 That（搬运工）；如果缺主语或宾语填 What（兼职当差）。","p":"I believe what he said is true. (what充当said的宾语)"},
+    {"t":"同位语从句的 that 禁忌","r":"that 在同位语从句中绝对不能省，也绝对不能换成 which！","p":"He expressed the hope that he would come back."},
+    {"t":"介词 + which","r":"根据定语从句中动词的习惯搭配选择介词。","p":"This is the book from which I learned a lot. (learn from)"}
+  ],
+  "sentences": [
+    {"e":"Through celebrations, people understand different traditions.","z":"通过庆典，人们了解不同传统。"},
+    {"e":"The festival offers a great opportunity for families to gather.","z":"节日为家庭团聚提供绝佳机会。"}
+  ],
+  "questions": [
+    {"q":"___ he said at the meeting greatly surprised all of us.","opts":["What","That","Which","It"],"ans":0,"source":"AI生成","rat":"主语从句中 said 缺宾语，用 What（他所说的话）。That 引导的从句不缺成分；Which、It 不能这样引导，均不符。"},
+    {"q":"___ the festival has a history of over 1,000 years is well known to all.","opts":["What","That","Which","Whether"],"ans":1,"source":"AI生成","rat":"主语从句不缺成分，用 That。What 需作成分；Which 不引导此类从句；Whether 表“是否”与“众所周知”矛盾，均不符。"},
+    {"q":"___ makes this festival special is the warm atmosphere of family reunion.","opts":["That","Which","What","It"],"ans":2,"source":"AI生成","rat":"主语从句中 makes 缺主语，用 What（……的东西）。That 从句不缺成分；Which、It 不引导此结构，均不符。"},
+    {"q":"He expressed the hope ___ he could visit the festival again.","opts":["which","what","where","that"],"ans":3,"source":"AI生成","rat":"hope 后的同位语从句用 that 引导，不作成分。which、what 要作成分；where 表地点，均不符。"},
+    {"q":"The news ___ the festival would be held online disappointed many people.","opts":["that","which","what","how"],"ans":0,"source":"AI生成","rat":"news 后的同位语从句用 that 引导，且不作成分。which、what 需作成分；how 表方式，均不符。"},
+    {"q":"This is the village ___ which the ancient custom first started.","opts":["to","in","for","of"],"ans":1,"source":"AI生成","rat":"start in the village（在村里开始），介词用 in，故 in which。to、for、of 均不与 start 搭配此意。"},
+    {"q":"Every year, people from all over the country ___ together to celebrate.","opts":["range","decorate","gather","feature"],"ans":2,"source":"AI生成","rat":"gather together（聚集）符合“庆祝节日”。range 范围；decorate 装饰；feature 以……为特色，均不符。"},
+    {"q":"The festival has its ___ in an old farming celebration thousands of years ago.","opts":["custom","belief","feature","origin"],"ans":3,"source":"AI生成","rat":"have its origin in（起源于）符合“源于古老的农耕庆典”。custom 习俗；belief 信仰；feature 特色，均不符“起源”。"},
+    {"q":"Lighting lanterns is a popular ___ during the Spring Festival.","opts":["custom","origin","range","feature"],"ans":0,"source":"AI生成","rat":"custom（习俗）符合“春节挂灯笼的习俗”。origin 起源；range 范围；feature 特色，均不符。"},
+    {"q":"People ___ their houses with red couplets to welcome the New Year.","opts":["gather","decorate","feature","range"],"ans":1,"source":"AI生成","rat":"decorate...with（用……装饰）符合“用对联装饰房子”。gather 聚集；feature 以……为特色；range 范围，均不符。"},
+    {"q":"The activities ___ from lion dances to fireworks during the celebration.","opts":["gather","decorate","range","feature"],"ans":2,"source":"AI生成","rat":"range from...to...（从……到……不等）符合“从舞狮到烟花”。gather 聚集；decorate 装饰；feature 以……为特色，均不符。"},
+    {"q":"Eating mooncakes is a ___ activity of the Mid-Autumn Festival.","opts":["diverse","ancient","curious","typical"],"ans":3,"source":"AI生成","rat":"typical（典型的）符合“中秋节的典型活动”。diverse 多样的；ancient 古老的；curious 好奇的，均不如 typical 贴切。"},
+    {"q":"The whole street was filled with a joyful festive ___ that night.","opts":["atmosphere","origin","custom","belief"],"ans":0,"source":"AI生成","rat":"festive atmosphere（节日气氛）符合“街上充满欢乐气氛”。origin 起源；custom 习俗；belief 信仰，均不符。"},
+    {"q":"This festival shows the deep religious ___ of the local people.","opts":["feature","belief","range","origin"],"ans":1,"source":"AI生成","rat":"religious belief（宗教信仰）符合“当地人深厚的宗教信仰”。feature 特色；range 范围；origin 起源，均不符。"},
+    {"q":"He is a well-known ___ in Chinese history, respected by all.","opts":["custom","range","figure","origin"],"ans":2,"source":"AI生成","rat":"figure 取“人物/名人”的生义（熟义是“身材/数字”），a well-known figure（知名人物）。custom 习俗；range 范围；origin 起源，均不符。"},
+    {"q":"On that special day, children love to ___ up as their favourite heroes.","opts":["gather","feature","decorate","dress"],"ans":3,"source":"AI生成","rat":"dress up（乔装打扮）是固定搭配，符合“打扮成喜爱的英雄”。gather 聚集；feature 以……为特色；decorate 装饰，均不符。"},
+    {"q":"Many traditional festivals are closely linked to ___ work in the fields.","opts":["agricultural","agriculture","agriculturally","agricultured"],"ans":0,"source":"AI生成","rat":"agricultural（形容词：农业的）派生自 agriculture，agricultural work（农活）。agriculture 名词；agriculturally 副词；agricultured 非正确词，均不符。"},
+    {"q":"The festival has a strong ___ meaning for people who share the same faith.","opts":["religion","religious","religiously","religioned"],"ans":1,"source":"AI生成","rat":"religious（形容词：宗教的）派生自 religion，religious meaning（宗教意义）。religion 名词；religiously 副词；religioned 非正确词，均不符。"},
+    {"q":"Through these celebrations, people ___ a deep sense of belonging together.","opts":["range","decorate","gain","feature"],"ans":2,"source":"AI生成","rat":"gain a sense of belonging（获得归属感）符合“通过庆典获得归属感”。range 范围；decorate 装饰；feature 特色，均不符。"},
+    {"q":"The lively ___ of the festival made every visitor feel at home.","opts":["custom","origin","range","atmosphere"],"ans":3,"source":"AI生成","rat":"lively atmosphere（热闹的气氛）符合“让游客有家的感觉”。custom 习俗；origin 起源；range 范围，均不符“气氛”。"}
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Looking Back (回顾往事)",
+  "msg": "糖糖，选修四是词汇之巅！时态大杂烩中，找准“过去的过去”，用好过去完成时，你的逻辑轴就能无懈可击！",
+  "words": [
+    {"w":"explicit","m":"adj.明确的","d":"explicitly adv.","ex":"The instructions were explicit, leaving no room for confusion or mistakes.","exCn":"说明写得十分明确，没有任何让人混淆或出错的余地。"},
+    {"w":"subjective","m":"adj.主观的","d":"objective 反义","ex":"Art appreciation is often subjective — what one person loves, another may dislike.","exCn":"对艺术的欣赏往往是主观的——一个人喜欢的，另一个人可能不喜欢。"},
+    {"w":"precise","m":"adj.精确的","d":"precisely adv.","ex":"Scientific experiments require precise measurements to produce reliable results.","exCn":"科学实验需要精确的测量才能产生可靠的结果。"},
+    {"w":"outcome","m":"n.结果","d":"result n.","ex":"No one could predict what the outcome of the competition would be.","exCn":"没有人能预测竞赛的结果将会如何。"},
+    {"w":"vivid","m":"adj.生动的","d":"vividly adv.","ex":"The author's vivid descriptions made the scenes feel completely real.","exCn":"作者生动的描绘让场景感觉无比真实。"},
+    {"w":"specific","m":"adj.具体的","d":"specifically","ex":"Try to be as specific as possible when you describe a problem in your essay.","exCn":"在作文中描述一个问题时，尽量做到尽可能具体。"},
+    {"w":"incident","m":"n.事件","d":"accidental adj.","ex":"The incident at the school was reported in the local newspaper the next day.","exCn":"学校发生的事件第二天在当地报纸上得到了报道。"},
+    {"w":"reflect","m":"v.反思/反映","d":"reflect on","ex":"Take some time to reflect on what you have learned after each study session.","exCn":"每次学习结束后，花一些时间反思你所学到的内容。"},
+    {"w":"theme","m":"n.主题","d":"main theme","ex":"The central theme of the novel is the struggle between good and evil.","exCn":"这部小说的核心主题是善与恶之间的斗争。"},
+    {"w":"contrast","m":"n./v.对比","d":"in contrast","ex":"In contrast to last year's results, this year's scores were much higher.","exCn":"与去年的成绩相比，今年的分数高出了许多。"}
+  ],
+  "l2": [
+    {"w":"plain","m":"熟义:平原；生义:清楚的/朴素的"},
+    {"w":"outline","m":"生义:轮廓/梗概/概述"},
+    {"w":"curiosity","m":"派生: curious(好奇的)"},
+    {"w":"ambiguous","m":"生义:模棱两可的/含糊不清的"}
+  ],
+  "grammar": [
+    {"t":"过去完成时 (Had done) 的必杀技","r":"“过去的过去”。句中必须先有一个过去的时间点或动作，在这个动作之前发生的，才用 had done。","p":"By the time I arrived (过去), the train had left (过去的过去)."},
+    {"t":"It is the first time that...","r":"从句必须使用现在完成时 (have done)。","p":"It is the first time that I have been to Beijing."},
+    {"t":"reflect on / upon sth","r":"反思/回顾。读后续写中表示主人公思考人生的高级表达。","p":"Reflecting on my high school life..."}
+  ],
+  "sentences": [
+    {"e":"Reflecting on my high school life, I realize friendship is central to growth.","z":"回首我的高中生活，我意识到友谊是成长的核心。"},
+    {"e":"These vivid memories will forever remain in my heart.","z":"这些生动的记忆将永远留在我的心中。"}
+  ],
+  "questions": [
+    {"q":"By the time I got to the station, the train ___.","opts":["had left","left","has left","leaves"],"ans":0,"source":"AI生成","rat":"主句 got 是过去时，火车开走发生在“到达”之前，即“过去的过去”，用过去完成时 had left。left、has left、leaves 均不符。"},
+    {"q":"When she arrived home, her family ___ already had dinner.","opts":["has","had","have","having"],"ans":1,"source":"AI生成","rat":"主句 arrived 是过去时，吃饭发生在到家之前，用过去完成时 had had。has、have、having 均不符“过去的过去”。"},
+    {"q":"He told me that he ___ the book before he lent it to his friend.","opts":["reads","has read","had read","reading"],"ans":2,"source":"AI生成","rat":"主句 told 是过去时，读书发生在借书之前，用过去完成时 had read。reads、has read、reading 均不符“过去的过去”。"},
+    {"q":"It is the first time that I ___ such a wonderful English play.","opts":["saw","had seen","see","have seen"],"ans":3,"source":"AI生成","rat":"It is the first time that 从句用现在完成时 have seen。saw、had seen、see 均不符该固定句式。"},
+    {"q":"It is the second time that she ___ this difficult question today.","opts":["has asked","asked","had asked","asks"],"ans":0,"source":"AI生成","rat":"It is the ... time that 从句用现在完成时 has asked。asked、had asked、asks 均不符该固定句式。"},
+    {"q":"He often ___ on his school days and feels grateful to his teachers.","opts":["contrasts","reflects","predicts","abandons"],"ans":1,"source":"AI生成","rat":"reflect on（反思、回顾）符合语境。contrast 对比；predict 预测；abandon 放弃，均不符。"},
+    {"q":"These ___ memories of childhood will stay in my heart forever.","opts":["subjective","explicit","vivid","precise"],"ans":2,"source":"AI生成","rat":"vivid memories（生动的回忆）符合语境。subjective 主观的；explicit 明确的；precise 精确的，均不贴合“生动”。"},
+    {"q":"The teacher gave ___ instructions so that no one would be confused.","opts":["subjective","vivid","specific","explicit"],"ans":3,"source":"AI生成","rat":"explicit instructions（明确的指示）符合“以免有人困惑”。subjective 主观的；vivid 生动的；specific（虽近但 explicit 更强调“清楚明白”），subjective、vivid 不符。"},
+    {"q":"Whether a film is good or bad is often a ___ judgement.","opts":["subjective","explicit","vivid","precise"],"ans":0,"source":"AI生成","rat":"a subjective judgement（主观的判断）符合“电影好坏往往因人而异”。explicit 明确的；vivid 生动的；precise 精确的，均不符。"},
+    {"q":"Scientists need ___ data to draw a reliable conclusion.","opts":["subjective","precise","vivid","specific"],"ans":1,"source":"AI生成","rat":"precise data（精确的数据）符合“得出可靠结论”。subjective 主观的；vivid 生动的；specific（具体的，语义偏），subjective、vivid 明显不符。"},
+    {"q":"Please give me a ___ time and place for our meeting tomorrow.","opts":["subjective","vivid","specific","explicit"],"ans":2,"source":"AI生成","rat":"a specific time and place（具体的时间和地点）符合语境。subjective 主观的；vivid 生动的；explicit（明确的，与 specific 近但搭配 time and place 用 specific 更自然），subjective、vivid 不符。"},
+    {"q":"Nobody expected such a happy ___ to this difficult situation.","opts":["incident","theme","contrast","outcome"],"ans":3,"source":"AI生成","rat":"a happy outcome（圆满的结果）符合“没人料到困境有这样的结果”。incident 事件；theme 主题；contrast 对比，均不符。"},
+    {"q":"A small ___ at the party turned into a big quarrel between them.","opts":["incident","outcome","theme","contrast"],"ans":0,"source":"AI生成","rat":"a small incident（小事件）符合“一件小事演变成大争吵”。outcome 结果；theme 主题；contrast 对比，均不符。"},
+    {"q":"The main ___ of his speech was the importance of friendship.","opts":["incident","theme","outcome","contrast"],"ans":1,"source":"AI生成","rat":"the main theme（主题）符合“演讲的主题是友谊的重要性”。incident 事件；outcome 结果；contrast 对比，均不符。"},
+    {"q":"In ___ to his quiet brother, Tom loves talking and making friends.","opts":["incident","outcome","contrast","theme"],"ans":2,"source":"AI生成","rat":"in contrast to（与……形成对比）符合“与安静的弟弟相反，汤姆爱说话”。incident 事件；outcome 结果；theme 主题，均不符。"},
+    {"q":"He explained the rules in ___ language so that all could understand.","opts":["subjective","vivid","precise","plain"],"ans":3,"source":"AI生成","rat":"plain 取“清楚的/朴素的”生义（熟义是“平原”），plain language（通俗易懂的语言）。subjective 主观的；vivid 生动的；precise 精确的，均不符。"},
+    {"q":"Before writing, she made a clear ___ of the whole story.","opts":["outline","incident","contrast","theme"],"ans":0,"source":"AI生成","rat":"outline 取“提纲/概述”的生义，make an outline（列提纲）。incident 事件；contrast 对比；theme 主题，均不符。"},
+    {"q":"A child's natural ___ drives them to ask question after question.","opts":["curious","curiosity","curiously","cure"],"ans":1,"source":"AI生成","rat":"curiosity（名词：好奇心）派生自 curious，符合“好奇心驱使孩子不停发问”。curious 形容词；curiously 副词；cure 治愈，均不作此名词。"},
+    {"q":"His answer was so ___ that nobody could tell what he really meant.","opts":["explicit","precise","ambiguous","specific"],"ans":2,"source":"AI生成","rat":"ambiguous（模棱两可的）符合“没人弄清他的真实意思”。explicit 明确的；precise 精确的；specific 具体的，语义均相反或不符。"},
+    {"q":"Reflecting ___ his high school life, he realised how much he had grown.","opts":["at","for","with","on"],"ans":3,"source":"AI生成","rat":"reflect on（反思/回顾）中介词用 on。at、for、with 均不与 reflect 搭配此意。"}
+  ]
+}

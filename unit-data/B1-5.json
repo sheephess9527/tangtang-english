@@ -1,0 +1,53 @@
+{
+  "title": "Languages (语言与文化)",
+  "msg": "糖糖，语言是桥梁。这一关要注意“介词+关系代词”这个隐形地雷，搞定它，你的英语表达会变得超级地道！",
+  "words": [
+    {"w":"native","m":"adj.母语的","d":"native speaker","ex":"Her native language is Chinese, but she speaks English very well.","exCn":"她的母语是中文，但英语说得也非常好。"},
+    {"w":"attitude","m":"n.态度","d":"attitude towards","ex":"Having a positive attitude towards learning can make a big difference.","exCn":"对学习保持积极的态度会产生很大的影响。"},
+    {"w":"vocabulary","m":"n.词汇","d":"build vocabulary","ex":"Reading widely is one of the best ways to expand your vocabulary.","exCn":"广泛阅读是扩大词汇量的最佳方式之一。"},
+    {"w":"expression","m":"n.表达","d":"express v.","ex":"Learning common English expressions will help you sound more natural.","exCn":"学习常见的英语表达方式能让你说话听起来更自然。"},
+    {"w":"system","m":"n.系统","d":"systematic adj.","ex":"Every language has its own grammar system that learners must understand.","exCn":"每种语言都有自己的语法体系，学习者必须加以了解。"},
+    {"w":"global","m":"adj.全球的","d":"globalization n.","ex":"English has become the most widely used global language of communication.","exCn":"英语已成为使用最广泛的全球通用语言。"},
+    {"w":"appreciate","m":"v.感激","d":"appreciation n.","ex":"Living abroad helped her appreciate the beauty of her own culture.","exCn":"在国外生活让她更加欣赏自己文化的美丽。"},
+    {"w":"struggle","m":"v.挣扎","d":"struggle to do","ex":"Many learners struggle with English pronunciation at the beginning.","exCn":"许多学习者在一开始都为英语发音而苦恼。"},
+    {"w":"fluent","m":"adj.流利的","d":"fluency n.","ex":"After two years of practice, she became fluent in both French and Spanish.","exCn":"经过两年的练习，她的法语和西班牙语都说得很流利了。"},
+    {"w":"symbol","m":"n.象征","d":"symbolize v.","ex":"The dragon is a powerful symbol of good luck in Chinese culture.","exCn":"龙在中国文化中是好运的有力象征。"}
+  ],
+  "l2": [
+    {"w":"character","m":"熟义:性格；生义:汉字/角色"},
+    {"w":"major","m":"熟义:主要的；生义:主修专业(v.)"},
+    {"w":"refer","m":"搭配: refer to(指的是/查阅)"},
+    {"w":"connect","m":"派生: connection(连接/关系)"}
+  ],
+  "grammar": [
+    {"t":"定语从句进阶 (介词+which/whom)","r":"看到 空格+which/whom，前面如果有个空，要填介词。绝不能用 that！看从句动词习惯跟哪个介词。","p":"This is the house in which I lived. (因为 live in)"},
+    {"t":"形式宾语 it 的固定结构","r":"I would appreciate it if... 这里的 it 是形式宾语，千万不能漏掉。","p":"I would appreciate it if you could give me a hand."},
+    {"t":"refer to 的两种用法","r":"refer to 表“提到/查阅”时常用主动；但 be referred to as（被称为）是常见被动搭配，别记成“无被动”。","p":"The book refers to Chinese history. ／ Water is referred to as the source of life."}
+  ],
+  "sentences": [
+    {"e":"Language is a bridge connecting different cultures.","z":"语言是连接不同文化的桥梁。"},
+    {"e":"She answered the question with a confident smile.","z":"她带着自信的微笑回答了问题。"}
+  ],
+  "questions": [
+    {"q":"I would appreciate ___ if you could give me a hand with this.","opts":["it","that","this","them"],"ans":0,"source":"AI生成","rat":"appreciate it if... 是固定结构，it 作形式宾语指代 if 从句，不可省略也不可替换。that、this、them 均不能作此形式宾语。"},
+    {"q":"This is the old house in ___ the famous writer once lived.","opts":["that","which","where","who"],"ans":1,"source":"AI生成","rat":"介词 in 后只能接 which（live in the house）引导定语从句。that 不可紧跟介词；where 引导时不再加 in；who 指人，均不合。"},
+    {"q":"He is the professor with ___ I studied advanced English grammar.","opts":["that","which","whom","who"],"ans":2,"source":"AI生成","rat":"介词 with 后接 whom（study with the professor，先行词指人）。that、who 不能紧跟介词；which 指物，均不合。"},
+    {"q":"The library ___ which I borrowed the book is being repaired now.","opts":["to","for","with","from"],"ans":3,"source":"AI生成","rat":"borrow...from（从……借），介词用 from，故 from which。to、for、with 均不与 borrow 搭配此意。"},
+    {"q":"We should keep a positive ___ towards learning English.","opts":["attitude","expression","symbol","system"],"ans":0,"source":"AI生成","rat":"attitude towards（对……的态度）是固定搭配。expression 表达；symbol 象征；system 系统，均不与 towards 构成该搭配。"},
+    {"q":"She has a rich ___ and rarely needs to look up words in a dictionary.","opts":["attitude","vocabulary","symbol","system"],"ans":1,"source":"AI生成","rat":"a rich vocabulary（丰富的词汇量）符合“很少查词典”。attitude 态度；symbol 象征；system 系统，均不符。"},
+    {"q":"After years of practice, she can now speak English ___.","opts":["fluent","fluency","fluently","fluentness"],"ans":2,"source":"AI生成","rat":"修饰动词 speak 用副词 fluently（流利地）。fluent 形容词；fluency 名词；fluentness 非常用词，均不合副词位置。"},
+    {"q":"Many students ___ with writing English compositions at first.","opts":["appreciate","express","symbolize","struggle"],"ans":3,"source":"AI生成","rat":"struggle with（费力应对）符合“起初写作文很困难”。appreciate 感激；express 表达；symbolize 象征，均不符。"},
+    {"q":"He ___ his deep gratitude to the teacher who changed his life.","opts":["expressed","struggled","symbolized","appreciated"],"ans":0,"source":"AI生成","rat":"express one's gratitude（表达感激）是固定搭配。struggle 挣扎；symbolize 象征；appreciate 后不接 gratitude，均不符。"},
+    {"q":"Music is a universal ___ that can connect people from different cultures.","opts":["system","symbol","attitude","struggle"],"ans":1,"source":"AI生成","rat":"symbol（象征）符合“连接不同文化的普遍象征”。system 系统；attitude 态度；struggle 挣扎，均不贴切。"},
+    {"q":"In Chinese, each ___ stands for a meaningful unit of the language.","opts":["attitude","system","character","struggle"],"ans":2,"source":"AI生成","rat":"character 取“汉字”的生义（熟义是“性格”），符合“每个汉字代表一个意义单位”。attitude 态度；system 系统；struggle 挣扎，均不符。"},
+    {"q":"She decided to ___ in history at university to become a teacher.","opts":["minor","refer","appreciate","major"],"ans":3,"source":"AI生成","rat":"major 取“主修（专业）”的生义（熟义是“主要的”），major in history。minor 副修；refer 提到；appreciate 感激，均不符。"},
+    {"q":"When we ___ to 'culture', we mean the shared beliefs of a group.","opts":["refer","connect","express","appreciate"],"ans":0,"source":"AI生成","rat":"refer to（指的是）符合“当我们说‘文化’时，指的是……”。connect 连接；express 表达；appreciate 感激，均不符。"},
+    {"q":"Learning a foreign language helps you build ___ with people worldwide.","opts":["characters","connections","attitudes","expressions"],"ans":1,"source":"AI生成","rat":"build connections（建立联系）派生自 connect，符合“与世界各地的人建立联系”。characters 汉字/角色；attitudes 态度；expressions 表达，均不符。"},
+    {"q":"English is becoming more and more ___ as the world becomes connected.","opts":["native","fluent","global","symbolic"],"ans":2,"source":"AI生成","rat":"global（全球的）符合“随着世界互联，英语越来越国际化”。native 母语的；fluent 流利的；symbolic 象征性的，均不符。"},
+    {"q":"She ___ her own way of memorizing words by making up funny stories.","opts":["struggled","referred","connected","developed"],"ans":3,"source":"AI生成","rat":"develop（形成/摸索出）符合“形成自己的记单词方法”。struggle 挣扎；refer 提到；connect 连接，均不符。"},
+    {"q":"Please ___ to the dictionary if you don't know the meaning of a word.","opts":["refer","connect","express","appreciate"],"ans":0,"source":"AI生成","rat":"refer to 取“查阅”的生义，refer to the dictionary（查字典）。connect 连接；express 表达；appreciate 感激，均不符。"},
+    {"q":"Speaking a ___ language gives you a big advantage when living abroad.","opts":["fluent","native","global","major"],"ans":1,"source":"AI生成","rat":"native language（母语）符合“在国外生活有母语优势”。fluent 修饰人不修饰 language；global 全球的；major 主修的，均不符。"},
+    {"q":"I would ___ it very much if you could reply to my letter soon.","opts":["express","struggle","appreciate","symbolize"],"ans":2,"source":"AI生成","rat":"appreciate it if...（如果……将不胜感激）是固定表达，appreciate 接 it 很固定。express 表达；struggle 挣扎；symbolize 象征，均不符。"},
+    {"q":"Language ___ often appear when students from different countries first meet.","opts":["symbols","systems","struggles","barriers"],"ans":3,"source":"AI生成","rat":"language barriers（语言障碍）是固定搭配，符合“初次见面沟通困难”。symbols 象征；systems 系统；struggles 挣扎，均不符“障碍”。"}
+  ]
+}

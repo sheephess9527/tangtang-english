@@ -1,0 +1,53 @@
+{
+  "title": "Making a Difference (创造不同)",
+  "msg": "糖糖，伟人创造不同，你也可以！搞懂“It作形式宾语”，你的句子结构会变得像伟人一样沉稳有力！",
+  "words": [
+    {"w":"moral","m":"adj.道德的","d":"morality n.","ex":"The story teaches an important moral: honesty is always the best policy.","exCn":"这个故事传授了一个重要的道理：诚实永远是最好的处世之道。"},
+    {"w":"virtue","m":"n.美德","d":"a man of virtue","ex":"Patience is a virtue that helps you succeed in the long run.","exCn":"耐心是一种美德，从长远来看有助于你走向成功。"},
+    {"w":"scholarship","m":"n.奖学金","d":"scholar n.","ex":"She won a full scholarship to study at a top university abroad.","exCn":"她获得了出国留学顶尖大学的全额奖学金。"},
+    {"w":"contribution","m":"n.贡献","d":"contribute v.","ex":"He made a great contribution to the field of medicine by developing a new vaccine.","exCn":"他通过研发一种新疫苗，为医学领域作出了巨大贡献。"},
+    {"w":"charity","m":"n.慈善","d":"charitable adj.","ex":"She donates a part of her income to charity every month.","exCn":"她每个月都会将一部分收入捐献给慈善机构。"},
+    {"w":"principle","m":"n.原则","d":"in principle","ex":"He refused to lie even under pressure because it was against his principles.","exCn":"即使承受压力，他也拒绝说谎，因为这违背了他的原则。"},
+    {"w":"tough","m":"adj.艰苦的","d":"tough task","ex":"The road to success is tough, but those who persist will eventually succeed.","exCn":"通往成功的道路是艰难的，但坚持不懈的人终将成功。"},
+    {"w":"overcome","m":"v.克服","d":"overcome difficulty","ex":"She worked hard to overcome her fear of public speaking.","exCn":"她努力克服对公开演讲的恐惧。"},
+    {"w":"willing","m":"adj.乐意的","d":"be willing to","ex":"He was willing to help his classmates even when he was tired.","exCn":"即使在疲惫的时候，他也乐意帮助同学。"},
+    {"w":"retire","m":"v.退休","d":"retirement n.","ex":"After 40 years of teaching, she finally retired at the age of 65.","exCn":"在从教40年后，她终于在65岁时退休了。"}
+  ],
+  "l2": [
+    {"w":"case","m":"熟义:箱子；生义:案例/情况"},
+    {"w":"describe","m":"派生: description(描写)"},
+    {"w":"generous","m":"派生: generosity(慷慨)"},
+    {"w":"kind","m":"派生: kindness(仁慈)"}
+  ],
+  "grammar": [
+    {"t":"主语从句","r":"句首引导词作主语或宾语，填 What。","p":"What we need is more time."},
+    {"t":"It 作形式宾语","r":"find/make/think it adj to do sth。真正的宾语是后面的 to do，it 不能省。","p":"I find it difficult to learn English well."},
+    {"t":"devote...to doing","r":"to是介词，必须接doing！同理的还有contribute to。","p":"He devoted all his life to helping the poor."}
+  ],
+  "sentences": [
+    {"e":"He is not only a successful scholar but also a man of great virtue.","z":"他不仅是成功学者，还是高德之人。"},
+    {"e":"He faced the challenge with determination.","z":"他坚定地面对挑战。"}
+  ],
+  "questions": [
+    {"q":"Modern technology has made ___ possible for us to study online.","opts":["it","that","this","them"],"ans":0,"source":"AI生成","rat":"make it + adj + to do 中 it 作形式宾语，真正宾语是后面的不定式，不可省。that、this、them 均不能作此形式宾语。"},
+    {"q":"We all find ___ important to help those in need around us.","opts":["that","it","this","what"],"ans":1,"source":"AI生成","rat":"find it + adj + to do 中 it 作形式宾语，真正宾语是 to do。that、this、what 不能作此形式宾语，均不符。"},
+    {"q":"He devoted almost all his free time to ___ children in poor areas.","opts":["help","helped","helping","to help"],"ans":2,"source":"AI生成","rat":"devote...to 中 to 是介词，后接动名词 helping。help 原形；helped 过去式；to help 不定式，均不符“介词+doing”。"},
+    {"q":"She has contributed greatly to ___ the lives of poor villagers.","opts":["improve","improved","to improve","improving"],"ans":3,"source":"AI生成","rat":"contribute to 中 to 是介词，后接动名词 improving。improve 原形；improved 过去式；to improve 不定式，均不符。"},
+    {"q":"___ we need most at present is patience and confidence.","opts":["What","That","Which","It"],"ans":0,"source":"AI生成","rat":"主语从句中 need 缺宾语，用 What。That、Which、It 不能引导缺宾语的主语从句，均不符。"},
+    {"q":"___ surprised everyone was that the shy boy won the speech contest.","opts":["That","What","Which","It"],"ans":1,"source":"AI生成","rat":"主语从句中 surprised 缺主语，用 What。That 从句不缺成分；Which、It 不引导此结构，均不符。"},
+    {"q":"She is always ___ to help others whenever they are in trouble.","opts":["tough","moral","willing","ancient"],"ans":2,"source":"AI生成","rat":"be willing to do（乐意做）符合“乐于助人”。tough 艰难；moral 道德的；ancient 古老的，均不搭配此结构。"},
+    {"q":"He won a full ___ to study at one of the best universities.","opts":["virtue","charity","principle","scholarship"],"ans":3,"source":"AI生成","rat":"scholarship（奖学金）符合“获全额奖学金深造”。virtue 美德；charity 慈善；principle 原则，均不符。"},
+    {"q":"Honesty is a ___ that we should keep all through our lives.","opts":["virtue","scholarship","charity","principle"],"ans":0,"source":"AI生成","rat":"virtue（美德）符合“诚实是应终生保持的美德”。scholarship 奖学金；charity 慈善；principle 原则，均不如 virtue 贴切。"},
+    {"q":"He made a great ___ to the development of his hometown.","opts":["scholarship","contribution","charity","principle"],"ans":1,"source":"AI生成","rat":"make a contribution to（为……做贡献）符合“为家乡发展做贡献”。scholarship 奖学金；charity 慈善；principle 原则，均不符。"},
+    {"q":"She gives part of her income to ___ to help homeless children.","opts":["virtue","scholarship","charity","fortune"],"ans":2,"source":"AI生成","rat":"give to charity（捐给慈善机构）符合“帮助无家可归的孩子”。virtue 美德；scholarship 奖学金；fortune 财富，均不符。"},
+    {"q":"A good leader should always stick to his ___ and never cheat.","opts":["scholarships","charities","virtues","principles"],"ans":3,"source":"AI生成","rat":"stick to one's principles（坚守原则）符合“好领导不欺骗”。scholarships 奖学金；charities 慈善机构；virtues 美德（语义近但 stick to principles 更固定），均不如 principles 贴切。"},
+    {"q":"It was a ___ task, but he never gave up halfway.","opts":["tough","moral","willing","generous"],"ans":0,"source":"AI生成","rat":"a tough task（艰巨的任务）符合“他从未中途放弃”。moral 道德的；willing 乐意的；generous 慷慨的，均不符。"},
+    {"q":"With great effort, he finally ___ all the difficulties in his way.","opts":["retired","overcame","contributed","devoted"],"ans":1,"source":"AI生成","rat":"overcome difficulties（克服困难），过去式 overcame，符合语境。retire 退休；contribute 贡献；devote 致力于，均不符。"},
+    {"q":"After working for forty years, the old doctor decided to ___.","opts":["overcome","devote","retire","contribute"],"ans":2,"source":"AI生成","rat":"retire（退休）符合“工作四十年后决定退休”。overcome 克服；devote 致力于；contribute 贡献，均不符。"},
+    {"q":"In ___ a difficult one, he should still treat every patient with care.","opts":["point","virtue","charity","case"],"ans":3,"source":"AI生成","rat":"case 取“情况/案例”的生义（熟义是“箱子”），in case of a difficult one 指“遇到困难情况”。point 点；virtue 美德；charity 慈善，均不符。"},
+    {"q":"The teacher gave a clear ___ of how to solve the maths problem.","opts":["description","describe","described","describing"],"ans":0,"source":"AI生成","rat":"description（名词：描述/说明）派生自 describe，a clear description of。describe 动词；described 过去分词；describing 分词，均不作名词。"},
+    {"q":"His ___ to strangers in need has won him great respect.","opts":["generous","generosity","generously","generousness"],"ans":1,"source":"AI生成","rat":"generosity（名词：慷慨）派生自 generous，one's generosity to。generous 形容词；generously 副词；generousness 非常用词，均不作名词。"},
+    {"q":"The old lady was known for her ___ to everyone in the village.","opts":["kind","kindly","kindness","kinder"],"ans":2,"source":"AI生成","rat":"kindness（名词：仁慈）派生自 kind，be known for one's kindness。kind 形容词；kindly 副词；kinder 比较级，均不作名词。"},
+    {"q":"It is our duty to make a ___ to building a better society.","opts":["scholarship","principle","charity","contribution"],"ans":3,"source":"AI生成","rat":"make a contribution to（为……做贡献）符合“建设更好的社会”，to 是介词。scholarship 奖学金；principle 原则；charity 慈善，均不符。"}
+  ]
+}

@@ -210,6 +210,7 @@ test.describe('with service workers disabled', () => {
     await expect(main.getByText(/未作答 11 题/)).toBeVisible();
     await expect(main.getByText('解析：' + firstUnit.cloze.qs[0].rat)).toBeVisible();
     await expect.poll(async () => (await cards())?.map(card => card.mockKey)).toEqual(['B1-1:grammar-2', 'B1-1:reading-1', 'B1-1:seven-1']);
+    expect((await cards()).map(card => card.id)).toEqual(['mock:B1-1:grammar-2', 'mock:B1-1:reading-1', 'mock:B1-1:seven-1']);
     const [original] = await cards();
     expect(original).toMatchObject({ unitKey: 'B1-1', srsBox: 1, lapses: 1, wrongOpt: 'wrong', correctOpt: 'confusing' });
 

@@ -3645,14 +3645,14 @@ Which option best expresses its meaning?`,
             const syncMockMistakes = (mistakes) => {
                 const ts = Date.now();
                 const cards = mistakes.map(card => ({
-                    ...card, id: ts + Math.random(), ts, srsBox: 1, srsDue: ts + 3 * SRS_DAY, cleared: false, lapses: 1,
+                    ...card, id: 'mock:' + card.mockKey, ts, srsBox: 1, srsDue: ts + 3 * SRS_DAY, cleared: false, lapses: 1,
                 }));
                 const byKey = new Map(cards.map(card => [card.mockKey, card]));
                 setMistakeBank(prev => {
                     const existing = new Set(prev.map(card => card.mockKey));
                     return [...cards.filter(card => !existing.has(card.mockKey)), ...prev.map(card => {
                         const next = byKey.get(card.mockKey);
-                        return next ? { ...card, ...next, id: card.id, clearedAt: null, lapses: (card.lapses || 1) + 1 } : card;
+                        return next ? { ...card, ...next, clearedAt: null, lapses: (card.lapses || 1) + 1 } : card;
                     })];
                 });
             };

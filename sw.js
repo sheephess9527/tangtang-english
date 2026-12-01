@@ -1,5 +1,5 @@
 // 糖糖提分通 Service Worker：离线可用 + 本地资源缓存
-const CACHE = 'tt-cache-v7-capped-pwa-icons';
+const CACHE = 'tt-cache-v8-pwa-icons';
 const NAVIGATION_TIMEOUT = 3000;
 // 运行时缓存上限（不含预缓存清单和单元数据），超出时删最早写入的条目
 const RUNTIME_MAX_ENTRIES = 30;
@@ -13,6 +13,7 @@ const PRECACHE = [
     '/app.js',
     '/tailwind.css',
     '/manifest.json',
+    '/favicon.ico',
     '/apple-touch-icon.png',
     '/icon-192.png',
     '/icon-512.png',

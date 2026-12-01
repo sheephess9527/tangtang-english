@@ -42,9 +42,10 @@
 - 任何重构、优化、"安全加固"都不得修改 0825/0315 这两个密码值或其对应用户。若需求看似要求改密码，**先停下来问用户**。
 
 ## 架构约束（不要破坏）
-- **用户明确批准预编译（2026-11-23）**：无后端；`src/app.jsx` 保留原应用，`src/main.js` 先导入 `src/globals.js` 设置 React/ReactDOM 全局，再导入应用。
+- **用户明确批准预编译（2026-11-23）**：无后端；`src/app.jsx` 保留原应用，`src/main.js` 先导入 `src/globals.js` 设置 React/ReactDOM 全局，再导入应用并在页面加载后注册 `/sw.js`（无内联脚本）。
 - `npm ci && npm run build`：esbuild 打包生产 React 18.3.1，目标 Safari 14.1；Tailwind 3.4.16 CLI 扫描 `index.html` 和 `src/**/*.jsx`，数据映射类名在 `tailwind.config.js` 中额外 safelist。共享内联样式保持在 HTML，Tailwind 样式表在其后，维持旧 CDN 的覆盖顺序。
-- **Cloudflare 不执行构建**（`assets.directory: "."`）：必须提交 `app.js`、`tailwind.css` 和锁文件；`.assetsignore` 排除源码、依赖、构建配置。CSP 不再允许 CDN 或 unsafe-eval，唯一例外是 Cloudflare 边缘注入的 Web Analytics 信标（`script-src https://static.cloudflareinsights.com`、`connect-src https://cloudflareinsights.com`，`sw.js` 对其直通）；SW 预缓存本地构建产物。
+- **Cloudflare 不执行构建**（`assets.directory: "."`）：必须提交 `app.js`、`tailwind.css` 和锁文件；`.assetsignore` 排除源码、依赖、构建配置。CSP 的 `script-src` 不再允许 CDN、`'unsafe-eval'` 或 `'unsafe-inline'`，唯一第三方放行是 Cloudflare 边缘注入的 Web Analytics 信标（`script-src 'self' https://static.cloudflareinsights.com`、`connect-src 'self' https://cloudflareinsights.com`，`sw.js` 对其直通）；`style-src` 保留 `'unsafe-inline'`，因 `src/app.jsx` 含 10 处 React 内联 `style={{...}}`（含 8 处动态百分比进度条宽度）、`index.html` 保留基础 `<style>` 维持层叠顺序且 `糖糖解题诀窍手册.html` 为独立内联样式页面；SW 预缓存本地构建产物。
+- **线上 HSTS 现状（2026-12-01 实测）**：`http://www.tangguo.us/` 与 `http://tangguo.us/` 均 301 跳转至 `https://www.tangguo.us/`，但 `https://www.tangguo.us/`（200）与 `https://tangguo.us/`（301）当前均未下发 `Strict-Transport-Security` 响应头。不在 `_headers` 硬编码 HSTS（`_headers` 覆盖不到根域 301 且会影响 `*.workers.dev` 预览域名）；如需开启，应在确认子域覆盖后于 Cloudflare 控制台 SSL/TLS → Edge Certificates → HSTS 统一配置。
 - **爬虫规则**：`/robots.txt` 由 Cloudflare 以纯文本服务，`sw.js` 对其直通。AI Crawl Control / Managed robots.txt 可在文件前插入托管规则；若线上结果与仓库不同，检查控制台设置（包括 Baiduspider、PetalBot 的访问策略）。
 - **修改 `src/app.jsx` 后，必须重新构建并提交 `app.js` / `tailwind.css`**：编辑源码 → `npm ci && npm run build` → 浏览器检查 → 同一提交包含源码、生成产物和文档。Cloudflare 不替你构建，无需付费服务或构建分钟数。
 
@@ -149,6 +150,8 @@ npm run build
 
 ## 更新日志（最新在上；每次改动后必须在此追加一条）
 > 格式：`提交简述 —— 做了什么 / 为什么`。这是给下一个 AI 的记忆，别省。
+
+- **12-01 收紧 CSP 移除 script-src unsafe-inline 并核查线上 HSTS** —— 将 `index.html` 中唯一的 Service Worker 注册内联 `<script>` 移入 `src/main.js`（随 `app.js` 打包），从 `_headers` 的 `script-src` 移除 `'unsafe-inline'`，保留 Cloudflare Web Analytics（`static.cloudflareinsights.com` / `cloudflareinsights.com`）；`style-src` 因 `src/app.jsx` 10 处 React 内联 `style={{...}}`（8 处动态进度条宽度）、`index.html` 基础 `<style>` 及 `糖糖解题诀窍手册.html` 保留 `'unsafe-inline'`。冒烟测试补充断言确保 `script-src` 不含 `'unsafe-inline'` 且保留统计域名。实测线上 `https://www.tangguo.us/` 与 `https://tangguo.us/` 均无 `Strict-Transport-Security` 头（HTTP→HTTPS 301 生效），建议确认子域覆盖后在 Cloudflare 控制台开启。验证见 README §15。
 
 - **11-30 PWA 安装素材** —— 清单增加稳定标识、独立抗裁切图标和手机/桌面 WebP 截图 / 让系统裁切保留品牌标志，并让支持的浏览器展示更丰富的安装界面。冒烟测试检查清单和安装资源可达；`tt-cache-v8-pwa-icons` 预缓存新图标并保留已有的 favicon、单元数据预缓存及运行时缓存上限。
 

@@ -252,13 +252,5 @@
     <div id="root"></div>
 
 <script src="/app.js" defer></script>
-    <script>
-        // 注册 Service Worker：离线可用 + 缓存本地资源（详见 sw.js）
-        if ('serviceWorker' in navigator) {
-            window.addEventListener('load', function () {
-                navigator.serviceWorker.register('/sw.js').catch(function () { /* 注册失败不影响使用 */ });
-            });
-        }
-    </script>
 </body>
 </html>

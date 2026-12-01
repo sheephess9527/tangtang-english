@@ -276,6 +276,8 @@ npm run test:sw
 
 ## 15. 更新日志
 
+- **2026-12-01 · 站点地图与无脚本提示（优化项 11）**：将 `sitemap.xml` 的首页 `lastmod` 更新为 2026-12-01；首页在 JavaScript 禁用时显示中文提示，引导访客启用 JavaScript 并刷新，或换用新版浏览器。
+
 - **2026-12-01 · 收紧 CSP 移除 `script-src 'unsafe-inline'` 并核查线上 HSTS（优化项 12）**：将 `index.html` 末尾唯一的 Service Worker 注册内联 `<script>` 移入 `src/main.js`（随 `hashed-assets/app.*.js` 打包，支持 `readyState === 'complete'` 兜底），在 `_headers` 中将 `script-src` 收紧为 `'self' https://static.cloudflareinsights.com`（移除 `'unsafe-inline'`，继续保留 Cloudflare Web Analytics 与 `connect-src 'self' https://cloudflareinsights.com`）。检查 `style-src`：`src/app.jsx` 含 10 处 React `style={{...}}`（其中 8 处为进度条动态百分比宽度，另 2 处为背景变量与底部安全区），同时 `index.html` 保留基础 `<style>` 维持与 `tailwind.css` 的层叠顺序、`糖糖解题诀窍手册.html` 为独立内联样式文档，因此 `style-src` 保留 `'self' 'unsafe-inline'`。实测线上 `https://www.tangguo.us/`（200）与 `https://tangguo.us/`（301）均无 `Strict-Transport-Security` 响应头（HTTP→HTTPS 301 正常），建议确认子域覆盖后在 Cloudflare 控制台开启 HSTS。验证：`npm run build`、`npm run test:smoke`（全过，新增 `script-src` 不含 `'unsafe-inline'` 且保留统计域名断言）、`npm run test:sw`（通过），以及 Playwright 注入 Cloudflare 信标脚本遍历核心页面 0 条 CSP 违规、手动注入内联脚本被 `script-src-elem: inline` 拦截。
 
 - **2026-12-01 · JS/CSS 内容哈希与缓存**：构建生成 `hashed-assets/`，同步更新页面引用、SW 预缓存路径和缓存名后缀，并移除旧产物。Cloudflare 将哈希资源标为一年不可变缓存，页面和 SW 仍须重新验证；CI 检查提交产物与重新构建的结果一致。

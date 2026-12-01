@@ -17,6 +17,7 @@
 - 因此：不要在文案里承诺提分幅度；不要把旧年份的命题习惯当作未来考试规律；"浙江卷"相关表述应可核对（浙江省教育考试院 https://www.zjzs.net/col/col17/ ）。
 
 ## 功能全景（当前网站做了什么，按用户动线）
+- **无脚本提示**：禁用 JavaScript 时，首页 `index.html` 的 `<noscript>` 显示中文提示，引导访客启用 JavaScript 并刷新，或换用新版浏览器。
 - **弱网与离线打开**：首次成功加载后，页面可离线打开；导航优先用网络，等待约 3 秒后可回退到该网址或首页的缓存，没有缓存则继续等网络。离线缓存有上限（预缓存和单元 JSON 以外最多 30 条，同一文件不因查询串重复存）。
 - **PWA 安装**：清单用 `id: "/"` 保持安装身份稳定，提供独立的通用与抗裁切图标；支持丰富安装界面的浏览器可按需展示手机今日任务和桌面单词闯关截图。
 - **单元内容按需加载**：登录首屏只带单元索引；进入学习后按当前功能加载所需单元的笔记与题库。核心单元加载失败可重试；跨单元复习、薄弱单元和报告的补充内容按需加载，缺失时不阻塞页面。错题库可直接使用本地保存的错题。Service Worker 安装时分批预缓存全部 35 单元，完成后未打开过的单元也可离线学习。
@@ -151,6 +152,8 @@ npm run build
 
 ## 更新日志（最新在上；每次改动后必须在此追加一条）
 > 格式：`提交简述 —— 做了什么 / 为什么`。这是给下一个 AI 的记忆，别省。
+
+- **12-01 站点地图与无脚本提示（优化项 11）** —— 将 `sitemap.xml` 的首页 `lastmod` 更新为 2026-12-01，并在首页加入中文 `<noscript>` 提示 / 让搜索引擎获知首页更新，也让无法运行 JavaScript 的访客知道如何继续。
 
 - **12-01 收紧 CSP 移除 script-src unsafe-inline 并核查线上 HSTS** —— 将 `index.html` 中唯一的 Service Worker 注册内联 `<script>` 移入 `src/main.js`（随 `hashed-assets/app.*.js` 打包），从 `_headers` 的 `script-src` 移除 `'unsafe-inline'`，保留 Cloudflare Web Analytics（`static.cloudflareinsights.com` / `cloudflareinsights.com`）；`style-src` 因 `src/app.jsx` 10 处 React 内联 `style={{...}}`（8 处动态进度条宽度）、`index.html` 基础 `<style>` 及 `糖糖解题诀窍手册.html` 保留 `'unsafe-inline'`。冒烟测试补充断言确保 `script-src` 不含 `'unsafe-inline'` 且保留统计域名。实测线上 `https://www.tangguo.us/` 与 `https://tangguo.us/` 均无 `Strict-Transport-Security` 头（HTTP→HTTPS 301 生效），建议确认子域覆盖后在 Cloudflare 控制台开启。验证见 README §15。
 

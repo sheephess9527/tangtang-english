@@ -56,9 +56,11 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 | `package.json` / `package-lock.json` | 固定依赖版本和生产构建命令。 |
 | `app.js` / `tailwind.css` | **须提交的生产构建产物**，Cloudflare 直接服务。 |
 | `.assetsignore` | 不对外服务源码、依赖和构建配置。 |
-| `manifest.json` | PWA 清单（名称、图标、`display: standalone`、主题色 `#6366f1`）。 |
+| `manifest.json` | PWA 清单（稳定标识 `id: "/"`、名称、图标、安装截图、`display: standalone`、主题色 `#6366f1`）。 |
 | `apple-touch-icon.png` (180²) | iOS 主屏幕图标。 |
-| `icon-192.png` / `icon-512.png` | PWA / Android 图标（`purpose: any maskable`）。 |
+| `icon-192.png` / `icon-512.png` | 通用 PWA 图标（`purpose: any`）。 |
+| `icon-maskable-192.png` / `icon-maskable-512.png` | 适配系统裁切的独立 PWA 图标（`purpose: maskable`）。 |
+| `screenshot-mobile.webp` / `screenshot-desktop.webp` | 支持丰富安装界面的浏览器按需加载：移动端今日任务（540×1080）、桌面端单词闯关（1280×800）。 |
 | `favicon.ico` (16² / 32² / 48²) | 浏览器标签页图标，首页显式引用。 |
 | `sw.js` | **Service Worker**：安装时先预缓存页面、图标及本地 JS/CSS，再分批预缓存单元 JSON；后续在线导航成功时在后台只补下载缺失的单元。单元数据缓存优先，未命中时联网并回填。其他本站资源网络优先，失败回退缓存；导航约 3 秒后也可回退到该网址的缓存或首页缓存，无缓存则继续等网络。跨域请求（有道音频、统计信标脚本）一律直通不缓存；运行时缓存键去掉查询串，只存成功响应，预缓存和单元 JSON 以外最多 30 条，超出删最早写入的；HTML 预缓存保留 `cache: 'reload'` 和 `Accept: text/html`。 |
 | `_headers` | Cloudflare 静态资源安全响应头：脚本和连接默认仅允许本站，另外只放行 Cloudflare Web Analytics（`script-src https://static.cloudflareinsights.com`、`connect-src https://cloudflareinsights.com`）；保留必要内联脚本/样式及有道音频，不允许动态代码求值。 |
@@ -165,7 +167,7 @@ git add src/app.jsx app.js tailwind.css README.md CLAUDE.md
 
 ### CI 与浏览器冒烟测试
 
-GitHub Actions 在每个 PR 和推送到 `main` 时使用 Node.js 22 运行：按锁文件安装依赖并构建，确认已提交的 `app.js` / `tailwind.css` 与构建结果一致，然后用 Chromium 验证首页、登录、今日任务及零控制台错误 / CSP 违规，并用 `npm run test:sw` 检查 Service Worker 缓存键不带查询串、运行时条目不超过上限且预缓存保留。测试只访问本地站点，使用仓库 `_headers` 中的安全响应头，不需要部署、线上账号资料或 CI 密钥。
+GitHub Actions 在每个 PR 和推送到 `main` 时使用 Node.js 22 运行：按锁文件安装依赖并构建，确认已提交的 `app.js` / `tailwind.css` 与构建结果一致，然后验证 PWA 清单和安装资源返回 HTTP 200，并用 Chromium 验证首页、登录、今日任务、单元按需加载和离线练习，以及零控制台错误 / CSP 违规。`npm run test:sw` 另查 Service Worker 缓存键不带查询串、运行时条目不超过上限且预缓存保留。测试只访问本地站点，使用仓库 `_headers` 中的安全响应头，不需要部署、线上账号资料或 CI 密钥。
 
 ```bash
 npm ci && npm run build
@@ -189,7 +191,8 @@ npm run test:sw
 
 主屏幕图标用 **Python + Pillow** 程序化生成（高分辨率超采样后缩放）：深靛蓝→紫罗兰→暖玫红对角渐变 + 左上光源 + 暗角 + 顶部高光 + 立体圆角字母"T" + 投影 + 右上四角星 + 双层细圆环。全幅满版无透明（iOS 自己做圆角遮罩）。
 - 生成方式：`pip install Pillow`，渲染 master 2048px，导出 180/192/512。
-- 改图标后**文件名保持不变**（`apple-touch-icon.png`/`icon-192.png`/`icon-512.png`），这样 `index.html` 和 `manifest.json` 的引用不用动。
+- 改图标后**文件名保持不变**（`apple-touch-icon.png`、`icon-192.png`、`icon-512.png` 和 `icon-maskable-*.png`），这样 `index.html` 和 `manifest.json` 的引用不用动。
+- Maskable 图标使用不透明底色，字母 T 与星星放在中心直径 80% 的安全圆内；它们和通用图标一起预缓存，安装截图不预缓存。
 - 更新 `icon-512.png` 后，用 Pillow 从它重新导出 16/32/48 像素的 `favicon.ico`（`bitmap_format="bmp"`），保留路径 `/favicon.ico`。
 - ⚠️ iOS 对已添加到主屏的图标缓存极强：用户需**删除旧图标→重新"添加到主屏幕"**才能看到新图标。
 
@@ -269,6 +272,8 @@ npm run test:sw
 > 开发者寄语："找准单词记忆、短语掌握、句型掌握、阅读找答案的诀窍，反复利用好网站，就能快速提分。" 请带着"帮一个真实的高一学生提分"的目标来做每一处改动。
 
 ## 15. 更新日志
+
+- **2026-11-30 · PWA 安装素材**：清单固定 `id: "/"`，分开声明通用图标和抗裁切图标，并加入手机、桌面实拍 WebP 截图（各约 33 KB），供浏览器丰富安装界面；冒烟测试覆盖清单、启动页及安装图片的 HTTP 200 响应。
 
 - **2026-11-30 · 浏览器标签页图标**：从现有站点图标生成 `/favicon.ico`，避免浏览器请求该路径时收到 404；首页显式引用，Service Worker 将其加入预缓存，冒烟测试检查 HTTP 200、图标 MIME 类型与 ICO 文件签名。
 

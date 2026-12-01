@@ -111,7 +111,12 @@ test('homepage login opens Today’s Tasks without console or CSP errors', async
 
   const response = await page.goto(origin);
   expect(response.status()).toBe(200);
-  expect(response.headers()['content-security-policy']).toBeTruthy();
+  const csp = response.headers()['content-security-policy'];
+  expect(csp).toBeTruthy();
+  const scriptSrc = csp.split(';').map((directive) => directive.trim()).find((directive) => directive.startsWith('script-src '));
+  expect(scriptSrc).toContain('https://static.cloudflareinsights.com');
+  expect(scriptSrc).not.toContain("'unsafe-inline'");
+  expect(csp).toContain('https://cloudflareinsights.com');
   await expect(page.getByRole('heading', { name: '糖糖提分通' })).toBeVisible();
   await expect(page.getByRole('heading', { name: '糖糖提分通需要 JavaScript' })).toBeHidden();
 

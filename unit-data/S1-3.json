@@ -1,0 +1,53 @@
+{
+  "title": "Fascinating Parks (迷人的公园)",
+  "msg": "糖糖，去国家公园漫步吧！注意“-ing形式作主语”的用法，用它开头的句子会让阅卷老师眼前一亮哦！",
+  "words": [
+    {"w":"fascinating","m":"adj.迷人的","d":"fascinate v.","ex":"The history of ancient Egypt is absolutely fascinating to many people.","exCn":"古埃及的历史对很多人来说是极其迷人的。"},
+    {"w":"preserve","m":"v.保护","d":"preservation n.","ex":"The local community is working hard to preserve the old town's traditional look.","exCn":"当地社区正在努力保护古城的传统风貌。"},
+    {"w":"observe","m":"v.观察/遵守","d":"observation n.","ex":"Scientists observe the behaviour of animals to understand their daily lives.","exCn":"科学家们通过观察动物的行为来了解它们的日常生活。"},
+    {"w":"visible","m":"adj.可见的","d":"invisible 反义","ex":"On a clear night, thousands of stars are visible to the naked eye.","exCn":"在晴朗的夜晚，肉眼可以看到数千颗星星。"},
+    {"w":"appeal","m":"v.吸引","d":"appeal to sb","ex":"The idea of travelling the world has always appealed to her.","exCn":"周游世界的想法对她来说一直很有吸引力。"},
+    {"w":"prohibit","m":"v.禁止","d":"prohibit from","ex":"Mobile phones are prohibited in the examination room.","exCn":"考场内禁止携带手机。"},
+    {"w":"broad","m":"adj.宽阔的","d":"broaden v.","ex":"She has a broad knowledge of history that impresses everyone she meets.","exCn":"她拥有渊博的历史知识，令所有见过她的人都印象深刻。"},
+    {"w":"accompany","m":"v.陪伴","d":"company n.","ex":"Her mother offered to accompany her to the hospital.","exCn":"她的母亲主动提出陪她去医院。"},
+    {"w":"wander","m":"v.漫步","d":"wander around","ex":"He loved to wander through the old streets without any particular destination.","exCn":"他喜欢漫无目的地在老街上游荡。"},
+    {"w":"theme","m":"n.主题","d":"theme park","ex":"The theme of the novel is the importance of friendship and loyalty.","exCn":"这部小说的主题是友谊与忠诚的重要性。"}
+  ],
+  "l2": [
+    {"w":"cycle","m":"熟义:循环；生义:骑自行车"},
+    {"w":"remote","m":"熟义:遥远的；生义:偏僻的"},
+    {"w":"sharp","m":"熟义:锋利的；生义:急剧的/严厉的"},
+    {"w":"bless","m":"搭配: be blessed with(有幸拥有)"}
+  ],
+  "grammar": [
+    {"t":"-ing 形式作主语的高级变身","r":"动词不能光秃秃地作主语，要变成 -ing（Reading is fun）或不定式 to do（To read is fun），两者都可以，-ing 更常用。作主语时谓语用单数。太长时常用形式主语：It is important to protect the environment.","p":"Protecting the environment is our duty."},
+    {"t":"preserve / protect / conserve 辨析","r":"preserve 强调保持原样(古迹/公园)，protect 防御危险，conserve 节约(水/能源)。","p":"preserve the national park."},
+    {"t":"prohibit sb from doing","r":"禁止某人做某事，prohibit/ban 后面的 from 不能省（不能说 prohibit sb doing）。可省 from 的是 prevent：prevent sb (from) doing。","p":"Visitors are prohibited from feeding the animals."}
+  ],
+  "sentences": [
+    {"e":"Walking in the park, we were struck by its breathtaking beauty.","z":"走在公园里，我们被它的美景迷住了。"},
+    {"e":"Protecting the environment is our common responsibility.","z":"保护环境是我们的共同责任。"}
+  ],
+  "questions": [
+    {"q":"___ the natural environment is the responsibility of every citizen.","opts":["Protecting","Protect","Protected","Protects"],"ans":0,"source":"AI生成","rat":"动词作主语要变成动名词或不定式，四个选项里只有动名词 Protecting 可用；作主语时谓语用单数 is。Protect 原形、Protected 过去分词、Protects 第三人称单数均不能作主语。"},
+    {"q":"___ in a national park can help us get close to nature.","opts":["Wander","Wandering","Wandered","To wandering"],"ans":1,"source":"AI生成","rat":"动词作主语要变成动名词或不定式，本题选项中只有动名词 Wandering（漫步）可用。Wander 原形；Wandered 过去分词；To wandering 结构错误，均不能作主语。"},
+    {"q":"___ wildlife from danger requires everyone to obey the park rules.","opts":["Preserve","Preserved","Preserving","Preserves"],"ans":2,"source":"AI生成","rat":"动词作主语要变成动名词或不定式，本题选项中只有动名词 Preserving（保护）可用。Preserve 原形；Preserved 过去分词；Preserves 第三人称单数，均不能作主语。"},
+    {"q":"In this national park, visitors are prohibited from ___ the wild animals.","opts":["feed","fed","to feed","feeding"],"ans":3,"source":"AI生成","rat":"prohibit sb from doing（禁止某人做某事），用动名词 feeding。feed 原形；fed 过去分词；to feed 不定式，均不符。"},
+    {"q":"Visitors are prohibited from ___ pictures inside the ancient temple.","opts":["taking","take","took","to take"],"ans":0,"source":"AI生成","rat":"prohibit...from doing；用动名词 taking（拍照）。take 原形；took 过去式；to take 不定式，均不符。"},
+    {"q":"With its beautiful scenery, the park ___ to thousands of tourists each year.","opts":["prohibits","appeals","observes","accompanies"],"ans":1,"source":"AI生成","rat":"appeal to（吸引）符合“公园吸引游客”。prohibit 禁止；observe 观察；accompany 陪伴，均不符。"},
+    {"q":"We were all deeply attracted by the ___ scenery of the national park.","opts":["fascinated","fascination","fascinating","fascinate"],"ans":2,"source":"AI生成","rat":"修饰事物 scenery 用 -ing 形容词 fascinating（迷人的）。fascinated 修饰人；fascination 名词；fascinate 动词，均不符。"},
+    {"q":"Strict rules were made to ___ the rare plants in the reserve.","opts":["appeal","wander","accompany","preserve"],"ans":3,"source":"AI生成","rat":"preserve（保护/保存）符合“保护保护区里的珍稀植物”。appeal 吸引；wander 漫步；accompany 陪伴，均不符。"},
+    {"q":"Tourists must ___ all the rules when they visit the protected forest.","opts":["observe","appeal","wander","prohibit"],"ans":0,"source":"AI生成","rat":"observe 取“遵守”的生义，observe the rules（遵守规则）。appeal 吸引；wander 漫步；prohibit 禁止，均不符。"},
+    {"q":"The mountain peak is clearly ___ on a fine and sunny day.","opts":["broad","visible","scenic","ancient"],"ans":1,"source":"AI生成","rat":"visible（可见的）符合“晴天时山峰清晰可见”。broad 宽阔的；scenic 风景优美的；ancient 古老的，均不符。"},
+    {"q":"A ___ river runs quietly through the green valley of the park.","opts":["visible","remote","broad","sharp"],"ans":2,"source":"AI生成","rat":"a broad river（宽阔的河流）符合“静静流过山谷”。visible 可见的；remote 偏僻的；sharp 锋利的，均不符。"},
+    {"q":"A friendly guide will ___ you through the whole forest park.","opts":["prohibit","appeal","wander","accompany"],"ans":3,"source":"AI生成","rat":"accompany sb（陪伴某人）符合“向导陪你游览”。prohibit 禁止；appeal 吸引；wander 漫步，均不符。"},
+    {"q":"We spent the whole afternoon ___ around the quiet old town.","opts":["wandering","appealing","prohibiting","observing"],"ans":0,"source":"AI生成","rat":"wander around（四处漫步）符合“在古镇闲逛一下午”。appeal 吸引；prohibit 禁止；observe 观察，均不符。"},
+    {"q":"The children had great fun at the dinosaur ___ park last weekend.","opts":["broad","theme","scenic","remote"],"ans":1,"source":"AI生成","rat":"theme park（主题公园）是固定搭配，dinosaur theme park（恐龙主题公园）。broad 宽阔的；scenic 风景的；remote 偏僻的，均不符。"},
+    {"q":"He likes to ___ to work every morning to keep himself healthy.","opts":["wander","appeal","cycle","prohibit"],"ans":2,"source":"AI生成","rat":"cycle 取“骑自行车”的生义（熟义是“循环”），cycle to work（骑车上班）。wander 漫步；appeal 吸引；prohibit 禁止，均不符。"},
+    {"q":"The village is so ___ that few tourists ever find their way there.","opts":["visible","broad","fascinating","remote"],"ans":3,"source":"AI生成","rat":"remote 取“偏僻的”生义（熟义是“遥远的”），符合“很少游客能找到”。visible 可见的；broad 宽阔的；fascinating 迷人的，均不符。"},
+    {"q":"There was a ___ rise in the number of visitors during the holiday.","opts":["sharp","visible","broad","remote"],"ans":0,"source":"AI生成","rat":"sharp 取“急剧的”生义（熟义是“锋利的”），a sharp rise（急剧上升）。visible 可见的；broad 宽阔的；remote 偏僻的，均不符。"},
+    {"q":"This area is ___ with rich natural resources and beautiful scenery.","opts":["visible","blessed","broad","remote"],"ans":1,"source":"AI生成","rat":"be blessed with（有幸拥有）是固定搭配，符合“拥有丰富资源和美景”。visible 可见的；broad 宽阔的；remote 偏僻的，均不符。"},
+    {"q":"Protecting the environment is our common ___, not just the government's.","opts":["responsible","responsibly","responsibility","response"],"ans":2,"source":"AI生成","rat":"responsibility（名词：责任）符合“我们共同的责任”。responsible 形容词；responsibly 副词；response 回应，均不作此名词。"},
+    {"q":"Standing on the hilltop, we enjoyed the ___ view of the whole valley.","opts":["visible","remote","internal","fascinating"],"ans":3,"source":"AI生成","rat":"fascinating view（迷人的景色）符合“山顶俯瞰山谷美景”。visible 可见的；remote 偏僻的；internal 内部的，均不符。"}
+  ]
+}

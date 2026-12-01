@@ -1,0 +1,53 @@
+{
+  "title": "People of Achievement (杰出人物)",
+  "msg": "糖糖，这一单元我们学习的是“杰出人物”。这些伟人的品质词（如：坚持、奉献）更是读后续写中评价人物的“高级词”。",
+  "words": [
+    {"w":"crucial","m":"adj.至关重要的","d":"be crucial to","ex":"Good time management is crucial for success in high school.","exCn":"良好的时间管理对高中阶段的成功至关重要。"},
+    {"w":"commitment","m":"n.奉献/承诺","d":"commit v.","ex":"Her commitment to studying paid off when she got into her dream university.","exCn":"她对学习的投入在考入梦想大学时得到了回报。"},
+    {"w":"objective","m":"n.目标","d":"achieve objective","ex":"Setting clear objectives helps you stay focused on what matters most.","exCn":"设定明确的目标有助于你专注于最重要的事情。"},
+    {"w":"evaluate","m":"v.评估","d":"evaluation n.","ex":"Teachers evaluate students not just by test scores but also by classroom performance.","exCn":"老师不仅通过考试成绩来评估学生，还会考察他们的课堂表现。"},
+    {"w":"acknowledge","m":"v.承认","d":"acknowledgement","ex":"She acknowledged that making mistakes is a natural part of learning.","exCn":"她承认犯错是学习过程中自然而然的一部分。"},
+    {"w":"profound","m":"adj.深远的","d":"profound impact","ex":"Reading great literature can have a profound impact on how you think.","exCn":"阅读伟大的文学作品能对你的思维方式产生深远的影响。"},
+    {"w":"circumstance","m":"n.环境","d":"under no circumstances","ex":"Under no circumstances should you give up on your dreams.","exCn":"无论在什么情况下，你都不应该放弃你的梦想。"},
+    {"w":"academic","m":"adj.学术的","d":"academy n.","ex":"Her academic record was excellent, with top scores in every subject.","exCn":"她的学业成绩优秀，每门科目都名列前茅。"},
+    {"w":"obtain","m":"v.获得","d":"obtain a degree","ex":"He worked hard to obtain the qualifications he needed for his dream job.","exCn":"他努力学习，以获得梦想工作所需的资质。"},
+    {"w":"remarkable","m":"adj.非凡的","d":"remark v.","ex":"The young athlete's recovery from injury was truly remarkable.","exCn":"这位年轻运动员从伤病中的康复确实令人称奇。"}
+  ],
+  "l2": [
+    {"w":"property","m":"熟义:财产；生义:特性/属性"},
+    {"w":"extract","m":"熟义:拔出；生义:提取物/提取"},
+    {"w":"conclusion","m":"派生: conclude(得出结论)"},
+    {"w":"distinct","m":"派生: distinction(区别)"}
+  ],
+  "grammar": [
+    {"t":"非限制性定语从句 (带逗号)","r":"有逗号隔开，绝对不能用 that 引导！修饰物只能用 which，修饰人用 who/whom。","p":"Tu Youyou, who won the Nobel Prize, is a scientist."},
+    {"t":"under no circumstances 倒装","r":"放句首时，主句必须部分倒装（助动词提前）。","p":"Under no circumstances should we give up."},
+    {"t":"be committed to doing","r":"致力于做某事，to 是介词，必接 doing！","p":"She is committed to improving public health."}
+  ],
+  "sentences": [
+    {"e":"He is an extraordinary man who has made a huge contribution to society.","z":"他是一位对社会做出巨大贡献的非凡人物。"},
+    {"e":"She insisted on testing the medicine on herself.","z":"她坚持在自己身上试药。"}
+  ],
+  "questions": [
+    {"q":"Tu Youyou, ___ won the Nobel Prize, has devoted herself to medical research.","opts":["who","that","which","whom"],"ans":0,"source":"AI生成","rat":"非限制性定语从句修饰人且作主语，用 who，且不能用 that。which 指物；whom 作宾语，均不符。"},
+    {"q":"The new library, ___ opened last month, is very popular among students.","opts":["that","which","who","where"],"ans":1,"source":"AI生成","rat":"非限制性定语从句修饰物 library 且作主语，用 which，不能用 that。who 指人；where 作状语，均不符。"},
+    {"q":"Yuan Longping, ___ work fed millions, is remembered by all Chinese people.","opts":["who","whom","whose","which"],"ans":2,"source":"AI生成","rat":"关系词修饰 work 表所属（他的工作），非限定从句用 whose。who、whom 作主宾语；which 不表所属，均不符。"},
+    {"q":"Under no circumstances ___ give up our dreams of success.","opts":["we should","we will","we can","should we"],"ans":3,"source":"AI生成","rat":"否定词组 Under no circumstances 置于句首，主句部分倒装（助动词提前），故 should we。其余语序未倒装。"},
+    {"q":"Never before ___ such a brave and devoted scientist in this field.","opts":["have we seen","we have seen","we saw","saw we"],"ans":0,"source":"AI生成","rat":"否定副词 Never before 置于句首，主句部分倒装，故 have we seen。we have seen、we saw 未倒装；saw we 完全倒装不符。"},
+    {"q":"As a doctor, she is committed to ___ the health of poor villagers.","opts":["improve","improving","improved","to improve"],"ans":1,"source":"AI生成","rat":"be committed to 中 to 是介词，后接动名词 improving。improve 原形；improved 过去式；to improve 不定式，均不符。"},
+    {"q":"He has devoted his whole life to ___ poor children in the mountains.","opts":["teach","taught","teaching","to teach"],"ans":2,"source":"AI生成","rat":"devote...to 中 to 是介词，后接动名词 teaching。teach 原形；taught 过去式；to teach 不定式，均不符。"},
+    {"q":"Careful preparation is ___ to the success of any big project.","opts":["academic","subjective","ordinary","crucial"],"ans":3,"source":"AI生成","rat":"be crucial to（对……至关重要）符合语境。academic 学术的；subjective 主观的；ordinary 普通的，均不合。"},
+    {"q":"Her ___ to the company over twenty years deeply moved everyone.","opts":["commitment","objective","circumstance","conclusion"],"ans":0,"source":"AI生成","rat":"commitment（奉献/承诺）符合“二十年的奉献感动众人”。objective 目标；circumstance 环境；conclusion 结论，均不符。"},
+    {"q":"Our main ___ this year is to improve the quality of our products.","opts":["commitment","objective","circumstance","property"],"ans":1,"source":"AI生成","rat":"objective（目标）符合“今年的主要目标是提高产品质量”。commitment 奉献；circumstance 环境；property 财产/特性，均不符。"},
+    {"q":"Teachers should fairly ___ each student's progress in study.","opts":["acknowledge","obtain","evaluate","remark"],"ans":2,"source":"AI生成","rat":"evaluate（评估）符合“公正评估学生的进步”。acknowledge 承认；obtain 获得；remark 评论，均不符。"},
+    {"q":"He finally ___ that he had made a serious mistake in the report.","opts":["evaluated","obtained","remarked","acknowledged"],"ans":3,"source":"AI生成","rat":"acknowledge that（承认）符合“承认报告中犯了严重错误”。evaluate 评估；obtain 获得；remark 评论，均不符。"},
+    {"q":"Her research has had a ___ influence on modern medical science.","opts":["profound","academic","subjective","ordinary"],"ans":0,"source":"AI生成","rat":"a profound influence（深远的影响）符合“对现代医学影响深远”。academic 学术的；subjective 主观的；ordinary 普通的，均不符。"},
+    {"q":"He achieved great success despite the difficult ___ of his childhood.","opts":["objectives","circumstances","conclusions","properties"],"ans":1,"source":"AI生成","rat":"difficult circumstances（艰难的环境/处境）符合“尽管童年艰难”。objectives 目标；conclusions 结论；properties 财产，均不符。"},
+    {"q":"Years of ___ study finally helped her win the top scientific prize.","opts":["crucial","subjective","academic","remarkable"],"ans":2,"source":"AI生成","rat":"academic study（学术研究）符合“多年学术研究让她获奖”。crucial 至关重要的；subjective 主观的；remarkable 非凡的，均不如 academic 贴切。"},
+    {"q":"After ten years of hard work, he finally ___ a doctor's degree.","opts":["evaluated","acknowledged","remarked","obtained"],"ans":3,"source":"AI生成","rat":"obtain a degree（获得学位）符合“十年努力终获博士学位”。evaluate 评估；acknowledge 承认；remark 评论，均不符。"},
+    {"q":"She made ___ progress in such a short time that everyone was amazed.","opts":["remarkable","subjective","academic","crucial"],"ans":0,"source":"AI生成","rat":"remarkable progress（非凡的进步）符合“短时间内进步惊人”。subjective 主观的；academic 学术的；crucial 关键的，均不如 remarkable 贴切。"},
+    {"q":"Honesty is an important ___ of his character that everyone admires.","opts":["objective","property","conclusion","circumstance"],"ans":1,"source":"AI生成","rat":"property 取“特性/属性”的生义（熟义是“财产”），a property of his character（他性格的特质）。objective 目标；conclusion 结论；circumstance 环境，均不符。"},
+    {"q":"The doctors carefully studied the ___ taken from the patient's blood.","opts":["objective","conclusion","extract","circumstance"],"ans":2,"source":"AI生成","rat":"extract 取“提取物”的生义（熟义是“拔出”），the extract from blood（从血液中提取的物质）。objective 目标；conclusion 结论；circumstance 环境，均不符。"},
+    {"q":"After many experiments, the scientists came to an important ___.","opts":["conclude","concluded","concluding","conclusion"],"ans":3,"source":"AI生成","rat":"conclusion（名词：结论）派生自 conclude，come to a conclusion（得出结论）。conclude 动词；concluded 过去分词；concluding 分词，均不作名词。"}
+  ]
+}

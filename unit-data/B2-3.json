@@ -1,0 +1,53 @@
+{
+  "title": "The Internet (互联网)",
+  "msg": "糖糖，互联网时代，不仅要冲浪，更要拿高分！抓住“现在完成时被动”的时间线，网络词汇将成为你的提分利器。",
+  "words": [
+    {"w":"access","m":"n.使用权","d":"have access to (to是介词)","ex":"Students now have access to millions of books through the internet.","exCn":"学生们现在可以通过互联网获取数以百万计的书籍。"},
+    {"w":"privacy","m":"n.隐私","d":"private adj.","ex":"Everyone has the right to protect their personal privacy online.","exCn":"每个人都有权保护自己的网络个人隐私。"},
+    {"w":"monitor","m":"v.监控","d":"monitor system","ex":"Parents can use apps to monitor their children's screen time.","exCn":"家长可以使用应用程序来监控孩子的屏幕使用时间。"},
+    {"w":"convenient","m":"adj.方便的","d":"convenience n.","ex":"Online shopping is convenient because you can order from anywhere.","exCn":"网购很方便，因为你可以在任何地方下单。"},
+    {"w":"benefit","m":"n.利益","d":"beneficial adj.","ex":"One of the greatest benefits of the internet is free access to information.","exCn":"互联网最大的好处之一是可以免费获取信息。"},
+    {"w":"fake","m":"adj.假的","d":"fake news","ex":"Be careful — there is a lot of fake news spreading on social media.","exCn":"要小心——社交媒体上有大量虚假新闻在传播。"},
+    {"w":"account","m":"n.账户","d":"create an account","ex":"She created a new account on the study website to track her progress.","exCn":"她在学习网站上创建了一个新账户，以便跟踪自己的进度。"},
+    {"w":"update","m":"v.更新","d":"latest update","ex":"Remember to update your password regularly to keep your account safe.","exCn":"记得定期更新密码，确保账户安全。"},
+    {"w":"inspire","m":"v.启发","d":"inspiration n.","ex":"The story of the young inventor inspired millions of people to pursue science.","exCn":"这位年轻发明家的故事激励了数百万人追求科学。"},
+    {"w":"various","m":"adj.各种各样的","d":"variety n.","ex":"There are various ways to use technology to improve your English.","exCn":"利用科技提高英语水平的方式多种多样。"}
+  ],
+  "l2": [
+    {"w":"address","m":"熟义:地址；生义:解决(问题)/演说(v.)"},
+    {"w":"stream","m":"熟义:小溪；生义:流媒体/直播"},
+    {"w":"convenient","m":"派生: convenience(方便)"},
+    {"w":"apply","m":"派生: application(应用程序/App)"}
+  ],
+  "grammar": [
+    {"t":"现在完成时的被动语态","r":"表示“某事已经被做了”。结构：have/has + been + done。标志词：since, for, so far。","p":"Many new apps have been developed since last year."},
+    {"t":"access to 的隐形坑","r":"have access to... 中的 to 是介词，后面必须接名词或 doing。","p":"We have free access to using the library."},
+    {"t":"It is convenient 的中式英语陷阱","r":"英语里不能说 \"I am convenient\" ❌，只能说 \"It is convenient for me\" ✅。","p":"It is convenient for me to shop online."}
+  ],
+  "sentences": [
+    {"e":"The Internet provides us with easy access to information.","z":"互联网为我们提供了便捷的信息获取途径。"},
+    {"e":"Every coin has two sides, and the Internet is no exception.","z":"凡事皆有两面性，互联网也不例外。"}
+  ],
+  "questions": [
+    {"q":"A lot of new apps ___ since the beginning of last year.","opts":["have been developed","have developed","developed","are developing"],"ans":0,"source":"AI生成","rat":"由 since 知用现在完成时；apps 是被开发，用完成时被动 have been developed。其余时态或语态错误。"},
+    {"q":"So far, much useful information ___ on this education website.","opts":["has posted","has been posted","posted","is posting"],"ans":1,"source":"AI生成","rat":"So far 提示现在完成时；information 是被发布，用完成时被动 has been posted。其余为主动或非完成时态，均不符。"},
+    {"q":"Many fake messages ___ on the Internet in the past few weeks.","opts":["have spread","spread","have been spread","are spreading"],"ans":2,"source":"AI生成","rat":"in the past few weeks 用现在完成时；messages 是被传播，用完成时被动 have been spread。其余时态或语态不符。"},
+    {"q":"Nowadays students have easy access ___ a great deal of information.","opts":["of","for","with","to"],"ans":3,"source":"AI生成","rat":"have access to（有获取……的途径）中 to 是介词。of、for、with 均不与 access 搭配。"},
+    {"q":"Only those with a password have ___ to the company's database.","opts":["access","benefit","account","privacy"],"ans":0,"source":"AI生成","rat":"have access to（有……的使用权/访问权）固定搭配，符合“凭密码访问数据库”。benefit 利益；account 账户；privacy 隐私，均不符。"},
+    {"q":"___ for me to look up new words on my phone at any time.","opts":["I am convenient","It is convenient","I feel convenient","There is convenient"],"ans":1,"source":"AI生成","rat":"convenient 不能用人作主语，须用 It is convenient for sb to do。I am convenient、I feel convenient 以人作主语错误；There is convenient 结构不通。"},
+    {"q":"Online shopping is very ___ because you can buy things without going out.","opts":["various","fake","convenient","private"],"ans":2,"source":"AI生成","rat":"convenient（方便的）符合“足不出户购物很方便”。various 各种各样的；fake 假的；private 私人的，均不符。"},
+    {"q":"We should be careful to protect our ___ when using the Internet.","opts":["account","benefit","update","privacy"],"ans":3,"source":"AI生成","rat":"protect one's privacy（保护隐私）符合网络安全语境。account 账户；benefit 利益；update 更新，均不是“隐私”。"},
+    {"q":"Before using the app, you need to create a personal ___ first.","opts":["account","privacy","benefit","access"],"ans":0,"source":"AI生成","rat":"create an account（创建账户）是固定搭配。privacy 隐私；benefit 利益；access 使用权，均不符“创建账户”。"},
+    {"q":"The Internet brings great ___ to people who live far from big cities.","opts":["accounts","benefits","privacies","updates"],"ans":1,"source":"AI生成","rat":"bring benefits to（给……带来好处）符合“给偏远地区的人带来好处”。accounts 账户；privacies 隐私；updates 更新，均不符。"},
+    {"q":"Be careful! Some ___ news online can mislead readers easily.","opts":["various","convenient","fake","private"],"ans":2,"source":"AI生成","rat":"fake news（假新闻）是固定搭配，符合“误导读者”。various 各种的；convenient 方便的；private 私人的，均不符。"},
+    {"q":"Remember to ___ the software regularly to keep your computer safe.","opts":["inspire","monitor","access","update"],"ans":3,"source":"AI生成","rat":"update the software（更新软件）符合“保持电脑安全”。inspire 启发；monitor 监控；access 访问，均不符。"},
+    {"q":"Her success story has ___ many young people to chase their dreams.","opts":["inspired","updated","monitored","accessed"],"ans":0,"source":"AI生成","rat":"inspire sb to do（激励某人做）符合“激励年轻人追梦”。update 更新；monitor 监控；access 访问，均不符。"},
+    {"q":"The website offers ___ courses, from cooking to computer programming.","opts":["fake","various","private","convenient"],"ans":1,"source":"AI生成","rat":"various courses（各种各样的课程）符合“从烹饪到编程”。fake 假的；private 私人的；convenient 方便的，均不符。"},
+    {"q":"Parents can ___ how much time their children spend online with this app.","opts":["inspire","update","monitor","benefit"],"ans":2,"source":"AI生成","rat":"monitor（监控）符合“监控孩子上网时间”。inspire 启发；update 更新；benefit 有益，均不符。"},
+    {"q":"The mayor will ___ the citizens directly through a live broadcast tonight.","opts":["stream","account","update","address"],"ans":3,"source":"AI生成","rat":"address 取“演说/向……讲话”的生义（熟义是“地址”），address the citizens（向市民讲话）。stream 流媒体；account 账户；update 更新，均不符。"},
+    {"q":"Millions of fans watched the concert ___ live on the Internet.","opts":["streamed","addressed","accounted","updated"],"ans":0,"source":"AI生成","rat":"stream 取“流媒体直播”的生义（熟义是“小溪”），be streamed live（在线直播）。address 演说；account 解释；update 更新，均不符。"},
+    {"q":"The new app offers great ___ to students preparing for exams.","opts":["convenient","convenience","conveniently","convene"],"ans":1,"source":"AI生成","rat":"convenience（名词：方便）派生自 convenient，offer convenience to。convenient 形容词；conveniently 副词；convene 召集，均不作名词。"},
+    {"q":"This new educational ___ helps students learn English on their phones.","opts":["apply","applied","application","applicable"],"ans":2,"source":"AI生成","rat":"application 取“应用程序/App”的生义（来自 apply），an educational application。apply 动词；applied 过去分词；applicable 形容词，均不作名词。"},
+    {"q":"A new safety system ___ on this website since the start of this term.","opts":["has set up","set up","is setting up","has been set up"],"ans":3,"source":"AI生成","rat":"由 since 知用现在完成时；system 是被建立，用完成时被动 has been set up。其余为主动或非完成时态，均不符。"}
+  ]
+}

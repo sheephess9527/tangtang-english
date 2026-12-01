@@ -1,0 +1,53 @@
+{
+  "title": "First Aid (急救常识)",
+  "msg": "糖糖，急救知识既能救命也能提分！掌握状语从句的“省略”还原法，你就能在长难句的抢救中游刃有余！",
+  "words": [
+    {"w":"aid","m":"n.急救","d":"first aid","ex":"International aid was sent to the earthquake-stricken area within hours.","exCn":"国际援助在数小时内送达地震灾区。"},
+    {"w":"temporary","m":"adj.暂时的","d":"temporarily adv.","ex":"The workers set up a temporary shelter for the flood victims.","exCn":"工作人员为洪灾受害者搭建了临时避难所。"},
+    {"w":"injury","m":"n.损伤","d":"injure v.","ex":"He suffered a serious knee injury during the football match.","exCn":"他在足球比赛中膝盖严重受伤。"},
+    {"w":"bleeding","m":"n.流血","d":"bleed v.","ex":"Press firmly on the wound to stop the bleeding as quickly as possible.","exCn":"用力按压伤口，尽快止血。"},
+    {"w":"bandage","m":"n.绷带","d":"wrap a bandage","ex":"The nurse carefully wrapped a bandage around the patient's injured arm.","exCn":"护士小心地用绷带包扎了病人受伤的手臂。"},
+    {"w":"infection","m":"n.感染","d":"infect v.","ex":"Washing your hands regularly is the best way to prevent infection.","exCn":"经常洗手是预防感染的最佳方式。"},
+    {"w":"vital","m":"adj.至关重要的","d":"vitally adv.","ex":"Getting enough sleep is vital for both mental and physical health.","exCn":"保证充足的睡眠对身心健康都至关重要。"},
+    {"w":"symptom","m":"n.症状","d":"flu symptom","ex":"Fever and a sore throat are common symptoms of the flu.","exCn":"发烧和喉咙痛是流感的常见症状。"},
+    {"w":"technique","m":"n.技巧","d":"technical adj.","ex":"She has developed her own technique for memorising large amounts of vocabulary.","exCn":"她已经摸索出一套自己的大量词汇记忆方法。"},
+    {"w":"apply","m":"v.涂抹/施加","d":"application n.","ex":"Apply gentle pressure to the cut until the bleeding stops.","exCn":"轻轻按压伤口，直到出血停止。"}
+  ],
+  "l2": [
+    {"w":"squeeze","m":"生义:挤/压 (squeeze out)"},
+    {"w":"apply","m":"熟义:申请；生义:涂/抹/施加(压力)"},
+    {"w":"slippery","m":"派生: slip(滑倒)"},
+    {"w":"organ","m":"生义:器官/机构"}
+  ],
+  "grammar": [
+    {"t":"状语从句省略的还原法","r":"If necessary = if it is necessary. 主语一致且有be动词可省。","p":"You should apply pressure to the wound if necessary."},
+    {"t":"vital / important that...","r":"从句必须使用虚拟语气 (should) + 动词原形。","p":"It is vital that he (should) be sent to hospital."},
+    {"t":"apply 的多重含义","r":"急救语境下意为“涂抹(药膏)”或“施加(压力)”。","p":"apply pressure to the wound"}
+  ],
+  "sentences": [
+    {"e":"First aid is a vital skill that can save lives in an emergency.","z":"急救是一项至关重要的技能，能在紧急情况下拯救生命。"},
+    {"e":"It is necessary to keep calm and apply pressure to the wound.","z":"保持冷静并按压伤口是很有必要的。"}
+  ],
+  "questions": [
+    {"q":"Apply some pressure to the wound, ___ necessary, to stop the bleeding.","opts":["if","unless","while","since"],"ans":0,"source":"AI生成","rat":"if necessary 是 if it is necessary 的省略，意为“如有必要”。unless 除非；while 当……时；since 既然，均不符语境。"},
+    {"q":"Call an ambulance at once, ___ the injured person can't move at all.","opts":["unless","if","though","while"],"ans":1,"source":"AI生成","rat":"if（如果）符合“如果伤者完全无法移动就立即叫救护车”。unless 除非；though 尽管；while 当……时，均不符语境。"},
+    {"q":"It is vital that the injured man ___ to hospital without delay.","opts":["is sent","sends","be sent","sent"],"ans":2,"source":"AI生成","rat":"It is vital that 从句用虚拟语气 (should) be done，故 be sent。is sent、sends、sent 均不符虚拟语气被动。"},
+    {"q":"It is necessary that everyone ___ some basic first aid skills.","opts":["learns","learned","learning","learn"],"ans":3,"source":"AI生成","rat":"It is necessary that 从句用虚拟语气 (should) + 动词原形 learn。learns、learned、learning 均不符虚拟语气。"},
+    {"q":"You'd better ___ some medicine to the burned skin at once.","opts":["apply","appeal","attach","adapt"],"ans":0,"source":"AI生成","rat":"apply...to（把……涂/敷于）符合急救语境。appeal 呼吁；attach 附上；adapt 适应，均不符。"},
+    {"q":"First aid is a ___ skill that may save a person's life in an emergency.","opts":["temporary","vital","slight","modest"],"ans":1,"source":"AI生成","rat":"vital（至关重要的）符合“可救命”。temporary 暂时的；slight 轻微的；modest 谦虚/适中的，均不符。"},
+    {"q":"A clean ___ should be used to cover the wound and stop infection.","opts":["symptom","injury","bandage","technique"],"ans":2,"source":"AI生成","rat":"a clean bandage（干净的绷带）符合“包扎伤口防止感染”。symptom 症状；injury 损伤；technique 技巧，均不符。"},
+    {"q":"Press the wound firmly to stop the ___ as soon as possible.","opts":["symptom","bandage","technique","bleeding"],"ans":3,"source":"AI生成","rat":"stop the bleeding（止血）符合“用力按压伤口”。symptom 症状；bandage 绷带；technique 技巧，均不符。"},
+    {"q":"Keeping the wound clean helps prevent ___ from spreading.","opts":["infection","bandage","technique","aid"],"ans":0,"source":"AI生成","rat":"infection（感染）符合“保持伤口清洁防止感染扩散”。bandage 绷带；technique 技巧；aid 急救，均不符。"},
+    {"q":"A high fever is a common ___ of the flu in winter.","opts":["bandage","symptom","technique","injury"],"ans":1,"source":"AI生成","rat":"a common symptom（常见症状）符合“高烧是流感的常见症状”。bandage 绷带；technique 技巧；injury 损伤，均不符。"},
+    {"q":"Doctors used a new ___ to treat the heart problem successfully.","opts":["symptom","bandage","technique","aid"],"ans":2,"source":"AI生成","rat":"a new technique（新技术/技巧）符合“成功治疗心脏问题”。symptom 症状；bandage 绷带；aid 急救，均不符。"},
+    {"q":"The medicine only gives ___ relief, so you still need to see a doctor.","opts":["vital","slight","modest","temporary"],"ans":3,"source":"AI生成","rat":"temporary relief（暂时的缓解）符合“仍需看医生”。vital 至关重要的；slight 轻微的；modest 谦虚的，均不符。"},
+    {"q":"He suffered a serious ___ to his leg in the football match.","opts":["injury","symptom","bandage","technique"],"ans":0,"source":"AI生成","rat":"a serious injury（严重的损伤）符合“足球赛中腿部受伤”。symptom 症状；bandage 绷带；technique 技巧，均不符。"},
+    {"q":"In an emergency, it is ___ important to keep calm and act fast.","opts":["vital","vitally","vitality","vitalize"],"ans":1,"source":"AI生成","rat":"修饰形容词 important 用副词 vitally（至关重要地）。vital 形容词；vitality 名词；vitalize 动词，均不符副词位置。"},
+    {"q":"Wear good shoes, for the rocks near the river can be very ___.","opts":["vital","temporary","slippery","modest"],"ans":2,"source":"AI生成","rat":"slippery（滑的）派生自 slip，符合“河边的石头很滑”。vital 至关重要的；temporary 暂时的；modest 谦虚的，均不符。"},
+    {"q":"In a serious accident, the heart and other ___ may stop working.","opts":["symptoms","bandages","techniques","organs"],"ans":3,"source":"AI生成","rat":"organ 取“器官”的生义，the heart and other organs（心脏和其他器官）。symptoms 症状；bandages 绷带；techniques 技巧，均不符。"},
+    {"q":"___ out the water from the wet cloth before putting it on the wound.","opts":["Squeeze","Apply","Bandage","Infect"],"ans":0,"source":"AI生成","rat":"squeeze out（挤出）符合“先把湿布里的水挤出来”。apply 涂抹；bandage 包扎；infect 感染，均不符。"},
+    {"q":"It is necessary to keep calm and ___ pressure to the wound.","opts":["appeal","apply","attach","adopt"],"ans":1,"source":"AI生成","rat":"apply pressure to（对……施加压力）符合急救“按压伤口”，apply 取“施加”生义。appeal 呼吁；attach 附上；adopt 采纳，均不符。"},
+    {"q":"When giving first aid, every second is ___ to saving a life.","opts":["temporary","slippery","vital","modest"],"ans":2,"source":"AI生成","rat":"be vital to（对……至关重要）符合“每一秒对救命都至关重要”。temporary 暂时的；slippery 滑的；modest 谦虚的，均不符。"},
+    {"q":"Cover the wound with a clean cloth ___ no bandage is at hand.","opts":["unless","while","since","if"],"ans":3,"source":"AI生成","rat":"if（如果）符合“如果手边没有绷带，就用干净的布盖住伤口”。unless 除非；while 当……时；since 既然，均不符语境。"}
+  ]
+}

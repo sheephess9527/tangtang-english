@@ -29,7 +29,7 @@
 
 ## 3. 技术架构（一句话：本地预编译、静态部署）
 
-- `src/app.jsx` 集中保存应用数据与组件；`index.html` 保留页面壳、共享内联样式和 Service Worker 注册。
+- `src/app.jsx` 保存应用组件与其他练习数据；原单元内容和精选题库拆到 `unit-data/`，由 `src/unit-data.js` 按需读取。`index.html` 保留页面壳、共享内联样式和 Service Worker 注册。
 - `src/main.js` 先导入 `src/globals.js`，设置 `window.React` / `window.ReactDOM.createRoot`，再导入应用。
 - 依赖由 npm 锁文件固定：React / ReactDOM `18.3.1`、Tailwind CSS `3.4.16`、esbuild `0.28.2`。
 - `npm run build` 将生产 React 与 JSX 打包、压缩为根目录 `app.js`（Safari 14.1 目标），并生成 `tailwind.css`。浏览器不再实时编译 JSX，也不下载远程框架脚本。
@@ -50,6 +50,7 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 | `og-image.jpg` | 社交分享卡片用图（1200 × 630），不参与首屏加载或 SW 预缓存。 |
 | `robots.txt` / `sitemap.xml` | 搜索爬虫规则与站点地图，由 Cloudflare 直接服务。 |
 | `src/app.jsx` | 应用数据、组件与学习逻辑的编辑入口。 |
+| `src/unit-data.js` / `unit-data/` | 单元加载器、单元索引和 35 份由 Cloudflare 直接提供的同源静态 JSON。 |
 | `src/main.js` / `src/globals.js` | 打包入口与 React 全局初始化。 |
 | `src/tailwind.css` / `tailwind.config.js` | 样式生成入口、扫描范围和 safelist。 |
 | `package.json` / `package-lock.json` | 固定依赖版本和生产构建命令。 |
@@ -59,7 +60,7 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 | `apple-touch-icon.png` (180²) | iOS 主屏幕图标。 |
 | `icon-192.png` / `icon-512.png` | PWA / Android 图标（`purpose: any maskable`）。 |
 | `favicon.ico` (16² / 32² / 48²) | 浏览器标签页图标，首页显式引用。 |
-| `sw.js` | **Service Worker**：预缓存页面、图标及本地 JS/CSS，本站网络优先、失败回退缓存；导航等待约 3 秒后也可回退到该网址的缓存或首页缓存，无缓存则继续等网络。保留有道音频与 Cloudflare Web Analytics 信标脚本直通；HTML 预缓存请求用 `cache: 'reload'` 和 `Accept: text/html`，避免把无信标版本写进 HTTP 缓存。更新资源时检查缓存版本与预缓存清单。 |
+| `sw.js` | **Service Worker**：安装时先预缓存页面、图标及本地 JS/CSS，再分批预缓存单元 JSON；后续在线导航成功时在后台只补下载缺失的单元。单元数据缓存优先，未命中时联网并回填。其他本站资源网络优先，失败回退缓存；导航约 3 秒后也可回退到该网址的缓存或首页缓存，无缓存则继续等网络。保留有道音频和统计信标脚本直通；HTML 预缓存保留 `cache: 'reload'` 和 `Accept: text/html`。 |
 | `_headers` | Cloudflare 静态资源安全响应头：脚本和连接默认仅允许本站，另外只放行 Cloudflare Web Analytics（`script-src https://static.cloudflareinsights.com`、`connect-src https://cloudflareinsights.com`）；保留必要内联脚本/样式及有道音频，不允许动态代码求值。 |
 | `wrangler.jsonc` | Cloudflare 部署配置（`name: tangtang-english`，静态资源目录 `.`）。 |
 | `README.md` | 本交接文档。 |
@@ -68,7 +69,7 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 
 ---
 
-## 5. 核心数据结构（都在 `src/app.jsx`，纯 JS 常量）
+## 5. 核心数据结构
 
 以下历史行号仅作线索，请用 `rg -n '符号名' src/app.jsx` 复核。
 
@@ -77,7 +78,7 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 | 常量 | 行号(约) | 说明 |
 |---|---|---|
 | `SYLLABUS` | 274 | 7 册教材列表：`B1/B2/B3`（必修一二三）+ `S1/S2/S3/S4`（选必一~四）。 |
-| `UNIT_DB` | 281 | **每个单元的学习内容**。每单元含 `title`、`msg`（老师寄语）、`words`（Level1 核心词）、`l2`（Level2 熟词生义/派生）、`grammar`（语法点）、`sentences`（例句）。 |
+| `unit-data/<单元>.json`（原 `UNIT_DB`） | — | **每个单元的学习内容**。每单元含 `title`、`msg`（老师寄语）、`words`（Level1 核心词）、`l2`（Level2 熟词生义/派生）、`grammar`（语法点）、`sentences`（例句）。 |
 | `UNIVERSAL_TIPS` | 330 | **通用**高考解题诀窍：`cloze`(完形3条) / `grammarFill`(语法填空3条) / `reading`(阅读4条)。所有单元共享，渲染在每个单元笔记底部的折叠面板里。 |
 | `WRITING_DB` | 352 | **写作宝典**：`principles`(写作心法5条) + `letters`(8 大类应用文，每类 结构框架+5必背句型+范文) + `xuxie`(读后续写：4技巧 + 情绪5组/动作4组/环境3组素材句)。 |
 | `GRAMMAR_FILL_DB` | 535 | **语法填空整篇仿真**：35 单元 × 1 篇短文 × 10 空。`text` 内 `{1}`–`{10}` 为空位；`blanks[i]` = `{hint(提示词,空串=纯空格), ans(可接受答案数组,小写比对), tag(考点), noChange?(零变化陷阱标记)}`。 |
@@ -85,11 +86,11 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 | `CLOZE_DB` | ~2900 | **完形填空**：35 单元 × 1 篇（约200词情感线记叙文）× 15 空 × 4 选项。`text` 内 `{1}`–`{15}` 为空位；每题 `{opts[4], ans, rat}`，rat 不引用选项字母（便于程序重排均衡答案，A:B:C:D=131:131:131:132）。 |
 | `SEVEN_DB` | ~8360 | **七选五**：35 单元 × 1 篇说明文 × 5 空 + 7 选项（2 个多余）。`{text({1}–{5}), options[7], ans[5](选项下标,无重复), rats[5](钩子讲解)}`。 |
 | `EXAM_TIPS_DB` | — | **每个单元专属**的解题诀窍。结构：`{ 'B1-1': { examTips:[{t,r,eg}×3], readingTips:[{t,r}×2] }, ... }`。35 单元，每单元 **3 条题型诀窍 + 2 条阅读诀窍**，与该单元的语法考点和课文体裁绑定。 |
-| `QUESTION_BANK` | 1983 | **题库**：35 单元 × 20 题 = 700 题选择题。每题 `{q, opts[4], ans(正确项下标), source, rat(解析)}`。答案分布均匀(A:B:C:D≈175:175:175:175)。 |
+| 单元 JSON 的 `questions`（原 `QUESTION_BANK`） | — | **题库**：35 单元 × 20 题 = 700 题选择题。每题 `{q, opts[4], ans(正确项下标), source, rat(解析)}`。答案分布均匀(A:B:C:D≈175:175:175:175)。 |
 | `SRS_INTERVALS` | 3519 | 间隔重复(Leitner 5 盒)的天数间隔 `[0,1,3,7,15]`，index = box-1。 |
 | `SRS_DAY` | 3520 | `24*60*60*1000`。 |
 
-### `UNIT_DB` 里单个 word 的字段
+### 单元 JSON 里单个 word 的字段
 ```js
 { w:'challenge', m:'n./v.挑战', d:'face a challenge',          // w=单词 m=释义 d=用法/搭配
   ex:'Starting high school is a big challenge...',            // ex=英文例句
@@ -181,7 +182,7 @@ npm run test:smoke
 ## 9. 解题诀窍手册（可打印）
 
 `糖糖解题诀窍手册.html` / `.txt` 是从 `EXAM_TIPS_DB` + `UNIVERSAL_TIPS` 导出的可打印学习材料（HTML 版按七册分页、橙/红配色；TXT 版便于复制）。
-**改了诀窍数据后，若用户要更新手册，需重新生成。** 生成脚本逻辑：读 `src/app.jsx`，提取 `EXAM_TIPS_DB`/`UNIVERSAL_TIPS`/`UNIT_DB` 的标题，按"册→单元→题型诀窍/阅读诀窍→附录(通用诀窍)"结构拼 HTML/TXT。（生成器是临时脚本，未入库；按此结构即可复刻。）
+**改了诀窍数据后，若用户要更新手册，需重新生成。** 生成脚本逻辑：从 `src/app.jsx` 提取 `EXAM_TIPS_DB` / `UNIVERSAL_TIPS`，从 `unit-data/<单元>.json` 读取标题，按"册→单元→题型诀窍/阅读诀窍→附录(通用诀窍)"结构拼 HTML/TXT。（生成器是临时脚本，未入库；按此结构即可复刻。）
 
 ## 9b. 图标
 
@@ -249,7 +250,7 @@ npm run test:smoke
 3. **改 `src/app.jsx` 后必须重新构建并提交 `app.js` / `tailwind.css`**（§8）。
 4. **`useLocalStorage` 用函数式更新**（§7）——别引入闭包覆盖 bug。写入失败要通过 `storageError` 告诉用户，不要改回静默 `catch {}`。
 5. **改静态资源要检查 `_headers` 的 CSP 与 SW 缓存版本**（§10）。
-6. **大对象（`UNIT_DB`/`QUESTION_BANK`）是压缩成一行的内联数据**：手改易错，优先用 Node 脚本做精确正则替换 + 校验。
+6. **改动 `unit-data/` 的单元或索引后，必须更新 `sw.js` 的缓存版本**，以便已缓存的离线内容更新。单元 JSON 不要重新内联到应用脚本。
 7. **诀窍/内容面向中文母语者**：语气亲切、举例具体、给"怎么下手"的步骤，而不是抽象语法术语堆砌。糖糖是真实用户。
 8. **图标改完文件名不变**，并提醒用户 iOS 缓存需重添（§9b）。
 9. 内容里有中英文混排和单引号转义（如 `one\'s`），编辑字符串时注意转义。
@@ -269,6 +270,25 @@ npm run test:smoke
 ## 15. 更新日志
 
 - **2026-11-30 · 浏览器标签页图标**：从现有站点图标生成 `/favicon.ico`，避免浏览器请求该路径时收到 404；首页显式引用，Service Worker 将其加入预缓存，冒烟测试检查 HTTP 200、图标 MIME 类型与 ICO 文件签名。
+
+- **2026-11-30 · 离线单元缓存补漏**：后续在线导航在后台补齐安装时漏下的单元；其他单元加载失败不会阻塞当前笔记、闯关、错题库或已有进度。未缓存原题的错题仍可用本地保存的选项练习；缺失单元中的到期词在今日路线里保留为待复习，联网后可重试。
+
+- **2026-11-30 · 单元题库按需加载（优化项 5）**：原 `UNIT_DB` / `QUESTION_BANK` 无损拆成 35 份同源 JSON（700 道精选题），登录首屏不解析这些内容。今日路线、跨单元复习、通关测、错题回炉和学习报告仅加载所需单元；加载失败可重试。Service Worker 安装时分批预缓存单元 JSON，预缓存完成后离线也能打开未访问过的单元。无需新增后端或 Cloudflare 付费功能。验证：`npm run build`、`npm run test:smoke`（3 项通过，涵盖按需加载、失败重试、离线复习和精选题）。
+
+  本地移动 Lighthouse 13.6.0 / Chromium 159，默认模拟限速（CPU 4×），同一机器同一静态服务器配置（未启用 HTTP 压缩），未登录冷启动，各 3 次取中位数。对照为拆分前的 `00052cf` 与首次拆分的 `782e79f`：
+
+  | 指标 | 拆分前 | 拆分后 |
+  |---|---:|---:|
+  | `app.js` 原始字节 | 1,337,619 | 893,049（−33.2%） |
+  | `app.js` gzip 字节 | 399,565 | 278,966（−30.2%） |
+  | Performance | 97 | 99 |
+  | FCP / LCP | 1.05 s / 1.05 s | 1.05 s / 1.05 s |
+  | TBT | 178 ms | 115 ms（−35.4%） |
+  | Speed Index | 3.53 s | 2.27 s |
+  | CLS | 0 | 0 |
+  | 首屏总传输字节 | 1,399,159 | 954,630 |
+
+  TBT 三次分别为 178 / 263 / 150 ms 与 189 / 66 / 115 ms，本地数据并非线上承诺。首屏页面未请求单元 JSON；离线预缓存仍会在后台下载全部单元。
 
 - **2026-11-30 · 学习进度防丢失**：学习数据只在浏览器 `localStorage` 里，此前写入失败被静默吞掉，用户不知道进度没存上。现在：①启动时安全调用 `navigator.storage.persist()` 申请持久化存储；②`useLocalStorage` 写入失败时在底部导航上方固定浮出非阻断中文提示条（区分空间已满 / 无痕或隐私模式），可立即导出备份；③今日任务页在有学习记录且满 7 天未导出/未延后时提醒导出备份，可「7 天后再提醒」，状态存设备级 `tt_backup_meta_v1`。验证：`npm run build`；Playwright + Chromium 手机/桌面视口检查 `persist` 被调用、无数据不提醒、有数据提醒、延后与刷新后隐藏、8 天后重现、导出下载并隐藏；把 `Storage.prototype.setItem` 改成抛 `QuotaExceededError` / `SecurityError` 并删除 `navigator.storage` 后，提示条与文案正确、导出仍可下载、「知道了」可关闭、应用无报错照常使用。
 

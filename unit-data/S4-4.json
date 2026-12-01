@@ -1,0 +1,53 @@
+{
+  "title": "Sharing the World (共享世界)",
+  "msg": "糖糖，站在全球的视角看问题！倒装句是高中最显逻辑的高级句型，弄清“为什么倒”，你就能在作文里大放异彩！",
+  "words": [
+    {"w":"harmony","m":"n.和谐","d":"in harmony with","ex":"Living in harmony with nature is a key goal of sustainable development.","exCn":"与自然和谐共处是可持续发展的一个关键目标。"},
+    {"w":"stability","m":"n.稳定","d":"stable adj.","ex":"Political stability is essential for a country to achieve economic growth.","exCn":"政治稳定对一个国家实现经济增长至关重要。"},
+    {"w":"initiative","m":"n.倡议","d":"initial adj.","ex":"She took the initiative to organise the charity event without being asked.","exCn":"她主动发起并组织了这场慈善活动，无需他人要求。"},
+    {"w":"sustainable","m":"adj.可持续的","d":"sustain v.","ex":"We need to find sustainable solutions to reduce our dependence on fossil fuels.","exCn":"我们需要找到可持续的解决方案，以减少对化石燃料的依赖。"},
+    {"w":"equality","m":"n.平等","d":"equal adj.","ex":"Education is one of the most powerful tools for achieving equality.","exCn":"教育是实现平等最有力的工具之一。"},
+    {"w":"diversity","m":"n.多样性","d":"diverse adj.","ex":"A workplace that values diversity tends to be more creative and innovative.","exCn":"重视多元化的工作场所往往更具创造力和创新精神。"},
+    {"w":"cooperation","m":"n.合作","d":"cooperate v.","ex":"International cooperation is essential for solving problems like climate change.","exCn":"国际合作对于解决气候变化等问题至关重要。"},
+    {"w":"reform","m":"v./n.改革","d":"make a reform","ex":"The government introduced sweeping reforms to improve the education system.","exCn":"政府出台了大刀阔斧的改革措施，以改善教育体制。"},
+    {"w":"consultation","m":"n.磋商","d":"consult v.","ex":"The new policy was developed after extensive consultation with local communities.","exCn":"这项新政策是在与当地社区进行广泛协商之后制定的。"},
+    {"w":"jointly","m":"adv.共同地","d":"joint adj.","ex":"The two universities jointly developed a new research programme on clean energy.","exCn":"两所大学联合开发了一项清洁能源新研究项目。"}
+  ],
+  "l2": [
+    {"w":"inclusive","m":"生义:包容的/包括的"},
+    {"w":"prosperity","m":"派生: prosperous(繁荣的)"},
+    {"w":"mutual","m":"生义:相互的/彼此的"},
+    {"w":"infrastructure","m":"生义:基础设施"}
+  ],
+  "grammar": [
+    {"t":"Only 倒装的霸道条件","r":"Only 必须修饰状语（时间、地点、方式等）且放在句首，主句才部分倒装（助动词前移）。","p":"Only by working hard can we build a shared future."},
+    {"t":"Not until 倒装的隐形陷阱","r":"Not until 放句首，从句不倒装，主句才倒装！","p":"Not until he finished his work did he leave."},
+    {"t":"where 引导的抽象地点","r":"当先行词为 situation, point, case 等抽象环境时，用 where 引导定语从句。","p":"We reached a point where a change is needed."}
+  ],
+  "sentences": [
+    {"e":"Only by working hand in hand can we build a community with a shared future.","z":"只有携手合作，我们才能构建人类命运共同体。"},
+    {"e":"Mutual understanding and cooperation are essential for global stability.","z":"相互理解和合作对全球稳定至关重要。"}
+  ],
+  "questions": [
+    {"q":"Only by working closely together ___ build a community with a shared future.","opts":["can we","we can","we are able to","we will be able to"],"ans":0,"source":"AI生成","rat":"Only + 方式状语 (by working...) 置于句首，主句须部分倒装，情态动词提前，故 can we。其余三项均未倒装，不符 Only 引导状语提前的倒装规则。"},
+    {"q":"Only in this way ___ achieve real and lasting world peace.","opts":["we can","can we","we could","we should"],"ans":1,"source":"AI生成","rat":"Only in this way 置于句首，主句部分倒装，情态动词提前，故 can we。we can、we could、we should 均未倒装，不符。"},
+    {"q":"Not until he completed all the work ___ home for a rest.","opts":["he went","he did go","did he go","went he"],"ans":2,"source":"AI生成","rat":"Not until 置于句首，主句部分倒装（从句不倒装），故 did he go。he went、he did go 未倒装；went he 完全倒装不符。"},
+    {"q":"Not until the sun set ___ the workers stop their hard work.","opts":["they did","do","they do","did"],"ans":3,"source":"AI生成","rat":"Not until 置于句首，主句部分倒装，借助助动词 did，故 did the workers stop。they did、they do 未倒装；do 时态错误，均不符。"},
+    {"q":"Gradually we reached a point ___ a major change was badly needed.","opts":["where","which","that","when"],"ans":0,"source":"AI生成","rat":"先行词 point 表抽象“境地/地步”，关系词作状语，用 where。which、that 作宾语；when 表时间，均不符。"},
+    {"q":"The world has come to a stage ___ countries must work together.","opts":["which","where","that","when"],"ans":1,"source":"AI生成","rat":"先行词 stage 表抽象“阶段/境地”，关系词作状语，用 where。which、that 作主宾语；when 表时间，均不符。"},
+    {"q":"People everywhere hope to live in ___ with the natural world.","opts":["stability","reform","harmony","consultation"],"ans":2,"source":"AI生成","rat":"live in harmony with（与……和谐相处）为固定搭配。stability 稳定；reform 改革；consultation 磋商，均不符。"},
+    {"q":"Peace and ___ are necessary for a country to develop well.","opts":["harmony","reform","initiative","stability"],"ans":3,"source":"AI生成","rat":"peace and stability（和平与稳定）符合“国家发展所需”。harmony 和谐（语义近但 peace and stability 是固定搭配）；reform 改革；initiative 倡议，均不如 stability 贴切。"},
+    {"q":"China put forward an ___ to build a better and shared world.","opts":["initiative","stability","harmony","equality"],"ans":0,"source":"AI生成","rat":"put forward an initiative（提出倡议）符合“建设更美好的共享世界”。stability 稳定；harmony 和谐；equality 平等，均不符。"},
+    {"q":"We should develop in a ___ way to protect the earth for the future.","opts":["mutual","sustainable","inclusive","joint"],"ans":1,"source":"AI生成","rat":"in a sustainable way（以可持续的方式）符合“为未来保护地球”。mutual 相互的；inclusive 包容的；joint 共同的，均不符。"},
+    {"q":"Everyone should be treated with respect, and ___ for all is our goal.","opts":["stability","reform","equality","initiative"],"ans":2,"source":"AI生成","rat":"equality for all（人人平等）符合“每个人都应受到尊重”。stability 稳定；reform 改革；initiative 倡议，均不符。"},
+    {"q":"Cultural ___ makes our world richer and more colourful.","opts":["stability","reform","initiative","diversity"],"ans":3,"source":"AI生成","rat":"cultural diversity（文化多样性）符合“让世界更丰富多彩”。stability 稳定；reform 改革；initiative 倡议，均不符。"},
+    {"q":"Close ___ between the two nations has brought benefits to both peoples.","opts":["cooperation","stability","reform","equality"],"ans":0,"source":"AI生成","rat":"close cooperation（密切合作）符合“给两国人民带来好处”。stability 稳定；reform 改革；equality 平等，均不符。"},
+    {"q":"The country carried out a major ___ to improve its education system.","opts":["harmony","reform","stability","initiative"],"ans":1,"source":"AI生成","rat":"carry out a reform（进行改革）符合“改善教育体系”。harmony 和谐；stability 稳定；initiative 倡议，均不符。"},
+    {"q":"The two sides solved the problem through friendly ___.","opts":["harmony","stability","consultation","equality"],"ans":2,"source":"AI生成","rat":"through friendly consultation（通过友好磋商）符合“双方解决问题”。harmony 和谐；stability 稳定；equality 平等，均不符。"},
+    {"q":"The two companies decided to work ___ on the new project.","opts":["harmony","stability","reform","jointly"],"ans":3,"source":"AI生成","rat":"work jointly（共同合作）符合“两家公司决定共同开发新项目”，jointly 是副词。harmony、stability、reform 为名词，不符副词位置。"},
+    {"q":"Our school welcomes students of all backgrounds in an ___ way.","opts":["inclusive","mutual","joint","initial"],"ans":0,"source":"AI生成","rat":"inclusive 取“包容的”生义，in an inclusive way（以包容的方式）。mutual 相互的；joint 共同的；initial 最初的，均不符。"},
+    {"q":"Trade brings ___ benefits to both sides, helping each other grow.","opts":["inclusive","mutual","joint","initial"],"ans":1,"source":"AI生成","rat":"mutual 取“相互的”生义，mutual benefits（互利）。inclusive 包容的；joint 共同的；initial 最初的，均不符。"},
+    {"q":"The country invested heavily in ___ such as roads and bridges.","opts":["harmony","stability","infrastructure","reform"],"ans":2,"source":"AI生成","rat":"infrastructure 取“基础设施”的生义，如道路和桥梁。harmony 和谐；stability 稳定；reform 改革，均不符。"},
+    {"q":"Working together, we can build a more ___ and peaceful world.","opts":["mutual","joint","initial","prosperous"],"ans":3,"source":"AI生成","rat":"prosperous（繁荣的）派生自 prosperity，a more prosperous world（更繁荣的世界）。mutual 相互的；joint 共同的；initial 最初的，均不符。"}
+  ]
+}

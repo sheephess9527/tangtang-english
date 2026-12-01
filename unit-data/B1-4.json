@@ -1,0 +1,53 @@
+{
+  "title": "Natural Disasters (自然灾害)",
+  "msg": "糖糖，灾难无情，但定语从句有规律可循。分清修饰人还是物，咱们就能在地震废墟中精准“营救”出正确答案！",
+  "words": [
+    {"w":"rescue","m":"n./v.营救","d":"come to rescue","ex":"The firefighters carried out a dramatic rescue of the trapped child.","exCn":"消防员们对被困的孩子展开了一场惊险的救援行动。"},
+    {"w":"survive","m":"v.幸存","d":"survival n.","ex":"Only a few people managed to survive the terrible earthquake.","exCn":"在那场可怕的地震中，只有少数人幸存下来。"},
+    {"w":"damage","m":"n./v.损害","d":"do damage to (to是介词)","ex":"The flood caused serious damage to thousands of homes.","exCn":"洪水对数千户家庭造成了严重破坏。"},
+    {"w":"shelter","m":"n.避难所","d":"take shelter","ex":"The villagers found shelter in the school building during the storm.","exCn":"暴风雨期间，村民们在学校大楼里避难。"},
+    {"w":"ruin","m":"n.废墟","d":"in ruins","ex":"Years of neglect left the once-beautiful garden in ruins.","exCn":"多年的疏于照料，让那座曾经美丽的花园变得一片荒芜。"},
+    {"w":"shock","m":"n.震惊/打击；v.使震惊","d":"shocked adj.","ex":"The news of the accident came as a great shock to everyone.","exCn":"这起事故的消息让所有人大为震惊。"},
+    {"w":"trap","m":"v.困住","d":"be trapped in","ex":"Several miners were trapped underground for more than two days.","exCn":"几名矿工被困在地下超过两天。"},
+    {"w":"breathe","m":"v.呼吸","d":"breath n.","ex":"Take a moment to breathe deeply when you feel stressed.","exCn":"感到压力时，花片刻时间做几次深呼吸。"},
+    {"w":"effort","m":"n.努力","d":"make an effort","ex":"It takes a great deal of effort to master a foreign language.","exCn":"掌握一门外语需要付出大量的努力。"},
+    {"w":"calm","m":"adj.冷静的","d":"keep calm","ex":"The rescue workers stayed calm and focused throughout the operation.","exCn":"救援人员在整个行动中始终保持冷静和专注。"}
+  ],
+  "l2": [
+    {"w":"affect","m":"派生: effect(影响/效果)"},
+    {"w":"strike","m":"熟义:罢工；生义:(灾难)袭击"},
+    {"w":"erupt","m":"派生: eruption(爆发)"},
+    {"w":"bury","m":"变形: buried(被埋葬的)"}
+  ],
+  "grammar": [
+    {"t":"定语从句 (who/which/that) 二分法","r":"先找先行词（它不一定紧挨着空格，可能被介词短语隔开：the book on the desk which…），再看关系词在从句里作什么：人作主语 who/that，人作宾语 whom/who/that，物 which/that，表所属用 whose。逗号后不用 that，介词后只用 which/whom。","p":"The girl who saved the little boy was very brave."},
+    {"t":"关系代词作主语的单复数","r":"关系代词作主语时，谓语动词的单复数同先行词一致。","p":"The buildings that were destroyed will be rebuilt."},
+    {"t":"rescue vs save 的细微差别","r":"两者都有“救”的意思，但 rescue 更强调从危险中（如地震、火灾）营救出来。","p":"The rescue team worked hard to save the victims."}
+  ],
+  "sentences": [
+    {"e":"I express my heartfelt thanks to you for your timely help.","z":"我对你的及时帮助表示衷心感谢。"},
+    {"e":"He stood there, staring at the ruins in shock.","z":"他震惊地盯着废墟。"}
+  ],
+  "questions": [
+    {"q":"The brave girl ___ saved the little boy has been praised by everyone.","opts":["who","which","whom","whose"],"ans":0,"source":"AI生成","rat":"先行词 girl 指人且在从句中作主语，用 who。which 指物；whom 作宾语；whose 表所属，均不合。"},
+    {"q":"The buildings ___ were destroyed in the earthquake will soon be rebuilt.","opts":["who","which","what","whose"],"ans":1,"source":"AI生成","rat":"先行词 buildings 指物作主语，用 which（或 that）。who 指人；what 不引导定语从句；whose 表所属，均不合。"},
+    {"q":"The rescue team found a child ___ parents had been trapped in the ruins.","opts":["who","whom","whose","which"],"ans":2,"source":"AI生成","rat":"关系词修饰 parents 表所属（孩子的父母），用 whose。who、whom 作主宾语；which 指物，均不符。"},
+    {"q":"The earthquake ___ hit the city last night caused great damage.","opts":["who","whom","whose","which"],"ans":3,"source":"AI生成","rat":"先行词 earthquake 指物作主语，用 which（或 that）。who、whom 指人；whose 表所属，均不合。"},
+    {"q":"The volunteers who ___ hard to save people were warmly thanked.","opts":["worked","works","work","is working"],"ans":0,"source":"AI生成","rat":"先行词 volunteers 为复数且语境是过去事件，从句谓语用 worked。works、is working 为单数；work 与过去语境不符。"},
+    {"q":"After the earthquake, many people were ___ under the ruins.","opts":["trap","trapped","trapping","to trap"],"ans":1,"source":"AI生成","rat":"be trapped under（被困）是被动结构，people 是被困者，用过去分词 trapped。trap 原形；trapping 主动/进行；to trap 不符被动。"},
+    {"q":"In an emergency, you should keep ___ instead of panicking.","opts":["calmly","calmness","calm","calming"],"ans":2,"source":"AI生成","rat":"keep 是系动词，后接形容词作表语，calm（冷静的）。calmly 副词；calmness 名词；calming 令人镇静的（修饰物），均不合系动词后接表语。"},
+    {"q":"Rescue workers made every ___ to find survivors in the collapsed building.","opts":["shelter","ruin","shock","effort"],"ans":3,"source":"AI生成","rat":"make every effort（尽一切努力）是固定搭配。shelter 避难所；ruin 废墟；shock 震惊，均不符。"},
+    {"q":"The whole city lay ___ after the powerful tsunami struck.","opts":["in ruins","in shocks","in shelters","in efforts"],"ans":0,"source":"AI生成","rat":"in ruins（成为废墟）是固定搭配，描述城市被摧毁。in shocks、in shelters、in efforts 均非正确固定短语。"},
+    {"q":"During the storm, many families took ___ in a local school building.","opts":["shock","shelter","ruin","effort"],"ans":1,"source":"AI生成","rat":"take shelter（避难）是固定搭配。shock 震惊；ruin 废墟；effort 努力，均不与 take 构成“避难”之意。"},
+    {"q":"A huge flood ___ the small coastal village last summer.","opts":["breathed","rescued","struck","survived"],"ans":2,"source":"AI生成","rat":"strike 取“（灾难）袭击”的生义（熟义是“罢工”），struck the village 表“袭击村庄”。breathe 呼吸；rescue 营救；survive 幸存，均不符。"},
+    {"q":"The volcano ___ without warning, sending ash high into the sky.","opts":["rescued","breathed","trapped","erupted"],"ans":3,"source":"AI生成","rat":"erupt（爆发）是描述火山活动的专用词。rescue 营救；breathe 呼吸；trap 困住，均不符。"},
+    {"q":"The landslide ___ several houses under tons of mud and rocks.","opts":["buried","rescued","survived","breathed"],"ans":0,"source":"AI生成","rat":"bury（掩埋）符合“滑坡把房屋埋在泥石下”。rescue 营救；survive 幸存（主被动错误）；breathe 呼吸，均不符。"},
+    {"q":"The earthquake had a serious ___ on the local economy.","opts":["affect","effect","effective","affection"],"ans":1,"source":"AI生成","rat":"effect（名词：影响）是 affect 的派生名词，have an effect on 固定搭配。affect 动词；effective 形容词；affection 感情，均不符。"},
+    {"q":"The disease has ___ millions of people across the whole region.","opts":["effected","rejected","affected","reflected"],"ans":2,"source":"AI生成","rat":"affect（动词：影响）符合“疾病影响数百万人”。effected 实现（少用）；rejected 拒绝；reflected 反映，均不符。"},
+    {"q":"I express my heartfelt thanks to you for your ___ help during the disaster.","opts":["lively","lovely","lonely","timely"],"ans":3,"source":"AI生成","rat":"timely help（及时的帮助）符合语境。lively 活泼的；lovely 可爱的；lonely 孤独的，均不符“及时”。"},
+    {"q":"He stood there, staring at the ruins in ___.","opts":["shock","effort","shelter","rescue"],"ans":0,"source":"AI生成","rat":"in shock（震惊地）表示因看到废墟而处于震惊状态。effort 努力；shelter 避难；rescue 营救，均不符“震惊”的情绪。"},
+    {"q":"The firefighters worked hard to ___ as many people as possible from the fire.","opts":["survive","rescue","trap","damage"],"ans":1,"source":"AI生成","rat":"rescue（从危险中营救）符合“从火中救人”。survive 幸存（主语错误）；trap 困住（反义）；damage 损害（不能接人），均不符。"},
+    {"q":"The flood ___ great damage to the crops and roads in the area.","opts":["made","took","did","gave"],"ans":2,"source":"AI生成","rat":"do damage to（对……造成损害）是固定搭配。make、take、give 均不与 damage to 构成该固定表达。"},
+    {"q":"It was hard to ___ in the thick smoke, so they crawled close to the floor.","opts":["breath","breathing","breathed","breathe"],"ans":3,"source":"AI生成","rat":"不定式 to 后接动词原形 breathe（呼吸，动词）。breath 是名词；breathing 动名词/现在分词；breathed 过去式，均不符 to do 结构。"}
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Science and Scientists (科学与科学家)",
+  "msg": "糖糖，带着科学家的探究精神来学习！记住“be to blame”主动表被动的特殊用法，这是避开命题人陷阱的关键！",
+  "words": [
+    {"w":"characteristic","m":"n.特征","d":"character n.","ex":"Curiosity is a characteristic that all great scientists seem to share.","exCn":"好奇心是所有伟大科学家似乎都具备的共同特质。"},
+    {"w":"conclude","m":"v.推断出","d":"conclusion n.","ex":"After reviewing the evidence, the judge concluded that the man was innocent.","exCn":"在审查了证据之后，法官得出结论，认为该男子是无辜的。"},
+    {"w":"defeat","m":"v.击败；n.失败/战败","d":"suffer a defeat","ex":"The team suffered a painful defeat in the final match of the season.","exCn":"球队在本赛季决赛中遭受了一场痛苦的失败。"},
+    {"w":"expose","m":"v.暴露","d":"exposure n.","ex":"The journalist exposed the truth about the company's illegal activities.","exCn":"这位记者揭露了该公司违法活动的真相。"},
+    {"w":"cure","m":"v./n.治愈","d":"cure sb of sth","ex":"Scientists are still searching for a cure for the common cold.","exCn":"科学家们仍在寻找治疗普通感冒的方法。"},
+    {"w":"victim","m":"n.受害者","d":"fall victim to","ex":"The charity provided food and shelter to the victims of the flood.","exCn":"慈善机构为洪灾受害者提供了食物和住所。"},
+    {"w":"severe","m":"adj.严重的","d":"severely adv.","ex":"The city was hit by a severe snowstorm that lasted three days.","exCn":"这座城市遭受了一场持续三天的严重暴风雪袭击。"},
+    {"w":"investigate","m":"v.调查","d":"investigation n.","ex":"The police promised to investigate the cause of the mysterious fire.","exCn":"警方承诺调查这场神秘火灾的原因。"},
+    {"w":"blame","m":"v.责备","d":"be to blame","ex":"You cannot blame others for problems that are your own responsibility.","exCn":"你不能把自己应负的责任推卸给别人。"},
+    {"w":"suspect","m":"v.怀疑","d":"suspicion n.","ex":"The police suspect that the theft was carried out by someone who knew the area well.","exCn":"警方怀疑盗窃行为是由一个熟悉该地区的人实施的。"}
+  ],
+  "l2": [
+    {"w":"handle","m":"熟义:把手；生义:处理/操纵(v.)"},
+    {"w":"suspect","m":"生义:怀疑/嫌疑犯"},
+    {"w":"blame","m":"生义:责备/责任 (be to blame)"},
+    {"w":"absorb","m":"搭配: be absorbed in(全神贯注于)"}
+  ],
+  "grammar": [
+    {"t":"be to blame 的主动表被动陷阱","r":"意为“应受责备”。绝对没有被动语态！严禁写成 is to be blamed。","p":"Who is to blame for the fire?"},
+    {"t":"suspect sb of doing","r":"怀疑某人做了某事。注意介词用 of。","p":"The police suspected him of stealing."},
+    {"t":"expose to (被动考法)","r":"be exposed to... 暴露于。常考过去分词作状语。","p":"Exposed to the sun, his skin got burned. (Exposed表被动)"}
+  ],
+  "sentences": [
+    {"e":"It is his great passion and persistence that lead to the scientific breakthrough.","z":"正是他的极大热情和坚持导致了科学的突破。"},
+    {"e":"Science requires us to observe carefully and draw conclusions based on facts.","z":"科学要求我们仔细观察并根据事实得出结论。"}
+  ],
+  "questions": [
+    {"q":"Who do you think ___ for the terrible traffic accident?","opts":["is to blame","is to be blamed","blames","is blaming"],"ans":0,"source":"AI生成","rat":"be to blame 用主动形式表被动含义（应受责备），不能写成 is to be blamed。blames、is blaming 不表“应受责备”，均不符。"},
+    {"q":"It was the careless driver who ___ for the serious accident.","opts":["was to be blamed","was to blame","blamed","was blaming"],"ans":1,"source":"AI生成","rat":"be to blame 主动表被动（应受责备），用 was to blame。was to be blamed、blamed、was blaming 均不符该固定用法。"},
+    {"q":"The police strongly suspected him ___ breaking into the house.","opts":["for","with","of","in"],"ans":2,"source":"AI生成","rat":"suspect sb of doing（怀疑某人做了某事），介词用 of。for、with、in 均不与 suspect 这样搭配。"},
+    {"q":"The teacher suspected the boy ___ copying others' homework.","opts":["for","with","about","of"],"ans":3,"source":"AI生成","rat":"suspect sb of doing（怀疑某人做某事），介词用 of。for、with、about 均不与 suspect 搭配此意。"},
+    {"q":"___ to strong sunlight for too long, his skin was badly burned.","opts":["Exposed","Expose","Exposing","To expose"],"ans":0,"source":"AI生成","rat":"skin 与 expose 是被动关系（被暴露），用过去分词 Exposed 作状语。Exposing 表主动；Expose、To expose 形式错误。"},
+    {"q":"___ to the cold wind all night, the old man caught a bad cold.","opts":["Expose","Exposed","Exposing","To expose"],"ans":1,"source":"AI生成","rat":"man 与 expose 是被动关系（被暴露于冷风），用过去分词 Exposed 作状语。Exposing 表主动；Expose、To expose 形式错误。"},
+    {"q":"The scientists are working hard to ___ the real cause of the disease.","opts":["defeat","cure","investigate","suspect"],"ans":2,"source":"AI生成","rat":"investigate the cause（调查原因）搭配恰当。defeat 击败；cure 治愈；suspect 怀疑，均不符“查明原因”。"},
+    {"q":"A good scientist must observe carefully before drawing a ___.","opts":["defeat","victim","characteristic","conclusion"],"ans":3,"source":"AI生成","rat":"draw a conclusion（得出结论）符合“仔细观察后下结论”。defeat 击败；victim 受害者；characteristic 特征，均不符。"},
+    {"q":"Curiosity is an important ___ of every great scientist.","opts":["characteristic","defeat","victim","conclusion"],"ans":0,"source":"AI生成","rat":"characteristic（特征/品质）符合“好奇心是伟大科学家的重要特征”。defeat 击败；victim 受害者；conclusion 结论，均不符。"},
+    {"q":"Our football team suffered a heavy ___ in last week's match.","opts":["victim","defeat","characteristic","conclusion"],"ans":1,"source":"AI生成","rat":"suffer a defeat（遭遇失败/惨败）符合语境。victim 受害者；characteristic 特征；conclusion 结论，均不符。"},
+    {"q":"Thousands of people fell ___ to the terrible disease that year.","opts":["defeat","blame","victim","conclusion"],"ans":2,"source":"AI生成","rat":"fall victim to（成为……的受害者）是固定搭配，符合“患上可怕疾病”。defeat 失败；blame 责备；conclusion 结论，均不符。"},
+    {"q":"The patient suffered from a ___ illness and had to stay in hospital.","opts":["severely","severity","severed","severe"],"ans":3,"source":"AI生成","rat":"a severe illness（严重的疾病），形容词 severe 修饰名词。severely 副词；severity 名词；severed 切断的，均不符。"},
+    {"q":"This special medicine can ___ many patients of the rare disease.","opts":["cure","defeat","suspect","investigate"],"ans":0,"source":"AI生成","rat":"cure sb of sth（治愈某人某病）是固定搭配。defeat 击败；suspect 怀疑；investigate 调查，均不符。"},
+    {"q":"After many experiments, they finally ___ that the water was unsafe.","opts":["defeated","concluded","suspected","exposed"],"ans":1,"source":"AI生成","rat":"conclude that（推断出）符合“多次实验后推断出水不安全”。defeat 击败；suspect 怀疑；expose 暴露，均不符。"},
+    {"q":"The doctor ___ that the patient might have eaten something bad.","opts":["defeated","cured","suspected","investigated"],"ans":2,"source":"AI生成","rat":"suspect that（怀疑）符合“医生怀疑病人吃了坏东西”。defeat 击败；cure 治愈；investigate 调查，均不符。"},
+    {"q":"You should not ___ others for a mistake that is your own.","opts":["cure","expose","conclude","blame"],"ans":3,"source":"AI生成","rat":"blame sb（责备某人）符合“不该把自己的错怪到别人头上”。cure 治愈；expose 暴露；conclude 推断，均不符。"},
+    {"q":"He is good at ___ difficult problems in a calm and careful way.","opts":["handling","defeating","suspecting","exposing"],"ans":0,"source":"AI生成","rat":"handle 取“处理/应对”的生义（熟义是“把手”），handle problems（处理问题）。defeat 击败；suspect 怀疑；expose 暴露，均不符。"},
+    {"q":"He was so ___ in the experiment that he forgot to have lunch.","opts":["defeated","absorbed","exposed","suspected"],"ans":1,"source":"AI生成","rat":"be absorbed in（全神贯注于）是固定搭配，符合“专注实验忘了吃午饭”。defeated 被击败；exposed 暴露；suspected 被怀疑，均不符。"},
+    {"q":"The police are still trying to find the ___ who stole the painting.","opts":["defeat","characteristic","suspect","conclusion"],"ans":2,"source":"AI生成","rat":"suspect 取“嫌疑犯”的生义（熟义是“怀疑”），the suspect（嫌疑人）。defeat 失败；characteristic 特征；conclusion 结论，均不符。"},
+    {"q":"It is his great passion and patience ___ lead to the scientific breakthrough.","opts":["when","which","what","that"],"ans":3,"source":"AI生成","rat":"强调句强调主语 his great passion and patience，连接词用 that。when 强调时间；which、what 不用于此强调结构，均不符。"}
+  ]
+}

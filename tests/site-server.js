@@ -1,12 +1,10 @@
-const { readFileSync } = require('node:fs');
+const { readFileSync, readdirSync } = require('node:fs');
 const { createServer } = require('node:http');
 const { join } = require('node:path');
 const unitKeys = require('../unit-data/index.json');
 
 const assets = {
   '/index.html': 'text/html; charset=utf-8',
-  '/app.js': 'text/javascript',
-  '/tailwind.css': 'text/css',
   '/sw.js': 'text/javascript',
   '/manifest.json': 'application/manifest+json',
   '/favicon.ico': 'image/x-icon',
@@ -23,20 +21,26 @@ const assets = {
 
 function createSiteServer(isUnavailable = () => false) {
   const root = join(__dirname, '..');
-  const [rule, ...headerLines] = readFileSync(join(root, '_headers'), 'utf8').trim().split(/\r?\n/);
-  if (rule !== '/*' || headerLines.some((line) => !/^\s+[\w-]+:/.test(line))) {
-    throw new Error('Smoke server expects one /* rule in _headers');
-  }
-  const headers = Object.fromEntries(headerLines.map((line) => {
-    const colon = line.indexOf(':');
-    return [line.slice(0, colon).trim(), line.slice(colon + 1).trim()];
-  }));
-  const files = new Map(Object.entries(assets).map(([path, type]) => [
+  const rules = readFileSync(join(root, '_headers'), 'utf8').trim().split(/\r?\n\r?\n/).map((block) => {
+    const [pattern, ...lines] = block.split(/\r?\n/);
+    const headers = Object.fromEntries(lines.map((line) => {
+      const colon = line.indexOf(':');
+      return [line.slice(0, colon).trim(), line.slice(colon + 1).trim()];
+    }));
+    return { pattern, headers };
+  });
+  const bundles = readdirSync(join(root, 'hashed-assets')).map((name) => [
+    '/hashed-assets/' + name, name.endsWith('.js') ? 'text/javascript' : 'text/css',
+  ]);
+  const files = new Map([...Object.entries(assets), ...bundles].map(([path, type]) => [
     path, { type, body: readFileSync(join(root, path.slice(1))) },
   ]));
 
   return createServer((request, response) => {
     const { pathname } = new URL(request.url, 'http://127.0.0.1');
+    const headers = Object.assign({}, ...rules.filter(({ pattern }) =>
+      pattern.endsWith('*') ? pathname.startsWith(pattern.slice(0, -1)) : pathname === pattern
+    ).map(rule => rule.headers));
     if (isUnavailable(pathname)) {
       response.writeHead(503, headers).end();
       return;

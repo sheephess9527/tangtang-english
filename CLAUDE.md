@@ -24,7 +24,7 @@
 - **搜索与分享**：首页 `index.html` 的 `<head>` 提供中文搜索摘要、规范网址及 Open Graph / Twitter 大图卡片；卡片图 `og-image.jpg` 仅供分享抓取，不参与首屏加载或 SW 预缓存。仓库根目录的 `robots.txt` 允许常规搜索爬虫（包括 Baiduspider、PetalBot），并声明 `Sitemap: https://www.tangguo.us/sitemap.xml`。
 - **浏览器标签页图标**：首页显式引用 `/favicon.ico`；与 PWA / iOS 主屏幕图标使用同一设计。
 - **登录（4 账号，数据各自隔离）**：`0825`糖糖（主用户）· `0315`妈妈（督学报告）· `9999`爸爸（独立试用）· `0000`管理员（全账户总览）。
-- **预编译静态资源**：React 与应用打包为本地 `app.js`，Tailwind CLI 生成 `tailwind.css`；手机不再执行 Babel 或下载 React/Tailwind CDN 脚本，学习功能和账号保持不变。本地移动 Lighthouse 三次中位数 90 分（旧 main 28、线上旧版 27），测量口径与完整指标见 README §15，不等同于线上部署后的保证值。
+- **预编译静态资源**：React 与应用打包为本地 JS，Tailwind CLI 生成 CSS；两者使用内容哈希文件名，可在浏览器缓存一年，页面和 SW 仍须重新验证。手机不再执行 Babel 或下载 React/Tailwind CDN 脚本，学习功能和账号保持不变。本地移动 Lighthouse 三次中位数 90 分（旧 main 28、线上旧版 27），测量口径与完整指标见 README §15，不等同于线上部署后的保证值。
 - **持续集成**：PR 与推送到 `main` 时检查提交的构建产物是否最新，验证 PWA 清单及安装资源，并用 Chromium 对首页、登录、今日任务、单元按需加载和离线练习执行冒烟测试，另测 Service Worker 缓存上限。
 - **今日任务（落地页 = 每日自适应学习路线）**：登录默认页。按糖糖的真实数据自动排 6-7 步：①温故到期单元 ②复习到期旧词 ③学新词 ④补薄弱语法点 ⑤针对性练习（错题优先）⑥**今日题型轮换**（周一完形/周二七选五/周三阅读/周四精听/周五续写训练/周六词块/周日卡片）⑦1 分钟总结。每步可展开看"为什么安排/今天最需要/完成后/明天会怎样"。底部「看得见的成长」面板（学过词/牢固词/攻克错题/连续天数/达标单元）+「本周板块覆盖」7 格打勾。
 - **学一学**：核心笔记（单元词汇 w/m/d/ex + 语法 + 例句，单词行有"档案"入口）· 词块工坊（一个词四层：含义→搭配→例句→自己造句，存"我的好句本"）· 互动卡片 · 写作宝典（含**续写训练**+应用文训练两个四步训练器、应用文模板、续写素材、写作心法）。
@@ -45,9 +45,9 @@
 ## 架构约束（不要破坏）
 - **用户明确批准预编译（2026-11-23）**：无后端；`src/app.jsx` 保留原应用，`src/main.js` 先导入 `src/globals.js` 设置 React/ReactDOM 全局，再导入应用。
 - `npm ci && npm run build`：esbuild 打包生产 React 18.3.1，目标 Safari 14.1；Tailwind 3.4.16 CLI 扫描 `index.html` 和 `src/**/*.jsx`，数据映射类名在 `tailwind.config.js` 中额外 safelist。共享内联样式保持在 HTML，Tailwind 样式表在其后，维持旧 CDN 的覆盖顺序。
-- **Cloudflare 不执行构建**（`assets.directory: "."`）：必须提交 `app.js`、`tailwind.css` 和锁文件；`.assetsignore` 排除源码、依赖、构建配置。CSP 不再允许 CDN 或 unsafe-eval，唯一例外是 Cloudflare 边缘注入的 Web Analytics 信标（`script-src https://static.cloudflareinsights.com`、`connect-src https://cloudflareinsights.com`，`sw.js` 对其直通）；SW 预缓存本地构建产物。
+- **Cloudflare 不执行构建**（`assets.directory: "."`）：必须提交 `hashed-assets/` 中的文件、`index.html`、`sw.js` 和锁文件；`.assetsignore` 排除源码、依赖、构建配置。CSP 不再允许 CDN 或 unsafe-eval，唯一例外是 Cloudflare 边缘注入的 Web Analytics 信标（`script-src https://static.cloudflareinsights.com`、`connect-src https://cloudflareinsights.com`，`sw.js` 对其直通）；SW 预缓存本地构建产物。
 - **爬虫规则**：`/robots.txt` 由 Cloudflare 以纯文本服务，`sw.js` 对其直通。AI Crawl Control / Managed robots.txt 可在文件前插入托管规则；若线上结果与仓库不同，检查控制台设置（包括 Baiduspider、PetalBot 的访问策略）。
-- **修改 `src/app.jsx` 后，必须重新构建并提交 `app.js` / `tailwind.css`**：编辑源码 → `npm ci && npm run build` → 浏览器检查 → 同一提交包含源码、生成产物和文档。Cloudflare 不替你构建，无需付费服务或构建分钟数。
+- **修改 `src/app.jsx` 后，必须重新构建并提交产物及引用的变更**：编辑源码 → `npm ci && npm run build` → 浏览器检查 → 同一提交包含源码、`hashed-assets/`（含旧产物的删除）、`index.html`、`sw.js` 的变更和文档。Cloudflare 不替你构建，无需付费服务或构建分钟数。
 
 ## 改完必做：生产构建校验（否则线上白屏）
 ```bash
@@ -56,9 +56,10 @@ npm run build
 ```
 
 ## CI 与无头浏览器验证
-`.github/workflows/ci.yml` 使用 Node.js 22 构建，并对比 `HEAD` 中的 `app.js` / `tailwind.css`。本地运行 `npm ci && npm run build` 后，用 `npx playwright install chromium` 安装浏览器，再运行 `npm run test:smoke`。测试自动启动本地服务，读取 `_headers` 的 `/*` 安全响应头，检查 PWA 清单及其安装资源的 HTTP 200 响应、首页、登录后的今日任务、单元按需加载和离线练习、控制台和 CSP，不部署站点。`npm run test:sw`（`tests/sw-cache.spec.js`，CI 也跑）检查 SW 缓存键去查询串、运行时条目上限与预缓存保留。其他功能及布局仍需单独验证；Python 静态服务器不会自动发送 `_headers` 中的响应头。
+`.github/workflows/ci.yml` 使用 Node.js 22 构建，检查哈希产物、`index.html` 和 `sw.js` 是否与提交一致（包括漏提交和已过时的文件）。本地运行 `npm ci && npm run build` 后，用 `npx playwright install chromium` 安装浏览器，再运行 `npm run test:smoke`。测试自动启动本地服务，读取 `_headers`，检查哈希和缓存响应头、PWA 清单及安装资源、首页、今日任务、单元按需加载和离线练习、控制台和 CSP，不部署站点。`npm run test:sw`（`tests/sw-cache.spec.js`，CI 也跑）检查 SW 缓存键去查询串、运行时条目上限与预缓存保留。其他功能及布局仍需单独验证；Python 静态服务器不会自动发送 `_headers` 中的响应头。
 
 ## 关键数据/组件位置（行号约值，改前用 grep 复核）
+- 静态产物：`src/build.js` 以最终字节生成 SHA-256 文件名（前 16 位），同步更新页面引用、SW 预缓存路径及缓存名的哈希后缀。只有 `hashed-assets/` 中的哈希产物使用 `public, max-age=31536000, immutable`；`/`、`/index.html`、`/sw.js` 使用 `no-cache`。只改单元数据等非 JS/CSS 预缓存内容时，仍须手动提高 `sw.js` 的版本数字。
 - 单元数据：`unit-data/<单元>.json` 存 35 单元学习内容（`words` 含 w/m/d/ex/exCn）与 700 道精选题（`questions`，无 meta/难度字段），原 `UNIT_DB` 和 `QUESTION_BANK` 不再内联。`unit-data/index.json` 共用于应用与 SW；`src/unit-data.js` 管理单元读取和缓存；`src/app.jsx` 的 `useRequiredUnits` / `useUnitAction` 协调界面和练习操作。
 - 其他数据仍在 `src/app.jsx`：`WRITING_DB` 写作宝典 · `GRAMMAR_FILL_DB` 语法填空35篇（blank 带 tag 语法点标签）· `READING_DB` 阅读（题带 skill 标签）· `CLOZE_DB`/`SEVEN_DB` 完形/七选五（无结构化标签）· `EXAM_TIPS_DB` 每单元诀窍 · `SRS_INTERVALS` · `VOCAB_LADDER` 单词记忆阶梯 · `MISTAKE_CAUSES` 错因六分类 · `WRITING_TRAIN_DB` 写作四步训练3套。行号会漂移，用 rg 按符号定位。
 - 组件：`LoginScreen` · `FlashcardCarousel` · `VocabDrill`(智能模式按盒1-5配题型，globalItems=跨单元今日复习) · `GrammarFill` · `ReadingView` · `ClozeView` · `SevenView` · `WritingView`(secTabs：续写训练/应用文训练/应用文模板/续写素材/写作心法) · `XuxieTrainer`(读后续写四步训练，数据 `XUXIE_TRAIN_DB`：读懂原文→抓伏笔→定走向→句子升格→谋篇成段→对照范文，打卡复用 writingTrain) · `WRITING_TRAIN_DB`(应用文四步训练) · `ChunkWorkshop`(词块工坊：含义→搭配→例句→造句，好句本存 mySentences) · `ListeningView`(句子精听：变速/主旨/细节/对照) · `App`（行号会漂，改前 grep）
@@ -152,6 +153,8 @@ npm run build
 > 格式：`提交简述 —— 做了什么 / 为什么`。这是给下一个 AI 的记忆，别省。
 
 - **12-01 站点地图与无脚本提示（优化项 11）** —— 将 `sitemap.xml` 的首页 `lastmod` 更新为 2026-12-01，并在首页加入中文 `<noscript>` 提示 / 让搜索引擎获知首页更新，也让无法运行 JavaScript 的访客知道如何继续。
+
+- **12-01 JS/CSS 内容哈希与缓存** —— 构建同步生成哈希产物、页面引用和 SW 预缓存路径，并清理旧产物；CI 检查这些文件是否最新 / 内容不变时可复用一年缓存，文件改动后通过新网址加载，页面和 SW 仍须重新验证。
 
 - **11-30 PWA 安装素材** —— 清单增加稳定标识、独立抗裁切图标和手机/桌面 WebP 截图 / 让系统裁切保留品牌标志，并让支持的浏览器展示更丰富的安装界面。冒烟测试检查清单和安装资源可达；`tt-cache-v8-pwa-icons` 预缓存新图标并保留已有的 favicon、单元数据预缓存及运行时缓存上限。
 

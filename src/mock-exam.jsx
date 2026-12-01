@@ -195,7 +195,7 @@ export function MockExam({ visible, unitKey, onMistakes, onOpenMistakes }) {
     };
     useEffect(() => {
         if (visible) focusTop();
-    }, [exam, result, sectionIndex]);
+    }, [visible, exam, result, sectionIndex]);
 
     const finish = useCallback((attempt, timedOut) => {
         if (activeExam.current !== attempt) return;
@@ -262,6 +262,8 @@ export function MockExam({ visible, unitKey, onMistakes, onOpenMistakes }) {
         latestAnswers.current = next;
         setAnswers(next);
     };
+
+    if (!visible) return null;
 
     let content;
     if (result) {
@@ -335,5 +337,5 @@ export function MockExam({ visible, unitKey, onMistakes, onOpenMistakes }) {
         );
     }
 
-    return <div hidden={!visible} className="mx-auto max-w-3xl">{content}</div>;
+    return <div className="mx-auto max-w-3xl">{content}</div>;
 }

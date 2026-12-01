@@ -60,7 +60,7 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 | `apple-touch-icon.png` (180²) | iOS 主屏幕图标。 |
 | `icon-192.png` / `icon-512.png` | PWA / Android 图标（`purpose: any maskable`）。 |
 | `favicon.ico` (16² / 32² / 48²) | 浏览器标签页图标，首页显式引用。 |
-| `sw.js` | **Service Worker**：安装时先预缓存页面、图标及本地 JS/CSS，再分批预缓存单元 JSON；后续在线导航成功时在后台只补下载缺失的单元。单元数据缓存优先，未命中时联网并回填。其他本站资源网络优先，失败回退缓存；导航约 3 秒后也可回退到该网址的缓存或首页缓存，无缓存则继续等网络。保留有道音频和统计信标脚本直通；HTML 预缓存保留 `cache: 'reload'` 和 `Accept: text/html`。 |
+| `sw.js` | **Service Worker**：安装时先预缓存页面、图标及本地 JS/CSS，再分批预缓存单元 JSON；后续在线导航成功时在后台只补下载缺失的单元。单元数据缓存优先，未命中时联网并回填。其他本站资源网络优先，失败回退缓存；导航约 3 秒后也可回退到该网址的缓存或首页缓存，无缓存则继续等网络。跨域请求（有道音频、统计信标脚本）一律直通不缓存；运行时缓存键去掉查询串，只存成功响应，预缓存和单元 JSON 以外最多 30 条，超出删最早写入的；HTML 预缓存保留 `cache: 'reload'` 和 `Accept: text/html`。 |
 | `_headers` | Cloudflare 静态资源安全响应头：脚本和连接默认仅允许本站，另外只放行 Cloudflare Web Analytics（`script-src https://static.cloudflareinsights.com`、`connect-src https://cloudflareinsights.com`）；保留必要内联脚本/样式及有道音频，不允许动态代码求值。 |
 | `wrangler.jsonc` | Cloudflare 部署配置（`name: tangtang-english`，静态资源目录 `.`）。 |
 | `README.md` | 本交接文档。 |
@@ -165,7 +165,7 @@ git add src/app.jsx app.js tailwind.css README.md CLAUDE.md
 
 ### CI 与浏览器冒烟测试
 
-GitHub Actions 在每个 PR 和推送到 `main` 时使用 Node.js 22 运行：按锁文件安装依赖并构建，确认已提交的 `app.js` / `tailwind.css` 与构建结果一致，然后用 Chromium 验证首页、登录、今日任务及零控制台错误 / CSP 违规。测试只访问本地站点，使用仓库 `_headers` 中的安全响应头，不需要部署、线上账号资料或 CI 密钥。
+GitHub Actions 在每个 PR 和推送到 `main` 时使用 Node.js 22 运行：按锁文件安装依赖并构建，确认已提交的 `app.js` / `tailwind.css` 与构建结果一致，然后用 Chromium 验证首页、登录、今日任务及零控制台错误 / CSP 违规，并用 `npm run test:sw` 检查 Service Worker 缓存键不带查询串、运行时条目不超过上限且预缓存保留。测试只访问本地站点，使用仓库 `_headers` 中的安全响应头，不需要部署、线上账号资料或 CI 密钥。
 
 ```bash
 npm ci && npm run build
@@ -173,6 +173,7 @@ git ls-files --error-unmatch app.js tailwind.css
 git diff --exit-code HEAD -- app.js tailwind.css
 npx playwright install chromium
 npm run test:smoke
+npm run test:sw
 ```
 
 如果 Linux 缺少 Chromium 的系统依赖，使用 `npx playwright install --with-deps chromium`。如有意修改了构建产物，请将更新后的文件与源文件一起提交，再检查与提交内容是否一致。
@@ -270,6 +271,8 @@ npm run test:smoke
 ## 15. 更新日志
 
 - **2026-11-30 · 浏览器标签页图标**：从现有站点图标生成 `/favicon.ico`，避免浏览器请求该路径时收到 404；首页显式引用，Service Worker 将其加入预缓存，冒烟测试检查 HTTP 200、图标 MIME 类型与 ICO 文件签名。
+
+- **2026-11-30 · Service Worker 缓存上限与清理死代码**：此前 `sw.js` 按完整网址（含查询串）缓存每个同源响应，`?utm=…`、`?v=…` 会把同一文件存成无数份，404 等失败响应也会写入，缓存无上限；另有一段跨域"缓存优先"分支，在 CDN 移除后已不会命中（站点运行时的跨域请求只有已直通的有道音频和统计信标）。现在：跨域请求统一直通；缓存键为 `origin + pathname`；只缓存 `ok` 响应；预缓存清单和单元 JSON 以外的运行时条目上限 `RUNTIME_MAX_ENTRIES = 30`，超出删最早写入的；缓存版本升到 `tt-cache-v6-capped`，激活时删除旧缓存。`/robots.txt` 直通、HTML 预缓存的 `Accept: text/html`、导航约 3 秒回退不变。验证：`npm run build`、`npm run test:smoke`、新增 `npm run test:sw`（45 个不同同源资源后只剩最新 30 条、20 次 `/app.js?v=N` 只留一条无查询串键、预缓存保留；旧版 `sw.js` 下该测试失败）。
 
 - **2026-11-30 · 离线单元缓存补漏**：后续在线导航在后台补齐安装时漏下的单元；其他单元加载失败不会阻塞当前笔记、闯关、错题库或已有进度。未缓存原题的错题仍可用本地保存的选项练习；缺失单元中的到期词在今日路线里保留为待复习，联网后可重试。
 

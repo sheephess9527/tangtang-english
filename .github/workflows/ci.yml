@@ -28,3 +28,5 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Run smoke test
         run: npm run test:smoke
+      - name: Run service worker cache test
+        run: npm run test:sw

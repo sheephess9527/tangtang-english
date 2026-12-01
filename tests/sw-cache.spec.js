@@ -36,6 +36,8 @@ test('service worker normalizes query strings and caps runtime cache', async ({ 
   await context.route((url) => url.origin !== origin, (route) => route.abort());
   await page.goto(origin);
   await page.waitForFunction(() => navigator.serviceWorker.controller);
+  const scriptPath = await page.locator('script[src^="/hashed-assets/"]').getAttribute('src');
+  const stylesheetPath = await page.locator('link[href^="/hashed-assets/"]').getAttribute('href');
 
   const cachedPaths = () => page.evaluate(async (name) => {
     const cache = await caches.open(name);
@@ -43,11 +45,12 @@ test('service worker normalizes query strings and caps runtime cache', async ({ 
   }, cacheName);
 
   await expect.poll(async () => (await cachedPaths()).filter((p) => p.startsWith('/unit-data/')).length).toBe(36);
+  expect(await cachedPaths()).toEqual(expect.arrayContaining([scriptPath, stylesheetPath]));
 
   await page.goto(origin + '/?utm_source=test');
-  await page.evaluate(async () => {
-    for (let i = 0; i < 20; i++) await fetch('/app.js?v=' + i);
-  });
+  await page.evaluate(async (path) => {
+    for (let i = 0; i < 20; i++) await fetch(path + '?v=' + i);
+  }, scriptPath);
   const total = runtimeMax + 15;
   await page.evaluate(async (n) => {
     for (let i = 0; i < n; i++) await fetch('/runtime-' + i + '.txt');
@@ -57,8 +60,8 @@ test('service worker normalizes query strings and caps runtime cache', async ({ 
     .toBe(runtimeMax);
   const paths = await cachedPaths();
   expect(paths.filter((p) => p.includes('?')), 'no query-string keys').toEqual([]);
-  expect(paths.filter((p) => p === '/app.js')).toHaveLength(1);
-  for (const p of ['/', '/index.html', '/app.js', '/tailwind.css', '/manifest.json']) expect(paths).toContain(p);
+  expect(paths.filter((p) => p === scriptPath)).toHaveLength(1);
+  for (const p of ['/', '/index.html', scriptPath, stylesheetPath, '/manifest.json']) expect(paths).toContain(p);
   expect(paths).toContain('/runtime-' + (total - 1) + '.txt');
   expect(paths).not.toContain('/runtime-0.txt');
   expect(paths.filter((p) => p.startsWith('/unit-data/')), 'unit data is not evicted').toHaveLength(36);

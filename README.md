@@ -32,13 +32,13 @@
 - `src/app.jsx` 保存应用组件与其他练习数据；原单元内容和精选题库拆到 `unit-data/`，由 `src/unit-data.js` 按需读取。`index.html` 保留页面壳、共享内联样式和 Service Worker 注册。
 - `src/main.js` 先导入 `src/globals.js`，设置 `window.React` / `window.ReactDOM.createRoot`，再导入应用。
 - 依赖由 npm 锁文件固定：React / ReactDOM `18.3.1`、Tailwind CSS `3.4.16`、esbuild `0.28.2`。
-- `npm run build` 将生产 React 与 JSX 打包、压缩为根目录 `app.js`（Safari 14.1 目标），并生成 `tailwind.css`。浏览器不再实时编译 JSX，也不下载远程框架脚本。
+- `npm run build` 将生产 React 与 JSX 打包、压缩（Safari 14.1 目标），并生成 Tailwind CSS。构建按最终文件字节计算 SHA-256，取前 16 个十六进制字符写入文件名，更新 `index.html` 和 `sw.js` 的路径并移除旧产物。浏览器不再实时编译 JSX，也不下载远程框架脚本。
 - Tailwind 扫描 `index.html` 与 `src/**/*.jsx`；数据映射类名在 `tailwind.config.js` 额外 safelist。新增动态类名时须保证完整类名可被扫描或加入 safelist。
 - 样式表位于 HTML 内联样式之后，保持原有覆盖顺序。渲染入口仍为 `ReactDOM.createRoot(...).render(<App />)`。
 - 状态持久化：`localStorage`，**没有任何服务器存储**；账号和学习逻辑未随构建迁移改变。
 
 ### 为什么提交构建产物？
-Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: "."`），**不运行构建步骤**。开发者在本地构建并提交 `app.js` / `tailwind.css`，部署不需要付费服务或构建分钟数；本次迁移不引入服务器运行时。
+Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: "."`），**不运行构建步骤**。开发者在本地构建并提交 `hashed-assets/` 中的文件以及更新后的 `index.html`、`sw.js`。部署不需要付费服务、构建分钟数或服务器运行时。
 
 ---
 
@@ -54,7 +54,8 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 | `src/main.js` / `src/globals.js` | 打包入口与 React 全局初始化。 |
 | `src/tailwind.css` / `tailwind.config.js` | 样式生成入口、扫描范围和 safelist。 |
 | `package.json` / `package-lock.json` | 固定依赖版本和生产构建命令。 |
-| `app.js` / `tailwind.css` | **须提交的生产构建产物**，Cloudflare 直接服务。 |
+| `src/build.js` | 打包、生成内容哈希、更新引用并清理旧产物。 |
+| `hashed-assets/app.<hash>.js` / `hashed-assets/tailwind.<hash>.css` | **须提交的生产构建产物**，Cloudflare 直接服务；此目录只放带内容哈希的构建产物。 |
 | `.assetsignore` | 不对外服务源码、依赖和构建配置。 |
 | `manifest.json` | PWA 清单（稳定标识 `id: "/"`、名称、图标、安装截图、`display: standalone`、主题色 `#6366f1`）。 |
 | `apple-touch-icon.png` (180²) | iOS 主屏幕图标。 |
@@ -63,7 +64,7 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 | `screenshot-mobile.webp` / `screenshot-desktop.webp` | 支持丰富安装界面的浏览器按需加载：移动端今日任务（540×1080）、桌面端单词闯关（1280×800）。 |
 | `favicon.ico` (16² / 32² / 48²) | 浏览器标签页图标，首页显式引用。 |
 | `sw.js` | **Service Worker**：安装时先预缓存页面、图标及本地 JS/CSS，再分批预缓存单元 JSON；后续在线导航成功时在后台只补下载缺失的单元。单元数据缓存优先，未命中时联网并回填。其他本站资源网络优先，失败回退缓存；导航约 3 秒后也可回退到该网址的缓存或首页缓存，无缓存则继续等网络。跨域请求（有道音频、统计信标脚本）一律直通不缓存；运行时缓存键去掉查询串，只存成功响应，预缓存和单元 JSON 以外最多 30 条，超出删最早写入的；HTML 预缓存保留 `cache: 'reload'` 和 `Accept: text/html`。 |
-| `_headers` | Cloudflare 静态资源安全响应头：`script-src` 仅允许本站与 Cloudflare Web Analytics（`https://static.cloudflareinsights.com`），不再允许 `'unsafe-inline'` 或 `'unsafe-eval'`；`connect-src` 放行本站与 `https://cloudflareinsights.com`；`style-src` 因 React 动态内联样式、首页基础 `<style>` 与可打印诀窍手册保留 `'unsafe-inline'`；`media-src` 放行有道音频。 |
+| `_headers` | Cloudflare 静态资源安全与缓存响应头：`/hashed-assets/*` 为 `public, max-age=31536000, immutable`，`/`、`/index.html`、`/sw.js` 为 `no-cache`（复用前须重新验证）。`script-src` 仅允许本站与 Cloudflare Web Analytics（`https://static.cloudflareinsights.com`），不再允许 `'unsafe-inline'` 或 `'unsafe-eval'`；`connect-src` 放行本站与 `https://cloudflareinsights.com`；`style-src` 因 React 动态内联样式、首页基础 `<style>` 与可打印诀窍手册保留 `'unsafe-inline'`；`media-src` 放行有道音频。 |
 | `wrangler.jsonc` | Cloudflare 部署配置（`name: tangtang-english`，静态资源目录 `.`）。 |
 | `README.md` | 本交接文档。 |
 | `糖糖解题诀窍手册.html` / `.txt` | 从应用数据导出的可打印诀窍手册（见 §9）。 |
@@ -150,7 +151,7 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 
 ## 8. 🛠️ 如何验证改动（每次改完都要做）
 
-**修改 `src/app.jsx` 后，必须重新构建并提交 `app.js` / `tailwind.css`。** 修改 HTML 类名、Tailwind 配置或依赖后也需重新构建。
+**修改 `src/app.jsx` 后，必须重新构建并提交 `hashed-assets/`、`index.html` 和 `sw.js` 的变更（包含旧产物的删除）。** 修改 HTML 类名、Tailwind 配置或依赖后也需重新构建。
 
 ```bash
 # 编辑 src/app.jsx，然后安装锁定依赖并构建
@@ -160,19 +161,20 @@ npm ci && npm run build
 python3 -m http.server 8080
 
 # 将改动源码、文档与生成产物一起提交（不要提交 node_modules）
-git add src/app.jsx app.js tailwind.css README.md CLAUDE.md
+git add src/app.jsx hashed-assets/ index.html sw.js README.md CLAUDE.md
 ```
 - 构建成功只说明语法与打包通过；仍需用浏览器检查控制台、移动端排版与交互。Python 服务器不会读取 `_headers`，CSP 检查须使用支持该文件的服务器或注入等效响应头。
 - 大批量数据改动（如给所有单元加字段）建议写一次性 Node 脚本做精确替换，再构建与检查数据结构。
 
 ### CI 与浏览器冒烟测试
 
-GitHub Actions 在每个 PR 和推送到 `main` 时使用 Node.js 22 运行：按锁文件安装依赖并构建，确认已提交的 `app.js` / `tailwind.css` 与构建结果一致，然后验证 PWA 清单和安装资源返回 HTTP 200，并用 Chromium 验证首页、登录、今日任务、单元按需加载和离线练习，以及零控制台错误 / CSP 违规。`npm run test:sw` 另查 Service Worker 缓存键不带查询串、运行时条目不超过上限且预缓存保留。测试只访问本地站点，使用仓库 `_headers` 中的安全响应头，不需要部署、线上账号资料或 CI 密钥。
+GitHub Actions 在每个 PR 和推送到 `main` 时使用 Node.js 22 运行：按锁文件安装依赖并构建，确认已提交的哈希产物、`index.html` 和 `sw.js` 与构建结果一致，也检查新产物漏提交和旧产物未删除的情况。冒烟测试检查资源哈希及缓存响应头、PWA 清单和安装资源，并用 Chromium 验证首页、登录、今日任务、单元按需加载和离线练习，以及零控制台错误 / CSP 违规。`npm run test:sw` 另查 Service Worker 缓存键不带查询串、运行时条目不超过上限且包含哈希产物的预缓存保留。测试只访问本地站点，读取仓库 `_headers`，不需要部署、线上账号资料或 CI 密钥。
 
 ```bash
 npm ci && npm run build
-git ls-files --error-unmatch app.js tailwind.css
-git diff --exit-code HEAD -- app.js tailwind.css
+git ls-files --error-unmatch index.html sw.js hashed-assets/*.js hashed-assets/*.css
+# 构建产物已提交时，以下检查应通过（无新增、删除或修改）。
+test -z "$(git status --porcelain --untracked-files=all -- index.html sw.js hashed-assets app.js tailwind.css)"
 npx playwright install chromium
 npm run test:smoke
 npm run test:sw
@@ -202,8 +204,8 @@ npm run test:sw
 
 - 目标平台：**Cloudflare Workers 静态资源**，配置见 `wrangler.jsonc`（静态资源目录 = 仓库根 `.`）。
 - 根目录 `robots.txt` 以 `text/plain` 提供，Service Worker 不拦截。仓库规则 `User-agent: *` / `Allow: /` 允许常规搜索爬虫（包括 Baiduspider、PetalBot），并声明 `Sitemap: https://www.tangguo.us/sitemap.xml`。Cloudflare 的 AI Crawl Control / Managed robots.txt 可在仓库内容前插入更具体的规则；当前线上托管规则禁止这两个爬虫，通配允许无法覆盖它们。如线上内容与仓库不同，请在 Cloudflare 控制台检查托管规则及这两个爬虫的访问策略。
-- **先本地 `npm ci && npm run build`，提交 `app.js` 和 `tailwind.css`，再按用户确认的 Git 流程部署到 main。** Cloudflare 直接服务已提交文件，不运行构建，不需要付费服务或构建分钟数。
-- `.assetsignore` 排除源码、node_modules、包清单和 Tailwind 配置；`_headers` 提供安全响应头。运行时无需远程框架脚本或内联脚本（Service Worker 注册已并入 `src/main.js` → `app.js`）；新增资源须与 CSP 和 SW 缓存策略一致。Cloudflare 在边缘为线上页面注入 Web Analytics 信标（`static.cloudflareinsights.com/beacon.min.js`，免费功能），仓库 HTML 里没有这段脚本；CSP 只为它放行上述两个域名，`sw.js` 对信标脚本直通不缓存。本站实测信标数据 POST 到同源 `/cdn-cgi/rum`（`'self'` 已允许），`cloudflareinsights.com` 是 Cloudflare 文档要求的默认上报地址。`style-src` 保留 `'unsafe-inline'`（因 `src/app.jsx` 有 10 处 React 内联 `style={{...}}` 含动态进度条宽度、`index.html` 保留基础 `<style>` 维持与 Tailwind 的层叠顺序、以及 `糖糖解题诀窍手册.html` 使用内联样式）。
+- **先本地 `npm ci && npm run build`，提交 `hashed-assets/`、`index.html` 和 `sw.js` 的变更，再按用户确认的 Git 流程部署到 main。** Cloudflare 直接服务已提交文件，不运行构建，不需要付费服务或构建分钟数。
+- `.assetsignore` 排除源码、node_modules、包清单和 Tailwind 配置；`_headers` 提供安全与缓存响应头。运行时无需远程框架脚本或内联脚本（Service Worker 注册已并入 `src/main.js` → `hashed-assets/app.*.js`）；新增资源须与 CSP 和 SW 缓存策略一致。Cloudflare 在边缘为线上页面注入 Web Analytics 信标（`static.cloudflareinsights.com/beacon.min.js`，免费功能），仓库 HTML 里没有这段脚本；CSP 只为它放行上述两个域名，`sw.js` 对信标脚本直通不缓存。本站实测信标数据 POST 到同源 `/cdn-cgi/rum`（`'self'` 已允许），`cloudflareinsights.com` 是 Cloudflare 文档要求的默认上报地址。`style-src` 保留 `'unsafe-inline'`（因 `src/app.jsx` 有 10 处 React 内联 `style={{...}}` 含动态进度条宽度、`index.html` 保留基础 `<style>` 维持与 Tailwind 的层叠顺序、以及 `糖糖解题诀窍手册.html` 使用内联样式）。
 - **HSTS 现状（2026-12-01 实测）**：`http://www.tangguo.us/` 和 `http://tangguo.us/` 均 301 重定向至 `https://www.tangguo.us/`，但 `https://www.tangguo.us/`（HTTP 200）与 `https://tangguo.us/`（HTTP 301）均未返回 `Strict-Transport-Security` 响应头。未在 `_headers` 中添加 HSTS（该文件不会覆盖根域名 301 跳转，且会同时作用于 `*.workers.dev` 预览地址）；如需启用，请在确认 `tangguo.us` 下所有子域名均支持 HTTPS 后，于 Cloudflare 控制台 **SSL/TLS → Edge Certificates → HTTP Strict Transport Security (HSTS)** 开启（免费功能）。
 
 ---
@@ -252,7 +254,7 @@ npm run test:sw
 
 1. **登录密码不能改**（§2）——最重要。
 2. **保持本地预编译、静态部署架构**（§3）——不要恢复浏览器实时编译或引入不必要的服务器。
-3. **改 `src/app.jsx` 后必须重新构建并提交 `app.js` / `tailwind.css`**（§8）。
+3. **改 `src/app.jsx` 后必须重新构建并提交产物及其引用的变更**（§8）。
 4. **`useLocalStorage` 用函数式更新**（§7）——别引入闭包覆盖 bug。写入失败要通过 `storageError` 告诉用户，不要改回静默 `catch {}`。
 5. **改静态资源要检查 `_headers` 的 CSP 与 SW 缓存版本**（§10）。
 6. **改动 `unit-data/` 的单元或索引后，必须更新 `sw.js` 的缓存版本**，以便已缓存的离线内容更新。单元 JSON 不要重新内联到应用脚本。
@@ -274,8 +276,9 @@ npm run test:sw
 
 ## 15. 更新日志
 
-- **2026-12-01 · 收紧 CSP 移除 `script-src 'unsafe-inline'` 并核查线上 HSTS（优化项 12）**：将 `index.html` 末尾唯一的 Service Worker 注册内联 `<script>` 移入 `src/main.js`（随 `app.js` 打包，支持 `readyState === 'complete'` 兜底），在 `_headers` 中将 `script-src` 收紧为 `'self' https://static.cloudflareinsights.com`（移除 `'unsafe-inline'`，继续保留 Cloudflare Web Analytics 与 `connect-src 'self' https://cloudflareinsights.com`）。检查 `style-src`：`src/app.jsx` 含 10 处 React `style={{...}}`（其中 8 处为进度条动态百分比宽度，另 2 处为背景变量与底部安全区），同时 `index.html` 保留基础 `<style>` 维持与 `tailwind.css` 的层叠顺序、`糖糖解题诀窍手册.html` 为独立内联样式文档，因此 `style-src` 保留 `'self' 'unsafe-inline'`。实测线上 `https://www.tangguo.us/`（200）与 `https://tangguo.us/`（301）均无 `Strict-Transport-Security` 响应头（HTTP→HTTPS 301 正常），建议确认子域覆盖后在 Cloudflare 控制台开启 HSTS。验证：`npm run build`、`npm run test:smoke`（8 项全过，新增 `script-src` 不含 `'unsafe-inline'` 且保留统计域名断言）、`npm run test:sw`（通过），以及 Playwright 注入 Cloudflare 信标脚本遍历核心页面 0 条 CSP 违规、手动注入内联脚本被 `script-src-elem: inline` 拦截。
+- **2026-12-01 · 收紧 CSP 移除 `script-src 'unsafe-inline'` 并核查线上 HSTS（优化项 12）**：将 `index.html` 末尾唯一的 Service Worker 注册内联 `<script>` 移入 `src/main.js`（随 `hashed-assets/app.*.js` 打包，支持 `readyState === 'complete'` 兜底），在 `_headers` 中将 `script-src` 收紧为 `'self' https://static.cloudflareinsights.com`（移除 `'unsafe-inline'`，继续保留 Cloudflare Web Analytics 与 `connect-src 'self' https://cloudflareinsights.com`）。检查 `style-src`：`src/app.jsx` 含 10 处 React `style={{...}}`（其中 8 处为进度条动态百分比宽度，另 2 处为背景变量与底部安全区），同时 `index.html` 保留基础 `<style>` 维持与 `tailwind.css` 的层叠顺序、`糖糖解题诀窍手册.html` 为独立内联样式文档，因此 `style-src` 保留 `'self' 'unsafe-inline'`。实测线上 `https://www.tangguo.us/`（200）与 `https://tangguo.us/`（301）均无 `Strict-Transport-Security` 响应头（HTTP→HTTPS 301 正常），建议确认子域覆盖后在 Cloudflare 控制台开启 HSTS。验证：`npm run build`、`npm run test:smoke`（全过，新增 `script-src` 不含 `'unsafe-inline'` 且保留统计域名断言）、`npm run test:sw`（通过），以及 Playwright 注入 Cloudflare 信标脚本遍历核心页面 0 条 CSP 违规、手动注入内联脚本被 `script-src-elem: inline` 拦截。
 
+- **2026-12-01 · JS/CSS 内容哈希与缓存**：构建生成 `hashed-assets/`，同步更新页面引用、SW 预缓存路径和缓存名后缀，并移除旧产物。Cloudflare 将哈希资源标为一年不可变缓存，页面和 SW 仍须重新验证；CI 检查提交产物与重新构建的结果一致。
 - **2026-11-30 · PWA 安装素材**：清单固定 `id: "/"`，分开声明通用图标和抗裁切图标，并加入手机、桌面实拍 WebP 截图（各约 33 KB），供浏览器丰富安装界面；冒烟测试覆盖清单、启动页及安装图片的 HTTP 200 响应。
 
 - **2026-11-30 · 浏览器标签页图标**：从现有站点图标生成 `/favicon.ico`，避免浏览器请求该路径时收到 404；首页显式引用，Service Worker 将其加入预缓存，冒烟测试检查 HTTP 200、图标 MIME 类型与 ICO 文件签名。

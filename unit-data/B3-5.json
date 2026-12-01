@@ -1,0 +1,53 @@
+{
+  "title": "The Value of Money (金钱的价值)",
+  "msg": "糖糖，金钱有价值，知识更无价！这一单元的“含蓄虚拟语气”有点绕，但只要盯住without，就能轻松化解！",
+  "words": [
+    {"w":"amount","m":"n.数量","d":"a large amount of","ex":"A large amount of effort is needed to become truly good at English.","exCn":"要真正学好英语，需要付出大量的努力。"},
+    {"w":"bet","m":"v.打赌","d":"make a bet","ex":"I bet you have never tried this delicious local dish before.","exCn":"我敢打赌你以前从未尝过这道美味的当地菜肴。"},
+    {"w":"scene","m":"n.场景","d":"on the scene","ex":"The crime scene was immediately sealed off by the police.","exCn":"警方立即封锁了犯罪现场。"},
+    {"w":"account","m":"n.账户","d":"on account of","ex":"Could you give me a full account of what happened that evening?","exCn":"你能给我详细描述一下那天晚上发生的事情吗？"},
+    {"w":"patience","m":"n.耐心","d":"patient adj.","ex":"Teaching young children requires a lot of patience and understanding.","exCn":"教导小孩子需要很大的耐心和理解。"},
+    {"w":"manners","m":"n.礼貌","d":"table manners","ex":"Good manners, such as saying \"please\" and \"thank you\", are important everywhere.","exCn":"良好的礼仪，比如说\"请\"和\"谢谢\"，在任何地方都很重要。"},
+    {"w":"fault","m":"n.过失","d":"find fault with","ex":"It was my fault that we missed the bus; I forgot to set the alarm.","exCn":"我们错过公共汽车是我的错；我忘记设闹钟了。"},
+    {"w":"judge","m":"v.判断","d":"judgement n.","ex":"Do not judge a book by its cover — or a person by their appearance.","exCn":"不要以貌取人——就像不能以封面来判断一本书一样。"},
+    {"w":"apology","m":"n.道歉","d":"apologize v.","ex":"He offered a sincere apology to his friend for being late.","exCn":"他真诚地向朋友道歉，为自己的迟到表示歉意。"},
+    {"w":"genuine","m":"adj.真诚的","d":"genuinely adv.","ex":"Her smile was so genuine that everyone immediately felt at ease.","exCn":"她的微笑如此真诚，让所有人都立刻感到放松。"}
+  ],
+  "l2": [
+    {"w":"note","m":"熟义:笔记；生义:钞票"},
+    {"w":"change","m":"熟义:改变；生义:零钱"},
+    {"w":"admit","m":"派生: admission(准许进入)"},
+    {"w":"patience","m":"派生: impatient(不耐心的)"}
+  ],
+  "grammar": [
+    {"t":"含蓄虚拟语气","r":"without/but for 后面没有 if，但暗含虚拟。先看指什么时候：指过去（相当于 If it had not been for…）主句用 would have done；指现在（相当于 If it were not for…）主句用 would do。","p":"Without your help, I would have failed.（过去）／ Without water, we would die.（现在）"},
+    {"t":"apologize 的完整搭配","r":"apologize to sb for sth. (因某事向某人道歉)。","p":"I apologize to you for my being late."},
+    {"t":"judge by/from","r":"从...来判断，通常用 judging from 作独立状语。","p":"Judging from his accent, he is from London."}
+  ],
+  "sentences": [
+    {"e":"We should judge a person by their character rather than wealth.","z":"应根据人品而非财富评价人。"},
+    {"e":"Honesty is more valuable than any amount of money.","z":"诚实比任何数量的金钱都有价值。"}
+  ],
+  "questions": [
+    {"q":"___ your timely help, I couldn't have finished the project on time.","opts":["Without","Thanks to","Because of","Due to"],"ans":0,"source":"AI生成","rat":"由主句 couldn't have finished（与过去事实相反的含蓄虚拟）知需用 Without（=要不是）。其余三项表“由于”，与虚拟语气及句意矛盾。"},
+    {"q":"___ the doctor's care, the old man would have died last winter.","opts":["Thanks to","But for","Because of","According to"],"ans":1,"source":"AI生成","rat":"主句 would have died 是含蓄虚拟，需用 But for（=要不是）。Thanks to、Because of、According to 表“由于/根据”，与虚拟语气矛盾，均不符。"},
+    {"q":"Without water and air, no living thing ___ on the earth.","opts":["survives","survived","would survive","has survived"],"ans":2,"source":"AI生成","rat":"Without 引导与现在事实相反的含蓄虚拟，主句用 would do，选 would survive。survives、survived、has survived 不符虚拟语气。"},
+    {"q":"I must apologize ___ you ___ being late for the meeting.","opts":["for; to","to; of","with; for","to; for"],"ans":3,"source":"AI生成","rat":"apologize to sb for sth（因某事向某人道歉），故为 to you for being late。其余介词搭配错误。"},
+    {"q":"He came to ___ to his teacher for his rude words the day before.","opts":["apologize","judge","bet","earn"],"ans":0,"source":"AI生成","rat":"apologize to sb（向某人道歉）符合“为粗鲁言辞道歉”。judge 判断；bet 打赌；earn 赚得，均不符。"},
+    {"q":"___ from his accent, he must come from the south of China.","opts":["Judge","Judging","Judged","To judge"],"ans":1,"source":"AI生成","rat":"judging from 是固定的独立状语，表“从……来判断”。Judge、Judged、To judge 均不能构成该习惯用法。"},
+    {"q":"___ by her clothes, she must be a rich and elegant lady.","opts":["Judge","Judged","Judging","To judge"],"ans":2,"source":"AI生成","rat":"judging by 是固定独立状语，表“从……来判断”。Judge、Judged、To judge 均不构成该习惯用法。"},
+    {"q":"Teaching young children well requires a great deal of ___.","opts":["fault","apology","bet","patience"],"ans":3,"source":"AI生成","rat":"patience（耐心）符合“教孩子需要耐心”。fault 过失；apology 道歉；bet 打赌，均不符。"},
+    {"q":"We should judge a person by ___ rather than by money.","opts":["character","fault","bet","scene"],"ans":0,"source":"AI生成","rat":"judge a person by character（凭人品评价人）符合“而非金钱”。fault 过失；bet 打赌；scene 场景，均不符。"},
+    {"q":"It is impolite to find ___ with others all the time.","opts":["apology","fault","patience","scene"],"ans":1,"source":"AI生成","rat":"find fault with（挑剔/找茬）是固定搭配，符合“总挑别人毛病不礼貌”。apology 道歉；patience 耐心；scene 场景，均不符。"},
+    {"q":"At the dinner table, good table ___ leave a nice impression on others.","opts":["faults","apologies","manners","bets"],"ans":2,"source":"AI生成","rat":"table manners（餐桌礼仪）是固定搭配，符合“留下好印象”。faults 过失；apologies 道歉；bets 打赌，均不符。"},
+    {"q":"He is a ___ friend who always tells you the truth.","opts":["tough","moral","previous","genuine"],"ans":3,"source":"AI生成","rat":"a genuine friend（真诚的朋友）符合“总对你说实话”。tough 艰难的；moral 道德的；previous 先前的，均不符。"},
+    {"q":"Honesty is more valuable than any ___ of money in the world.","opts":["amount","scene","fault","apology"],"ans":0,"source":"AI生成","rat":"any amount of money（任何数额的金钱）符合“诚实比金钱可贵”。scene 场景；fault 过失；apology 道歉，均不符。"},
+    {"q":"I'd like to ___ that our team will win the final match tomorrow.","opts":["judge","bet","apologize","earn"],"ans":1,"source":"AI生成","rat":"bet that（打赌……）符合“打赌我队会赢”。judge 判断；apologize 道歉；earn 赚得，均不符语气。"},
+    {"q":"When the accident happened, several people were already on the ___.","opts":["fault","amount","scene","apology"],"ans":2,"source":"AI生成","rat":"on the scene（在现场）符合“事故发生时有人在场”。fault 过失；amount 数量；apology 道歉，均不符。"},
+    {"q":"The shopkeeper handed me the ___ after I paid with a hundred-yuan note.","opts":["scene","fault","bet","change"],"ans":3,"source":"AI生成","rat":"change 取“零钱/找零”的生义（熟义是“改变”），handed me the change（找给我零钱）。scene 场景；fault 过失；bet 打赌，均不符。"},
+    {"q":"He paid for the small toy with a ten-yuan ___.","opts":["note","scene","fault","amount"],"ans":0,"source":"AI生成","rat":"note 取“钞票”的生义（熟义是“笔记”），a ten-yuan note（一张十元钞票）。scene 场景；fault 过失；amount 数量，均不符。"},
+    {"q":"Visitors must show their tickets before they gain ___ to the hall.","opts":["apology","admission","patience","fault"],"ans":1,"source":"AI生成","rat":"admission 取“准入”的派生义（来自 admit），gain admission to（获准进入）。apology 道歉；patience 耐心；fault 过失，均不符。"},
+    {"q":"He was so ___ that he kept looking at his watch while waiting.","opts":["patient","patience","impatient","patiently"],"ans":2,"source":"AI生成","rat":"impatient（不耐烦的）派生自 patience，符合“等待时不停看表”。patient 耐心的（语义相反）；patience 名词；patiently 副词，均不符。"},
+    {"q":"We should ___ a person by their character rather than their wealth.","opts":["bet","apologize","earn","judge"],"ans":3,"source":"AI生成","rat":"judge a person by（凭……评价人）符合“凭人品而非财富”。bet 打赌；apologize 道歉；earn 赚得，均不符。"}
+  ]
+}

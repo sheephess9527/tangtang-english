@@ -1,0 +1,53 @@
+{
+  "title": "Travelling Around (环球旅行)",
+  "msg": "糖糖，这一单元咱们去“环球旅行”。重点掌握“进行时表将来”，学会用英语规划你的完美旅程，高分就在前方！",
+  "words": [
+    {"w":"destination","m":"n.目的地","d":"destine v.","ex":"Paris has long been a dream destination for travellers around the world.","exCn":"巴黎长久以来都是全球旅行者梦寐以求的目的地。"},
+    {"w":"accommodation","m":"n.住宿","d":"双c双m拼写","ex":"We booked our accommodation in advance to get a better price.","exCn":"我们提前预订了住宿，这样能拿到更优惠的价格。"},
+    {"w":"transport","m":"n.交通","d":"public transport","ex":"Public transport in this city runs 24 hours a day.","exCn":"这座城市的公共交通全天24小时运行。"},
+    {"w":"sightseeing","m":"n.观光","d":"go sightseeing","ex":"We spent the whole morning going sightseeing around the old town.","exCn":"我们整个上午都在古城里观光游览。"},
+    {"w":"ancient","m":"adj.古老的","d":"ancient temples","ex":"The ancient temple was built more than two thousand years ago.","exCn":"这座古庙建于两千多年前。"},
+    {"w":"apply","m":"v.申请","d":"apply for(某物)/to(机构)","ex":"She decided to apply for a summer camp in the UK.","exCn":"她决定申请去英国的一个夏令营。"},
+    {"w":"breathtaking","m":"adj.令人窒息的","d":"breathtaking view","ex":"The view from the top of the mountain was absolutely breathtaking.","exCn":"从山顶俯瞰的景色令人叹为观止。"},
+    {"w":"gaze","m":"v.凝视","d":"gaze at","ex":"He stood by the window and gazed at the stars for a long time.","exCn":"他站在窗边，凝望星空许久。"},
+    {"w":"pack","m":"v.打包","d":"pack light","ex":"It is better to pack light when you go on a long trip.","exCn":"长途旅行时轻装上阵会更方便。"},
+    {"w":"explore","m":"v.探索","d":"exploration n.","ex":"The students explored the forest trail and took many photos.","exCn":"同学们探索了森林小径，拍了很多照片。"}
+  ],
+  "l2": [
+    {"w":"view","m":"熟义:风景；生义:观点/看法"},
+    {"w":"check","m":"搭配: check in(登记入住) / check out(退房)"},
+    {"w":"apply","m":"派生: application(申请/应用)"},
+    {"w":"pack","m":"熟义:包裹；生义:打包行李(v.)"}
+  ],
+  "grammar": [
+    {"t":"进行时表将来","r":"当表示已经计划好、马上要去做的事情（特别是 go, come, leave, start 等位移动词）时，用 am/is/are + doing。","p":"Don’t worry. My father is coming to pick us up in ten minutes."},
+    {"t":"apply 的搭配陷阱","r":"apply for 申请某物（如护照、奖学金）；apply to 向某机构申请。","p":"I want to apply for a scholarship to study abroad."},
+    {"t":"check 的场景词辨析","r":"check in 登记入住/办登机；check out 退房/看个究竟。","p":"We need to check in for our flight."}
+  ],
+  "sentences": [
+    {"e":"I am writing to recommend some must-visit tourist attractions.","z":"我写信推荐必去的旅游胜地。"},
+    {"e":"The view from the top of the mountain is breathtaking.","z":"山顶的景色令人窒息。"}
+  ],
+  "questions": [
+    {"q":"Don't worry. My father ___ to pick us up in ten minutes.","opts":["is coming","comes","came","has come"],"ans":0,"source":"AI生成","rat":"come 等位移动词用现在进行时可表按计划即将发生的将来动作，故 is coming。comes 表客观、came 过去时、has come 完成时，均不表“马上要来”。"},
+    {"q":"We ___ to Beijing by high-speed train early next Monday.","opts":["travel","are travelling","travelled","have travelled"],"ans":1,"source":"AI生成","rat":"next Monday 表已安排好的近期计划，位移动词 travel 用现在进行时表将来。travel 为一般现在时、travelled 为过去时、have travelled 为完成时，均不符。"},
+    {"q":"Hurry up! The train ___ in five minutes and we can't miss it.","opts":["leaves","left","is leaving","has left"],"ans":2,"source":"AI生成","rat":"in five minutes 表即将发生，位移动词 leave 用现在进行时 is leaving 强调“马上要开”。leaves 表时刻表客观情况；left 过去时；has left 完成时，均不符“还没走、马上走”。"},
+    {"q":"I'm going to ___ a visa before my trip abroad.","opts":["apply to","apply with","apply at","apply for"],"ans":3,"source":"AI生成","rat":"apply for + 某物（申请签证）。apply to 向某机构申请；apply with、apply at 均非标准搭配。"},
+    {"q":"She wants to ___ the best university in the country for further study.","opts":["apply to","apply for","apply at","apply about"],"ans":0,"source":"AI生成","rat":"apply to + 机构（向某所大学申请）。apply for 接事物；apply at 非标准；apply about 不存在。"},
+    {"q":"When we got to the hotel, we ___ at the front desk first.","opts":["checked out","checked in","checked up","checked off"],"ans":1,"source":"AI生成","rat":"check in（登记入住）符合“刚到酒店”。check out 退房；check up 检查身体；check off 核对打勾，均不符。"},
+    {"q":"We need to ___ before noon; otherwise we will be charged an extra fee.","opts":["check in","check up","check out","check on"],"ans":2,"source":"AI生成","rat":"check out（退房）须在规定时间前完成。check in 入住；check up 检查；check on 探视，均不符“退房”。"},
+    {"q":"The view from the mountain top was absolutely ___.","opts":["disappointing","boring","confusing","breathtaking"],"ans":3,"source":"AI生成","rat":"breathtaking（令人惊叹的）符合赞美壮观风景。disappointing 令人失望；boring 无聊；confusing 令人困惑，均为负面或不相关描述。"},
+    {"q":"We went ___ around the old town and visited many famous spots.","opts":["sightseeing","destination","accommodation","transport"],"ans":0,"source":"AI生成","rat":"go sightseeing（观光）是固定搭配。destination 目的地；accommodation 住宿；transport 交通，均非“观光”且词性不符。"},
+    {"q":"The hikers gazed ___ the breathtaking sunset for a long time.","opts":["to","at","on","of"],"ans":1,"source":"AI生成","rat":"gaze at（凝视）是固定搭配。gaze to、gaze on、gaze of 均非正确介词搭配。"},
+    {"q":"It's best to ___ light when travelling so you can move around easily.","opts":["explore","apply","pack","gaze"],"ans":2,"source":"AI生成","rat":"pack light（轻装出行）是固定搭配，pack 取“打包行李”的生义。explore 探索；apply 申请；gaze 凝视，均不符。"},
+    {"q":"The ___ ruins, dating back over 2,000 years, attract millions of visitors.","opts":["breathtaking","convenient","responsible","ancient"],"ans":3,"source":"AI生成","rat":"ancient ruins（古老的遗迹）符合“可追溯2000年以上”。breathtaking 令人惊叹（修饰风景）；convenient 方便的；responsible 负责的，均不符“年代久远”。"},
+    {"q":"The teacher's ___ on the issue was quite different from ours.","opts":["view","pack","check","apply"],"ans":0,"source":"AI生成","rat":"view 取“观点/看法”的生义（熟义是“风景”），one's view on（对……的看法）。pack 打包；check 检查；apply 申请，均不符。"},
+    {"q":"The tour guide gave us a thorough ___ of the history of the Great Wall.","opts":["accommodation","exploration","destination","transport"],"ans":1,"source":"AI生成","rat":"exploration（探究/详述）来自 explore，符合“详细介绍历史”。accommodation 住宿；destination 目的地；transport 交通，均不符。"},
+    {"q":"We ___ the ancient town on foot and discovered many hidden gems.","opts":["gazed","applied","explored","packed"],"ans":2,"source":"AI生成","rat":"explore（探索/游览）符合“步行游览古镇”。gaze 凝视；apply 申请；pack 打包，均不符“探索一个地方”。"},
+    {"q":"For the trip, she made a booking for ___ at a five-star hotel.","opts":["destination","transport","sightseeing","accommodation"],"ans":3,"source":"AI生成","rat":"accommodation（住宿）是预订酒店的内容。destination 目的地；transport 交通；sightseeing 观光，均不符“订酒店”。"},
+    {"q":"The ___ of our journey is a small island in the South Pacific.","opts":["destination","transport","application","exploration"],"ans":0,"source":"AI生成","rat":"destination（目的地）符合“旅程的终点”。transport 交通；application 申请；exploration 探索，均不符。"},
+    {"q":"She ___ her suitcase carefully and checked everything before leaving.","opts":["checked","packed","gazed","explored"],"ans":1,"source":"AI生成","rat":"pack（打包/整理行李）符合“整理行李箱”。check 检查（但与 suitcase 搭配不如 pack 自然）；gaze 凝视；explore 探索，均不符。"},
+    {"q":"Travelling by public ___ is cheaper than taking a taxi in most big cities.","opts":["destination","accommodation","transport","sightseeing"],"ans":2,"source":"AI生成","rat":"public transport（公共交通）是固定搭配。destination 目的地；accommodation 住宿；sightseeing 观光，均不符。"},
+    {"q":"I am writing to recommend some must-visit tourist ___ in my hometown.","opts":["accommodations","destinations","transports","attractions"],"ans":3,"source":"AI生成","rat":"tourist attractions（旅游景点）是固定搭配，符合“推荐必去景点”。accommodations 住宿；destinations 目的地；transports 一般不可数，均不符。"}
+  ]
+}

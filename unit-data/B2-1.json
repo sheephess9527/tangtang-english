@@ -1,0 +1,53 @@
+{
+  "title": "Cultural Heritage (文化遗产)",
+  "msg": "糖糖，必修二难度升级啦！这一单元的“be worth doing”是死规定，永远不加被动。带着保护文化遗产的使命感，冲！",
+  "words": [
+    {"w":"heritage","m":"n.遗产","d":"cultural heritage","ex":"The Great Wall is one of China's most treasured cultural heritage sites.","exCn":"长城是中国最珍贵的文化遗产地之一。"},
+    {"w":"preserve","m":"v.保护","d":"preservation n.","ex":"It is everyone's duty to help preserve traditional arts and crafts.","exCn":"帮助保护传统艺术和工艺是每个人的责任。"},
+    {"w":"promote","m":"v.推广","d":"promotion n.","ex":"The government launched a campaign to promote cultural tourism.","exCn":"政府发起了一项推广文化旅游的活动。"},
+    {"w":"balance","m":"n.平衡","d":"keep a balance","ex":"Finding a balance between modern development and heritage protection is challenging.","exCn":"在现代发展与遗产保护之间寻找平衡是一大挑战。"},
+    {"w":"proposal","m":"n.提议","d":"propose v.","ex":"The committee reviewed the proposal to restore the ancient bridge.","exCn":"委员会审查了修复古桥的提案。"},
+    {"w":"digital","m":"adj.数字的","d":"digit n.","ex":"A digital copy of the painting was shared with museums worldwide.","exCn":"这幅画的数字副本被分享给了世界各地的博物馆。"},
+    {"w":"creative","m":"adj.有创造力的","d":"create v.","ex":"Young designers used creative ideas to bring traditional patterns to life.","exCn":"年轻设计师用富有创意的想法让传统图案焕发了新生。"},
+    {"w":"worth","m":"adj.值得","d":"be worth doing","ex":"Every historic building in this town is worth protecting.","exCn":"这座城镇的每一栋历史建筑都值得保护。"},
+    {"w":"document","m":"v.记录","d":"documentary n.","ex":"Researchers are working to document disappearing folk songs before they are lost.","exCn":"研究人员正在努力记录那些即将消失的民歌，以免失传。"},
+    {"w":"limit","m":"v./n.限制","d":"limited adj.","ex":"The number of visitors to the ancient site is limited to protect it.","exCn":"为了保护这处古迹，参观人数受到了限制。"}
+  ],
+  "l2": [
+    {"w":"issue","m":"熟义:问题；生义:发行/刊号"},
+    {"w":"state","m":"熟义:国家/州；生义:状态/陈述"},
+    {"w":"protect","m":"派生: protection(保护)"},
+    {"w":"identify","m":"派生: identification(鉴定/身份证明)"}
+  ],
+  "grammar": [
+    {"t":"worth 的死规定","r":"be worth + doing 或 + 名词（worth a try／worth the effort）；用主动形式表被动含义。没有 worth to do，也不说 worth being done。","p":"The old building is worth protecting."},
+    {"t":"prevent/keep/stop...from","r":"阻止某人做某事。在被动语态中，from 绝对不能省略！","p":"The building was prevented from being destroyed."},
+    {"t":"定语从句的万金油 that","r":"that 人和物都能用，但如果前面有逗号（非限制性）或介词，就绝对不能用 that。","p":"There is no doubt that these traditions are well worth keeping alive. (注意这是同位语从句)"}
+  ],
+  "sentences": [
+    {"e":"I suggest we take immediate action to preserve our cultural heritage.","z":"我建议我们立即采取行动保护文化遗产。"},
+    {"e":"He looked at the Great Wall with amazement.","z":"他惊叹地看着长城。"}
+  ],
+  "questions": [
+    {"q":"These ancient buildings are well worth ___.","opts":["protecting","protect","to protect","being protected"],"ans":0,"source":"AI生成","rat":"be worth doing 用主动形式表被动含义，选 protecting。protect 为原形、to protect 为不定式、being protected 为被动动名词，均不符 worth 的固定用法。"},
+    {"q":"The old novel is really worth ___ a second time.","opts":["read","reading","to read","being read"],"ans":1,"source":"AI生成","rat":"be worth doing（值得做），主动表被动，用 reading。read 原形；to read 不定式；being read 被动动名词，均不符 worth 的固定用法。"},
+    {"q":"Thanks to local people, the temple was prevented from ___ during the war.","opts":["destroy","destroying","being destroyed","destroyed"],"ans":2,"source":"AI生成","rat":"prevent...from doing；temple 是被毁，用被动动名词 being destroyed。destroy 原形；destroying 主动；destroyed 过去分词，均不表“被阻止被毁”。"},
+    {"q":"Nothing could stop the heavy rain from ___ the wall paintings.","opts":["damage","being damaged","damaged","damaging"],"ans":3,"source":"AI生成","rat":"stop...from doing；rain 主动损坏壁画，用主动动名词 damaging。damage 原形；being damaged 被动（主语是雨，应主动）；damaged 过去分词，均不符。"},
+    {"q":"There is no doubt ___ these traditions are worth keeping alive.","opts":["that","which","what","whether"],"ans":0,"source":"AI生成","rat":"doubt 后接同位语从句，肯定句中用 that（不缺成分、不表疑问）。which、what 需作成分；whether 表“是否”与 no doubt 矛盾。"},
+    {"q":"The fact ___ the city has a long history attracts many tourists.","opts":["which","that","what","where"],"ans":1,"source":"AI生成","rat":"fact 后的同位语从句用 that 引导且不作成分。which、what 需作成分；where 表地点，均不符。"},
+    {"q":"The government has set a ___ on the number of daily visitors to the site.","opts":["balance","proposal","limit","heritage"],"ans":2,"source":"AI生成","rat":"set a limit on（对……设限）符合“控制游客数量”。balance 平衡；proposal 提议；heritage 遗产，均不与 set a ... on 搭配。"},
+    {"q":"We must strike a ___ between development and protecting old towns.","opts":["limit","proposal","document","balance"],"ans":3,"source":"AI生成","rat":"strike a balance between（在……之间取得平衡）符合语境。limit 限制；proposal 提议；document 文件，均不与 strike a ... between 搭配。"},
+    {"q":"The local museum works hard to ___ traditional crafts to young people.","opts":["promote","preserve","limit","document"],"ans":0,"source":"AI生成","rat":"promote（推广/宣传）符合“向年轻人推广传统手艺”。preserve 保护（侧重保存原样）；limit 限制；document 记录，语义不如 promote 贴合“推广”。"},
+    {"q":"Experts are trying their best to ___ these old wall paintings from fading.","opts":["promote","preserve","limit","propose"],"ans":1,"source":"AI生成","rat":"preserve（保护/保存）符合“防止壁画褪色”，preserve...from。promote 推广；limit 限制；propose 提议，均不符。"},
+    {"q":"Many old photos help to ___ the changes of this town over a century.","opts":["promote","balance","document","limit"],"ans":2,"source":"AI生成","rat":"document 作动词取“记录”的派生义（documentary 纪录片），符合“记录小镇的变迁”。promote 推广；balance 平衡；limit 限制，均不符。"},
+    {"q":"Designers used ___ technology to recreate the lost ancient palace.","opts":["creative","worth","limited","digital"],"ans":3,"source":"AI生成","rat":"digital technology（数字技术）是固定搭配，符合“用数字技术重现古宫”。creative 有创造力的；worth 值得的；limited 有限的，均不符。"},
+    {"q":"Her ___ design of the old street won the first prize in the contest.","opts":["creative","digital","limited","worth"],"ans":0,"source":"AI生成","rat":"creative design（有创意的设计）符合“获一等奖”。digital 数字的；limited 有限的；worth 值得的，均不符“有创意”。"},
+    {"q":"The committee put forward a ___ to rebuild the historic bridge.","opts":["balance","proposal","limit","heritage"],"ans":1,"source":"AI生成","rat":"put forward a proposal（提出提议）符合“重建古桥的建议”。balance 平衡；limit 限制；heritage 遗产，均不符。"},
+    {"q":"Protecting cultural ___ is the duty of everyone in this society.","opts":["balance","limit","heritage","proposal"],"ans":2,"source":"AI生成","rat":"cultural heritage（文化遗产）是固定搭配。balance 平衡；limit 限制；proposal 提议，均不符。"},
+    {"q":"This is a serious ___ that needs to be discussed by the whole town.","opts":["state","limit","heritage","issue"],"ans":3,"source":"AI生成","rat":"issue 取“问题/议题”的生义（熟义是“发行/刊号”），a serious issue（严肃议题）。state 状态；limit 限制；heritage 遗产，均不符。"},
+    {"q":"The building is now in a poor ___ and badly needs repairing.","opts":["state","issue","limit","balance"],"ans":0,"source":"AI生成","rat":"state 取“状态”的生义（熟义是“国家/州”），in a poor state（状况糟糕）。issue 议题；limit 限制；balance 平衡，均不符。"},
+    {"q":"Strong laws offer real ___ to these world-famous cultural sites.","opts":["protect","protection","protective","protecting"],"ans":1,"source":"AI生成","rat":"protection（名词：保护）派生自 protect，offer protection to（为……提供保护）。protect 动词；protective 形容词；protecting 分词，均不作名词宾语。"},
+    {"q":"A special card is used for the ___ of every visitor to the heritage park.","opts":["identify","identified","identification","identifying"],"ans":2,"source":"AI生成","rat":"identification（名词：身份鉴定）派生自 identify，符合“用于游客身份识别”。identify 动词；identified 过去分词；identifying 分词，均不作名词。"},
+    {"q":"The factory was finally stopped from ___ waste water into the river.","opts":["pour","being poured","poured","pouring"],"ans":3,"source":"AI生成","rat":"stop...from doing；factory 主动排放污水，用主动动名词 pouring。pour 原形；being poured 被动（主语是工厂，应主动）；poured 过去分词，均不符。"}
+  ]
+}

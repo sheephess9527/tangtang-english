@@ -1,0 +1,53 @@
+{
+  "title": "Across a Vast Land (横跨广阔土地)",
+  "msg": "糖糖，横跨加拿大！过去分词作状语是难点，记住Located和Compared，直接背下来就能在高考中秒杀同龄人！",
+  "words": [
+    {"w":"mixture","m":"n.混合物","d":"mix v.","ex":"The city's culture is a unique mixture of Eastern and Western influences.","exCn":"这座城市的文化是东西方影响的独特融合。"},
+    {"w":"border","m":"n.国界","d":"on the border","ex":"The train crossed the border between the two countries at midnight.","exCn":"火车在午夜穿越了两国之间的边界。"},
+    {"w":"slight","m":"adj.轻微的","d":"slightly adv.","ex":"There was a slight improvement in her health after taking the medicine.","exCn":"服药后她的健康状况有了轻微的改善。"},
+    {"w":"urban","m":"adj.城市的","d":"suburban adj.","ex":"Urban areas tend to have better schools and hospitals than rural areas.","exCn":"城市地区通常比农村地区拥有更好的学校和医院。"},
+    {"w":"distance","m":"n.距离","d":"distant adj.","ex":"The school is within walking distance of the train station.","exCn":"学校距离火车站步行可到。"},
+    {"w":"spectacular","m":"adj.壮观的","d":"spectacle n.","ex":"The waterfall offered a truly spectacular view that left everyone speechless.","exCn":"这条瀑布呈现出令人叹为观止的壮丽景色，让所有人都说不出话来。"},
+    {"w":"peak","m":"n.山峰","d":"at its peak","ex":"The hiker reached the peak of the mountain just before sunset.","exCn":"徒步者在日落前登上了山顶。"},
+    {"w":"measure","m":"v.测量/措施","d":"take measures","ex":"The team measured the exact distance from the village to the river.","exCn":"团队测量了从村庄到河流的精确距离。"},
+    {"w":"settle","m":"v.定居","d":"settlement n.","ex":"Many Chinese immigrants settled in Southeast Asia during the last century.","exCn":"上个世纪，许多华人移民在东南亚定居。"},
+    {"w":"scenic","m":"adj.风景优美的","d":"scene n.","ex":"The train route through the mountains is famous for its scenic beauty.","exCn":"穿越山区的火车路线以其秀美的风光而著称。"}
+  ],
+  "l2": [
+    {"w":"within","m":"生义:在……之内"},
+    {"w":"passage","m":"熟义:通道/段落；生义:(时间的)流逝"},
+    {"w":"massive","m":"生义:巨大的/厚重的"},
+    {"w":"approximate","m":"生义:大约的/近似 (approximately)"}
+  ],
+  "grammar": [
+    {"t":"Located in / Compared with 作状语","r":"看逻辑主语和动作的关系：主句主语是被“定位/比较”的对象，就用过去分词（Located in…／Compared with…）；如果主语自己主动去比较、去考虑，就用现在分词（Comparing the two plans, we chose…／Considering the cost…）。","p":"Located in the center of the city, the hotel is convenient. ／ Comparing the two answers, I found my mistake."},
+    {"t":"measure 的被动陷阱","r":"表示尺寸为...时(如长宽)，不用被动。The bridge measures 100m. 表示措施时：take measures to do。","p":"The wall measures 2 meters long."},
+    {"t":"mixture 词性变形","r":"动词 + -ure 变名词。如 mix -> mixture, fail -> failure。","p":"a mixture of A and B"}
+  ],
+  "sentences": [
+    {"e":"Canada is a beautiful country blessed with spectacular natural scenery.","z":"加拿大是一个美丽的国家，拥有壮观的自然风光。"},
+    {"e":"As the train passed through the mountains, I caught a glimpse of a wild bear.","z":"当火车穿过群山时，我瞥见了一只野熊。"}
+  ],
+  "questions": [
+    {"q":"___ in the far north, the city has very long and cold winters.","opts":["Located","Locate","Locating","To locate"],"ans":0,"source":"AI生成","rat":"be located in（位于）为被动，作状语用过去分词 Located。Locating、Locate、To locate 均不符“位于”的被动状语用法。"},
+    {"q":"___ near the lake, the small house enjoys a wonderful view.","opts":["Situate","Situated","Situating","To situate"],"ans":1,"source":"AI生成","rat":"be situated near（坐落于）为被动，作状语用过去分词 Situated。Situate、Situating、To situate 均不符被动状语用法。"},
+    {"q":"___ with China, Canada has a much smaller population.","opts":["Compare","Comparing","Compared","To compare"],"ans":2,"source":"AI生成","rat":"本句主语 Canada 是被拿来比较的对象，故用过去分词 Compared with。（若主语自己主动去比较则用 Comparing，如 Comparing the two plans, we chose the cheaper one.）Compare、To compare 形式不符状语用法。"},
+    {"q":"___ from the plane, the fields look like a huge green carpet.","opts":["See","Seeing","To see","Seen"],"ans":3,"source":"AI生成","rat":"fields 与 see 是被动关系（被看），用过去分词 Seen 作状语。Seeing 表主动；See、To see 形式错误。"},
+    {"q":"The newly built bridge ___ about 1,200 metres in length.","opts":["measures","is measured","is measuring","has been measured"],"ans":0,"source":"AI生成","rat":"measure 表示“量度为（某长度）”时是系动词用法，无被动、无进行，用 measures。is measured、is measuring、has been measured 均错。"},
+    {"q":"From the mountain top, we enjoyed the ___ view of the whole valley.","opts":["slight","spectacular","urban","scenic"],"ans":1,"source":"AI生成","rat":"spectacular view（壮观的景色）符合登高远望。slight 轻微的；urban 城市的；scenic（虽近似但 spectacular 更突出“壮观”），slight、urban 明显不符。"},
+    {"q":"Canada is a country with a rich ___ of different cultures and peoples.","opts":["border","peak","mixture","distance"],"ans":2,"source":"AI生成","rat":"a mixture of（……的混合）符合“多元文化和民族的融合”。border 边界；peak 山峰；distance 距离，均不符。"},
+    {"q":"The two countries share a long ___ that stretches for thousands of miles.","opts":["mixture","peak","distance","border"],"ans":3,"source":"AI生成","rat":"share a border（共享边界）符合“绵延数千英里”。mixture 混合；peak 山峰；distance 距离，均不符。"},
+    {"q":"There was only a ___ difference between the two paintings.","opts":["slight","spectacular","urban","scenic"],"ans":0,"source":"AI生成","rat":"a slight difference（细微的差别）符合“两幅画只有微小差别”。spectacular 壮观的；urban 城市的；scenic 风景的，均不符。"},
+    {"q":"More and more people are moving from the countryside to ___ areas.","opts":["slight","urban","scenic","massive"],"ans":1,"source":"AI生成","rat":"urban areas（城市地区）与“从乡村迁来”相对。slight 轻微的；scenic 风景的；massive 巨大的，均不符。"},
+    {"q":"The small village is a long ___ from the nearest town.","opts":["mixture","border","distance","peak"],"ans":2,"source":"AI生成","rat":"a long distance from（离……很远）符合“小村离最近的镇很远”。mixture 混合；border 边界；peak 山峰，均不符。"},
+    {"q":"The snow-covered ___ of the mountain shone brightly in the sun.","opts":["border","mixture","distance","peak"],"ans":3,"source":"AI生成","rat":"the peak of the mountain（山峰）符合“积雪的山峰在阳光下闪耀”。border 边界；mixture 混合；distance 距离，均不符。"},
+    {"q":"The government took strong ___ to protect the wild forests.","opts":["measures","borders","peaks","mixtures"],"ans":0,"source":"AI生成","rat":"take measures（采取措施）符合“保护原始森林”。borders 边界；peaks 山峰；mixtures 混合物，均不符。"},
+    {"q":"Many early settlers chose to ___ along the rivers of the new land.","opts":["measure","settle","border","peak"],"ans":1,"source":"AI生成","rat":"settle（定居）符合“早期移民沿河定居”。measure 测量；border 接壤；peak 达到顶峰，均不符。"},
+    {"q":"The train passed through a ___ valley full of green trees and rivers.","opts":["slight","urban","scenic","massive"],"ans":2,"source":"AI生成","rat":"a scenic valley（风景优美的山谷）符合“满是绿树和河流”。slight 轻微的；urban 城市的；massive 巨大的，均不符。"},
+    {"q":"The river lies ___ the borders of two large countries.","opts":["measure","peak","mixture","within"],"ans":3,"source":"AI生成","rat":"within 取“在……之内”的生义，within the borders（在边界之内）。measure 测量；peak 山峰；mixture 混合，均不符词性与语义。"},
+    {"q":"With the ___ of time, the small town has grown into a big city.","opts":["passage","border","peak","mixture"],"ans":0,"source":"AI生成","rat":"passage 取“（时间的）流逝”生义（熟义是“通道/段落”），the passage of time（时光流逝）。border 边界；peak 山峰；mixture 混合，均不符。"},
+    {"q":"A ___ rock fell from the cliff and blocked the narrow mountain road.","opts":["slight","massive","scenic","urban"],"ans":1,"source":"AI生成","rat":"massive 取“巨大的”生义，a massive rock（巨石）。slight 轻微的；scenic 风景的；urban 城市的，均不符。"},
+    {"q":"The journey takes ___ five hours by car along the coast.","opts":["slightly","scenically","approximately","massively"],"ans":2,"source":"AI生成","rat":"approximately 取“大约”的生义，approximately five hours（大约五小时）。slightly 轻微地；scenically 风景地；massively 大量地，均不符。"},
+    {"q":"___ in the south of the country, the town has a warm climate all year.","opts":["Lay","Lain","To lie","Lying"],"ans":3,"source":"AI生成","rat":"lie 与逻辑主语 town 是主动关系（位于），用现在分词 Lying 作状语。Lay、Lain、To lie 均不符主动状语用法。"}
+  ]
+}

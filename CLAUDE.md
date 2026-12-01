@@ -17,11 +17,12 @@
 - 因此：不要在文案里承诺提分幅度；不要把旧年份的命题习惯当作未来考试规律；"浙江卷"相关表述应可核对（浙江省教育考试院 https://www.zjzs.net/col/col17/ ）。
 
 ## 功能全景（当前网站做了什么，按用户动线）
-- **弱网与离线打开**：首次成功加载后，页面可离线打开；导航优先用网络，等待约 3 秒后可回退到该网址或首页的缓存，没有缓存则继续等网络。离线缓存有上限（预缓存外最多 30 条，同一文件不因查询串重复存）。
+- **弱网与离线打开**：首次成功加载后，页面可离线打开；导航优先用网络，等待约 3 秒后可回退到该网址或首页的缓存，没有缓存则继续等网络。离线缓存有上限（预缓存和单元 JSON 以外最多 30 条，同一文件不因查询串重复存）。
+- **单元内容按需加载**：登录首屏只带单元索引；进入学习后按当前功能加载所需单元的笔记与题库。核心单元加载失败可重试；跨单元复习、薄弱单元和报告的补充内容按需加载，缺失时不阻塞页面。错题库可直接使用本地保存的错题。Service Worker 安装时分批预缓存全部 35 单元，完成后未打开过的单元也可离线学习。
 - **搜索与分享**：首页 `index.html` 的 `<head>` 提供中文搜索摘要、规范网址及 Open Graph / Twitter 大图卡片；卡片图 `og-image.jpg` 仅供分享抓取，不参与首屏加载或 SW 预缓存。仓库根目录的 `robots.txt` 允许常规搜索爬虫（包括 Baiduspider、PetalBot），并声明 `Sitemap: https://www.tangguo.us/sitemap.xml`。
 - **登录（4 账号，数据各自隔离）**：`0825`糖糖（主用户）· `0315`妈妈（督学报告）· `9999`爸爸（独立试用）· `0000`管理员（全账户总览）。
 - **预编译静态资源**：React 与应用打包为本地 `app.js`，Tailwind CLI 生成 `tailwind.css`；手机不再执行 Babel 或下载 React/Tailwind CDN 脚本，学习功能和账号保持不变。本地移动 Lighthouse 三次中位数 90 分（旧 main 28、线上旧版 27），测量口径与完整指标见 README §15，不等同于线上部署后的保证值。
-- **持续集成**：PR 与推送到 `main` 时检查提交的构建产物是否最新，并用 Chromium 对首页、登录和今日任务执行冒烟测试，另测 Service Worker 缓存上限。
+- **持续集成**：PR 与推送到 `main` 时检查提交的构建产物是否最新，并用 Chromium 对首页、登录、今日任务、单元按需加载和离线练习执行冒烟测试，另测 Service Worker 缓存上限。
 - **今日任务（落地页 = 每日自适应学习路线）**：登录默认页。按糖糖的真实数据自动排 6-7 步：①温故到期单元 ②复习到期旧词 ③学新词 ④补薄弱语法点 ⑤针对性练习（错题优先）⑥**今日题型轮换**（周一完形/周二七选五/周三阅读/周四精听/周五续写训练/周六词块/周日卡片）⑦1 分钟总结。每步可展开看"为什么安排/今天最需要/完成后/明天会怎样"。底部「看得见的成长」面板（学过词/牢固词/攻克错题/连续天数/达标单元）+「本周板块覆盖」7 格打勾。
 - **学一学**：核心笔记（单元词汇 w/m/d/ex + 语法 + 例句，单词行有"档案"入口）· 词块工坊（一个词四层：含义→搭配→例句→自己造句，存"我的好句本"）· 互动卡片 · 写作宝典（含**续写训练**+应用文训练两个四步训练器、应用文模板、续写素材、写作心法）。
 - **练一练**：单词闯关（记忆阶梯智能配题型）· 句子精听（变速+听主旨+抓细节+逐句对照）· 语法填空 35 篇 · 完形 35 篇 · 七选五 35 篇 · 阅读 35 单元 · 重点练习（=单元综合测验，含预热卡/当轮复现/错因标注/连错退阶/一句话解析）。
@@ -55,8 +56,8 @@ npm run build
 `.github/workflows/ci.yml` 使用 Node.js 22 构建，并对比 `HEAD` 中的 `app.js` / `tailwind.css`。本地运行 `npm ci && npm run build` 后，用 `npx playwright install chromium` 安装浏览器，再运行 `npm run test:smoke`。测试自动启动本地服务，读取 `_headers` 的 `/*` 安全响应头，检查首页、登录后的今日任务、控制台和 CSP，不部署站点。`npm run test:sw`（`tests/sw-cache.spec.js`，CI 也跑）检查 SW 缓存键去查询串、运行时条目上限与预缓存保留。其他功能及布局仍需单独验证；Python 静态服务器不会自动发送 `_headers` 中的响应头。
 
 ## 关键数据/组件位置（行号约值，改前用 grep 复核）
-- 以下应用符号现均位于 `src/app.jsx`；历史行号来自抽取前的 HTML，约减 239 行后定位，并用 rg 复核。
-- 数据：`UNIT_DB`(312) 35单元学习内容(words 含 w/m/d/ex/exCn) · `WRITING_DB` 写作宝典 · `GRAMMAR_FILL_DB`(566) 语法填空35篇(blank 带 tag 语法点标签) · `QUESTION_BANK`(9454) 700题库(仅 q/opts/ans/rat，无 meta/难度字段) · `READING_DB` 阅读(题带 skill 标签) · `CLOZE_DB`/`SEVEN_DB` 完形/七选五(无结构化标签) · `EXAM_TIPS_DB` 每单元诀窍 · `SRS_INTERVALS`(11003) · `VOCAB_LADDER` 单词记忆阶梯 · `MISTAKE_CAUSES`(11018) 错因六分类(id/label/advice) · `WRITING_TRAIN_DB`(11647) 写作四步训练3套
+- 单元数据：`unit-data/<单元>.json` 存 35 单元学习内容（`words` 含 w/m/d/ex/exCn）与 700 道精选题（`questions`，无 meta/难度字段），原 `UNIT_DB` 和 `QUESTION_BANK` 不再内联。`unit-data/index.json` 共用于应用与 SW；`src/unit-data.js` 管理单元读取和缓存；`src/app.jsx` 的 `useRequiredUnits` / `useUnitAction` 协调界面和练习操作。
+- 其他数据仍在 `src/app.jsx`：`WRITING_DB` 写作宝典 · `GRAMMAR_FILL_DB` 语法填空35篇（blank 带 tag 语法点标签）· `READING_DB` 阅读（题带 skill 标签）· `CLOZE_DB`/`SEVEN_DB` 完形/七选五（无结构化标签）· `EXAM_TIPS_DB` 每单元诀窍 · `SRS_INTERVALS` · `VOCAB_LADDER` 单词记忆阶梯 · `MISTAKE_CAUSES` 错因六分类 · `WRITING_TRAIN_DB` 写作四步训练3套。行号会漂移，用 rg 按符号定位。
 - 组件：`LoginScreen` · `FlashcardCarousel` · `VocabDrill`(智能模式按盒1-5配题型，globalItems=跨单元今日复习) · `GrammarFill` · `ReadingView` · `ClozeView` · `SevenView` · `WritingView`(secTabs：续写训练/应用文训练/应用文模板/续写素材/写作心法) · `XuxieTrainer`(读后续写四步训练，数据 `XUXIE_TRAIN_DB`：读懂原文→抓伏笔→定走向→句子升格→谋篇成段→对照范文，打卡复用 writingTrain) · `WRITING_TRAIN_DB`(应用文四步训练) · `ChunkWorkshop`(词块工坊：含义→搭配→例句→造句，好句本存 mySentences) · `ListeningView`(句子精听：变速/主旨/细节/对照) · `App`（行号会漂，改前 grep）
 - 动态出题器(10537 起)：`buildThemeMeaningQ/buildContextWordQ/buildCollocationQ/buildGrammarInContextQ/buildGrammarErrorQ/buildSentenceInferenceQ/buildWritingStrategyQ`，产出带 `meta:{type,data}`；`buildReinforcementQs(meta)` 强化小题。**题库题 meta 为 null**——所有依赖 meta 的功能都要有兜底（现有兜底：从题干/选项文本匹配本单元单词）。
 - 测验流程(App 内)：`startQuiz` 出预热卡(showWarmup 考点速览) → `handleAnswer`(答错：建错题卡+当轮复现 `_retry`≤2 不计分不入库、wrongStreak 连错计数) → 解析区(一句话记住+折叠详解、错因标注 `setMistakeCause`、连错≥2 退阶提示、下一题延迟2秒 nextReady) → `nextQuestion` 结算(分母只算非 `_retry` 题)。
@@ -67,7 +68,7 @@ npm run build
 - **今日题型轮换 `WEEK_ROTATION`**（模块级常量，紧跟 `MISTAKE_CAUSES`）：7 条按 `day`(0=周日) 排的板块，字段 `tab/kind/need/label/emoji/why/todo/gain`，可选 `sec` 用于深链写作宝典子页。`rotationOfToday()` 取当天那条；完成态 = `todayAct[kind] >= need`。**设计意图：糖糖只跟今日路线走，抽屉里的模块她不会主动点开——轮换是让已建成模块真正到达她的唯一通道，别把这一步从路线里去掉。** 深链用 `writingInitSec` state → `WritingView` 的 `initialSec` prop，离开 writing tab 时自动清空（否则会一直被顶到续写训练）。
 - 今日任务页 = 自适应路线（温故卡→到期词→新词→薄弱语法点→针对性练习→今日题型轮换→总结）+ 成长面板（含本周板块覆盖 7 格）；完成态由 `checkins[今天]` 分类计数驱动（kind：quiz/cards/vocab/grammarFill/mistakes/reading/cloze/seven/chunks/listening/writingTrain/summary/unitCert，`stampCheckin` 累加；只打卡不动数据用 `stampOnlyCheckin`）。
 - 发音三层：`speakText(text, rate)` 唯一入口 → ①系统语音合成（**优先 localService 本地语音**——Chrome 的 Google 网络语音在国内静默无声；忽略 canceled/interrupted 伪错误；规避 cancel/speak 竞态）→ ②失败自动切有道在线发音 `playFallbackAudio`（dict.youdao.com/dictvoice，`_headers` CSP 的 media-src 已白名单、sw.js 对该域直通不缓存，失败过一次本会话直走此通道）→ ③都不行才弹 audioTip。`playAudio` 是 0.85 速薄封装。**不要**回退成"cancel 后立即 speak"或"不分本地/网络随便挑语音"的写法。
-- 35 单元 = 7 册×5：key 形如 `B1-1`…`S4-5`。`sw.js` 离线缓存页面、本地 JS/CSS 和图标；导航回退缓存后，`event.waitUntil` 仍让成功的网络响应更新缓存。跨域请求一律直通（有道音频、统计信标；新增第三方资源无需再加 SW 例外，但仍要改 CSP）；运行时缓存经 `putRuntime`：键 `cacheKey` = origin+pathname（去查询串）、只存 `ok` 响应、预缓存清单以外最多 `RUNTIME_MAX_ENTRIES`(30) 条，超出删最早写入的。资源变更时检查预缓存清单与缓存版本。预缓存必须走 `precacheRequest`（`cache: 'reload'`，HTML 带 `Accept: text/html`），否则会把无统计信标的首页写进 HTTP 缓存。
+- 35 单元 = 7 册×5：key 形如 `B1-1`…`S4-5`。`sw.js` 离线缓存页面、本地 JS/CSS、图标和单元 JSON；导航回退缓存后，`event.waitUntil` 仍让成功的网络响应更新缓存。单元数据缓存优先，改动 JSON 或索引后必须更新 SW 缓存版本。跨域请求一律直通（有道音频、统计信标；新增第三方资源无需再加 SW 例外，但仍要改 CSP）；运行时缓存经 `putRuntime`：键 `cacheKey` = origin+pathname（去查询串，单元 JSON 也按此键）、只存 `ok` 响应、预缓存清单和单元 JSON（`isPinned`）以外最多 `RUNTIME_MAX_ENTRIES`(30) 条，超出删最早写入的。预缓存必须走 `precacheRequest`（`cache: 'reload'`，HTML 带 `Accept: text/html`），否则会把无统计信标的首页写进 HTTP 缓存。
 
 ## 状态/存储坑
 - 学习数据单一 localStorage key `tt_all_users_v2`；另有设备级 `tt_backup_meta_v1` = `{lastExportAt, snoozedAt}` 只管备份提醒，不进导出文件；按用户分桶 `{progress,cardLoop,mistakes,vocab,mastery,checkins,grammarFill,reading,cloze,seven,listening,mySentences,unitCert}`。
@@ -122,13 +123,13 @@ npm run build
 
 ## 📊 指标诚实红线（同上，外部评估指出的第二类问题）
 - **没有数据就显示"未评估"，绝不给默认分**。历史 bug：`unitMasteryPercent` 在无错题时把清零率按 1 计入，导致零作答单元凭空显示"掌握度 15%"。现在该函数**只统计真的练过的维度并按权重归一化，全无数据时返回 `null`**，调用方必须处理 null。
-- **"今天没有这项任务"≠"今天完成了这项任务"**。今日路线的步骤支持 `noop` 标记（如无到期词时的复习步骤），noop 不计入进度分子分母，界面显示"今天无需做"。
+- **"今天没有这项任务"≠"今天完成了这项任务"**。今日路线的步骤支持 `noop` 标记（如无到期词时的复习步骤），noop 不计入进度分子分母，界面显示"今天无需做"。缺失单元中的到期词仍按本地学习记录计入待复习，联网后可重试加载。
 - **不给带高考能力暗示的标签**。单元分级第三档已从"冲高考"改名为"本单元扎实"，并在说明里写明"这是不限时、可重复作答、只限本单元的练习表现，不代表高考水平"。
 - 显示百分比时尽量给出分母/来源；不要把不同难度、不同题型混成一个总正确率再据此判断考试水平。
 
 ## 内容创作准则
 - 面向**中文母语**的高一学生：语气亲切、举例具体、给"怎么下手"的步骤。糖糖是真实用户。
-- 大对象（`UNIT_DB`/`QUESTION_BANK`）是压缩成一行的内联数据：手改易错，**优先写一次性 Node 脚本做正则替换 + 跑上面的校验**。
+- 单元笔记和精选题直接改对应的 `unit-data/<单元>.json`，不要重新内联；编辑后校验 JSON 并更新 `sw.js` 的缓存版本。
 - 字符串内有中英文混排与转义（如 `one\'s`），编辑时注意。
 
 ## Git 工作流
@@ -145,7 +146,17 @@ npm run build
 ## 更新日志（最新在上；每次改动后必须在此追加一条）
 > 格式：`提交简述 —— 做了什么 / 为什么`。这是给下一个 AI 的记忆，别省。
 
-- **11-30 SW 缓存上限与清理死代码** —— `sw.js` 删掉已不会命中的跨域缓存优先分支（跨域统一直通）；运行时缓存键去掉查询串、只存成功响应、预缓存外最多 30 条并淘汰最早写入的；缓存版本升到 `tt-cache-v4-capped`；新增 `npm run test:sw` 并进 CI / 原来按完整网址缓存，`?utm=`、`?v=` 和 404 会让缓存无限增长。信标与 `/robots.txt` 直通、HTML 预缓存 Accept、导航 3 秒回退不变。验证见 README §15。
+- **11-30 SW 缓存上限与清理死代码** —— `sw.js` 删掉已不会命中的跨域缓存优先分支（跨域统一直通）；运行时缓存键去掉查询串、只存成功响应、预缓存和单元 JSON 以外最多 30 条并淘汰最早写入的；缓存版本升到 `tt-cache-v6-capped`；新增 `npm run test:sw` 并进 CI / 原来按完整网址缓存，`?utm=`、`?v=` 和 404 会让缓存无限增长。信标与 `/robots.txt` 直通、HTML 预缓存 Accept、导航 3 秒回退不变。验证见 README §15。
+
+- **11-30 今日路线冒烟测试稳定化** —— 恢复联网后的复习验证使用确定的拼写答案，不依赖随机洗牌的选项位置。
+
+- **11-30 离线到期词保留待复习** —— 今日路线不会把未缓存单元的到期词当作已清零；联网后可在原步骤重试。
+
+- **11-30 缺失跨单元数据不阻塞学习** —— 复习与报告的附加单元失败时，当前笔记、闯关和已有进度仍可用；错题库用本地记录展示，找不到原题时用保存的选项练习。
+
+- **11-30 单元离线缓存补漏** —— 在线导航成功后后台重试未缓存的单元，只下载缺失项；首次安装时个别单元下载失败也不会一直缺失。
+
+- **11-30 单元题库按需加载** —— 把 `UNIT_DB` / `QUESTION_BANK` 原样拆成 35 份静态 JSON，减小登录首屏脚本；Service Worker 分批缓存以保留离线学习。验证与对照数据见 README §15。
 
 - **11-30 学习进度防丢失** —— 启动时安全申请 `navigator.storage.persist()`；`useLocalStorage` 写入失败不再静默，返回 `storageError` 并在底部导航上方固定浮出非阻断中文提示条（滚到哪都看得见）（可立即导出备份）；今日任务页按 `tt_backup_meta_v1` 每 7 天提醒导出备份，可延后 7 天 / 学习数据只在本设备浏览器，空间满、无痕模式或浏览器清理都会让进度悄悄丢失，需要让用户知道并养成备份习惯。验证见 README §15。
 

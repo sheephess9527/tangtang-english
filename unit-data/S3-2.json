@@ -1,0 +1,53 @@
+{
+  "title": "Healthy Lifestyle (健康生活)",
+  "msg": "糖糖，健康最重要！虚拟语气有时会“隐身”，盯紧“It is high time”和“suggest”，把隐藏的should给揪出来！",
+  "words": [
+    {"w":"abuse","m":"n./v.滥用","d":"drug abuse","ex":"The abuse of alcohol can lead to serious health problems over time.","exCn":"长期酗酒会随着时间的推移导致严重的健康问题。"},
+    {"w":"tobacco","m":"n.烟草","d":"smoke tobacco","ex":"Schools must educate students about the dangers of tobacco use.","exCn":"学校必须教育学生认识到吸烟的危害。"},
+    {"w":"alcohol","m":"n.酒精","d":"alcoholic adj.","ex":"Drinking alcohol under the age of 18 is illegal in China.","exCn":"在中国，18岁以下饮酒是违法的。"},
+    {"w":"dynamic","m":"adj.动态的","d":"dynamics n.","ex":"A dynamic classroom environment helps students learn more actively.","exCn":"充满活力的课堂环境有助于学生更积极地学习。"},
+    {"w":"discipline","m":"n.纪律/自律","d":"self-discipline","ex":"Self-discipline is the most important quality for achieving long-term goals.","exCn":"自律是实现长期目标最重要的品质。"},
+    {"w":"surgery","m":"n.手术","d":"surgeon n.","ex":"The patient had to undergo surgery to repair the damage to his knee.","exCn":"病人不得不接受手术来修复膝盖的损伤。"},
+    {"w":"reward","m":"n.回报","d":"rewarding adj.","ex":"Working hard every day will eventually reward you with great results.","exCn":"每天勤奋努力，最终会给你带来丰厚的回报。"},
+    {"w":"negative","m":"adj.消极的","d":"positive 反义","ex":"Try to focus on the positive aspects of a situation rather than the negative ones.","exCn":"尽量关注事情积极的一面，而不是消极的一面。"},
+    {"w":"mental","m":"adj.心理的","d":"physical 反义","ex":"Regular exercise has been proven to improve mental health as well as physical health.","exCn":"已有证据表明，定期锻炼不仅能改善身体健康，还能促进心理健康。"},
+    {"w":"repeat","m":"v.重复","d":"repetition n.","ex":"The key to mastering vocabulary is to repeat and review words regularly.","exCn":"掌握词汇的关键在于定期重复和复习单词。"}
+  ],
+  "l2": [
+    {"w":"consult","m":"生义:咨询/查阅"},
+    {"w":"skip","m":"熟义:跳绳；生义:跳过/略过"},
+    {"w":"examine","m":"生义:检查/测试"},
+    {"w":"specialist","m":"生义:专家/专科医生"}
+  ],
+  "grammar": [
+    {"t":"It is high time that 的时间差","r":"是时候该做某事了。虽然是 is，但从句谓语必须用过去式(did)或 should do。","p":"It is high time that you made up your mind to quit smoking."},
+    {"t":"make up one's mind","r":"下定决心做某事，后接 to do。","p":"She made up her mind to form a healthy habit."},
+    {"t":"reward vs award","r":"reward (酬报/回馈，通常指对辛劳的报答)；award (正式的奖品/奖金)。","p":"give him a reward for his help"}
+  ],
+  "sentences": [
+    {"e":"It is high time that you made up your mind to quit smoking.","z":"是你下定决心戒烟的时候了。"},
+    {"e":"Forming a healthy lifestyle requires strong self-discipline and persistence.","z":"养成健康的生活方式需要很强的自律和毅力。"}
+  ],
+  "questions": [
+    {"q":"It is high time that you ___ to give up smoking for your health.","opts":["decided","decide","will decide","deciding"],"ans":0,"source":"AI生成","rat":"It is high time that 从句谓语用一般过去时 decided（或 should decide）。decide 原形；will decide 将来时；deciding 动名词，均不符。"},
+    {"q":"It is high time that the school ___ more attention to students' health.","opts":["pays","paid","will pay","paying"],"ans":1,"source":"AI生成","rat":"It is high time that 从句用一般过去时 paid（虚拟语气）。pays、will pay、paying 均不符该结构。"},
+    {"q":"The doctor suggested that he ___ less meat and more vegetables.","opts":["eats","ate","eat","eating"],"ans":2,"source":"AI生成","rat":"suggest 表“建议”时，从句用虚拟语气 (should) + 动词原形 eat。eats、ate、eating 均不符虚拟语气。"},
+    {"q":"After thinking it over, she made up her ___ to live a healthier life.","opts":["brain","head","idea","mind"],"ans":3,"source":"AI生成","rat":"make up one's mind（下定决心）为固定搭配。brain、head、idea 均不能用于该习语。"},
+    {"q":"He finally made up his ___ to give up drinking alcohol.","opts":["mind","brain","thought","idea"],"ans":0,"source":"AI生成","rat":"make up one's mind（下定决心）为固定搭配。brain、thought、idea 均不能用于该习语。"},
+    {"q":"Building a good habit calls for a strong sense of self-___.","opts":["surgery","discipline","tobacco","reward"],"ans":1,"source":"AI生成","rat":"self-discipline（自律）符合“养成好习惯需要强烈的自律”。surgery 手术；tobacco 烟草；reward 回报，均不符。"},
+    {"q":"Regular exercise benefits both our physical and ___ health.","opts":["negative","dynamic","mental","temporary"],"ans":2,"source":"AI生成","rat":"mental health（心理健康）与 physical health 相对应。negative 消极的；dynamic 动态的；temporary 暂时的，均不符。"},
+    {"q":"Drug ___ has ruined the lives of many young people.","opts":["surgery","reward","discipline","abuse"],"ans":3,"source":"AI生成","rat":"drug abuse（滥用毒品）是固定搭配，符合“毁了很多年轻人的生活”。surgery 手术；reward 回报；discipline 纪律，均不符。"},
+    {"q":"Smoking ___ is harmful not only to smokers but also to those around them.","opts":["tobacco","surgery","reward","discipline"],"ans":0,"source":"AI生成","rat":"smoke tobacco（吸烟草）符合“吸烟对周围人也有害”。surgery 手术；reward 回报；discipline 纪律，均不符。"},
+    {"q":"Drinking too much ___ does great harm to the liver.","opts":["surgery","alcohol","reward","discipline"],"ans":1,"source":"AI生成","rat":"alcohol（酒精）符合“饮酒过多伤肝”。surgery 手术；reward 回报；discipline 纪律，均不符。"},
+    {"q":"The patient needed an urgent ___ to remove the tumour.","opts":["tobacco","reward","surgery","discipline"],"ans":2,"source":"AI生成","rat":"surgery（手术）符合“需要紧急手术切除肿瘤”。tobacco 烟草；reward 回报；discipline 纪律，均不符。"},
+    {"q":"A healthy lifestyle brings rich ___ to both body and mind.","opts":["surgeries","disciplines","tobaccos","rewards"],"ans":3,"source":"AI生成","rat":"rich rewards（丰厚的回报）符合“健康生活方式给身心带来回报”。surgeries 手术；disciplines 纪律；tobaccos 烟草，均不符。"},
+    {"q":"Too much screen time can have a ___ effect on children's eyesight.","opts":["negative","mental","dynamic","rewarding"],"ans":0,"source":"AI生成","rat":"a negative effect（负面影响）符合“屏幕时间过长损害视力”。mental 心理的；dynamic 动态的；rewarding 有益的（语义相反），均不符。"},
+    {"q":"The teacher is full of energy and gives very ___ lessons.","opts":["negative","dynamic","mental","temporary"],"ans":1,"source":"AI生成","rat":"dynamic lessons（生动有活力的课）符合“老师精力充沛”。negative 消极的；mental 心理的；temporary 暂时的，均不符。"},
+    {"q":"Volunteering brought her a deep sense of ___ that money cannot buy.","opts":["surgery","tobacco","reward","abuse"],"ans":2,"source":"AI生成","rat":"a sense of reward（回报感/满足感）符合“做志愿带来金钱买不到的满足”。surgery 手术；tobacco 烟草；abuse 滥用，均不符。"},
+    {"q":"If you feel unwell, you should ___ a doctor as soon as possible.","opts":["skip","examine","repeat","consult"],"ans":3,"source":"AI生成","rat":"consult 取“咨询/请教”的生义，consult a doctor（看医生/咨询医生）。skip 跳过；examine 检查；repeat 重复，均不符。"},
+    {"q":"Don't ___ breakfast, because it gives you energy for the morning.","opts":["skip","consult","examine","repeat"],"ans":0,"source":"AI生成","rat":"skip 取“跳过/不吃”的生义（熟义是“跳绳”），skip breakfast（不吃早餐）。consult 咨询；examine 检查；repeat 重复，均不符。"},
+    {"q":"The doctor will ___ your eyes to find out what the problem is.","opts":["skip","examine","consult","repeat"],"ans":1,"source":"AI生成","rat":"examine 取“检查/查看”的生义，examine your eyes（检查眼睛）。skip 跳过；consult 咨询；repeat 重复，均不符。"},
+    {"q":"For this serious illness, you'd better see a ___ rather than a common doctor.","opts":["surgery","tobacco","specialist","discipline"],"ans":2,"source":"AI生成","rat":"specialist 取“专家/专科医生”的生义，see a specialist（看专科医生）。surgery 手术；tobacco 烟草；discipline 纪律，均不符。"},
+    {"q":"It is high time that we ___ a more active and healthy lifestyle.","opts":["choose","will choose","choosing","chose"],"ans":3,"source":"AI生成","rat":"It is high time that 从句谓语用一般过去时 chose（虚拟语气）。choose 原形；will choose 将来时；choosing 动名词，均不符该结构。"}
+  ]
+}

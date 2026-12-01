@@ -1,0 +1,53 @@
+{
+  "title": "War and Peace (战争与和平)",
+  "msg": "糖糖，历史不能忘记。非谓语动词作状语时，永远记得找它的“主人”，理清主被动关系，一切就真相大白了！",
+  "words": [
+    {"w":"conflict","m":"n.冲突","d":"in conflict with","ex":"Many conflicts in history have been caused by competition over land and resources.","exCn":"历史上许多冲突都是由对土地和资源的争夺引起的。"},
+    {"w":"battle","m":"n.战役","d":"battlefield n.","ex":"The soldiers fought bravely in the battle to defend their homeland.","exCn":"士兵们在战斗中英勇抗敌，保卫家园。"},
+    {"w":"honor","m":"n.荣誉","d":"honorable adj.","ex":"It is a great honor to represent our school at the national competition.","exCn":"能代表学校参加全国比赛是一种莫大的荣誉。"},
+    {"w":"sacrifice","m":"n./v.牺牲","d":"make sacrifices","ex":"Many soldiers made the ultimate sacrifice to protect the freedom of their country.","exCn":"许多士兵为保卫国家的自由而献出了自己的生命。"},
+    {"w":"memorial","m":"n.纪念碑","d":"memory n.","ex":"A memorial was built to honour all the soldiers who died in the war.","exCn":"一座纪念碑被建造起来，以纪念所有在战争中牺牲的士兵。"},
+    {"w":"justice","m":"n.正义","d":"injustice 反义","ex":"The family fought for justice for many years before winning their court case.","exCn":"这个家庭为正义抗争了多年，最终赢得了官司。"},
+    {"w":"moral","m":"adj.道德的","d":"morality n.","ex":"Leaders have a moral responsibility to set a good example for others.","exCn":"领导者有道德责任为他人树立良好的榜样。"},
+    {"w":"declare","m":"v.宣战/宣布","d":"declare war on","ex":"The government declared a state of emergency after the massive earthquake.","exCn":"大地震发生后，政府宣布进入紧急状态。"},
+    {"w":"violence","m":"n.暴力","d":"violent adj.","ex":"The community came together to speak out against all forms of violence.","exCn":"社区居民团结起来，对各种形式的暴力行为发声谴责。"},
+    {"w":"surrender","m":"v.投降","d":"surrender to","ex":"The soldiers refused to surrender even when they were vastly outnumbered.","exCn":"即使在严重寡不敌众的情况下，士兵们也拒绝投降。"}
+  ],
+  "l2": [
+    {"w":"civilian","m":"生义:平民(的)/文职人员"},
+    {"w":"march","m":"熟义:三月；生义:行军/示威游行"},
+    {"w":"wounded","m":"派生: wound(创伤)"},
+    {"w":"liberation","m":"派生: liberate(解放)"}
+  ],
+  "grammar": [
+    {"t":"非谓语动词作状语的“主仆关系”","r":"找逻辑主语！看主句的主语是谁。主语主动做用 doing，主语被做用 done。","p":"Wounded in the battle, the soldier was sent to hospital. (士兵被伤)"},
+    {"t":"declare vs announce","r":"declare 正式宣布(战争、独立)；announce 通告(消息、航班)。","p":"declare war on... (向...宣战)"},
+    {"t":"at the cost / expense of","r":"以……为代价。","p":"Peace was won at the cost of many lives."}
+  ],
+  "sentences": [
+    {"e":"It is our shared responsibility to cherish peace and avoid violence.","z":"珍爱和平、避免暴力是我们共同的责任。"},
+    {"e":"Countless heroes made the ultimate sacrifice for justice and honor.","z":"无数英雄为了正义和荣誉做出了最终的牺牲。"}
+  ],
+  "questions": [
+    {"q":"___ in the fierce battle, the young soldier was quickly sent to hospital.","opts":["Wounded","Wounding","To wound","Wound"],"ans":0,"source":"AI生成","rat":"soldier 与 wound 是被动关系（被打伤），用过去分词 Wounded 作状语。Wounding 表主动；To wound、Wound 形式不符。"},
+    {"q":"___ by the enemy, the brave fighters still refused to give up.","opts":["Surrounding","Surrounded","To surround","Surround"],"ans":1,"source":"AI生成","rat":"fighters 与 surround 是被动关系（被包围），用过去分词 Surrounded 作状语。Surrounding 表主动；To surround、Surround 形式不符。"},
+    {"q":"___ all his work, the soldier sat down to write a letter home.","opts":["Finishing","Finished","Having finished","To finish"],"ans":2,"source":"AI生成","rat":"完成工作在写信之前，且 soldier 主动完成，用完成式现在分词 Having finished 作状语。Finishing（不强调先后）、Finished（被动）、To finish（将来未做）均不如准确。"},
+    {"q":"In 1939, that country officially ___ war on its neighbour.","opts":["announced","informed","spoke","declared"],"ans":3,"source":"AI生成","rat":"declare war on（向……宣战）为固定搭配。announce 通告消息；inform 通知某人；speak 说话，均不与 war on 搭配。"},
+    {"q":"The government ___ that the war had finally come to an end.","opts":["announced","declared","informed","spoke"],"ans":0,"source":"AI生成","rat":"announce that（宣布消息）符合“政府宣布战争终于结束”。declare 常接 war/independence；inform 接 sb；speak 说话，均不如 announce 贴切。"},
+    {"q":"Lasting peace was finally won ___ the cost of countless lives.","opts":["in","at","for","with"],"ans":1,"source":"AI生成","rat":"at the cost of（以……为代价）为固定短语。in、for、with 均不构成该习惯表达。"},
+    {"q":"Many brave heroes made the ultimate ___ to defend their country.","opts":["conflict","violence","sacrifice","honour"],"ans":2,"source":"AI生成","rat":"make the ultimate sacrifice（做出最大牺牲，指捐躯）符合语境。conflict 冲突；violence 暴力；honour 荣誉，均不与 make the ultimate ... 搭配此意。"},
+    {"q":"The two countries were in serious ___ over the disputed border.","opts":["honour","justice","memorial","conflict"],"ans":3,"source":"AI生成","rat":"in conflict over（在……上冲突）符合“两国因争议边界严重冲突”。honour 荣誉；justice 正义；memorial 纪念碑，均不符。"},
+    {"q":"The soldiers fought a fierce ___ to defend the small town.","opts":["battle","honour","justice","memorial"],"ans":0,"source":"AI生成","rat":"fight a battle（打一场战役）符合“为保卫小镇激战”。honour 荣誉；justice 正义；memorial 纪念碑，均不符。"},
+    {"q":"It is a great ___ to serve and protect one's country.","opts":["conflict","honour","violence","memorial"],"ans":1,"source":"AI生成","rat":"a great honour（莫大的荣誉）符合“为国效力是莫大的荣誉”。conflict 冲突；violence 暴力；memorial 纪念碑，均不符。"},
+    {"q":"A tall ___ was built to remember the heroes who died in the war.","opts":["conflict","violence","memorial","justice"],"ans":2,"source":"AI生成","rat":"a memorial（纪念碑）符合“纪念战争中牺牲的英雄”。conflict 冲突；violence 暴力；justice 正义，均不符。"},
+    {"q":"The soldiers fought bravely in the name of ___ and freedom.","opts":["conflict","violence","memorial","justice"],"ans":3,"source":"AI生成","rat":"justice（正义）符合“以正义和自由之名英勇作战”。conflict 冲突；violence 暴力；memorial 纪念碑，均不符。"},
+    {"q":"We should solve problems through talks rather than ___.","opts":["violence","honour","justice","memorial"],"ans":0,"source":"AI生成","rat":"violence（暴力）与“通过谈判”相对，符合“以谈判而非暴力解决问题”。honour 荣誉；justice 正义；memorial 纪念碑，均不符。"},
+    {"q":"After a long and hard fight, the enemy was forced to ___.","opts":["declare","surrender","announce","honour"],"ans":1,"source":"AI生成","rat":"surrender（投降）符合“经过苦战敌人被迫投降”。declare 宣布；announce 通告；honour 给……荣誉，均不符。"},
+    {"q":"It is our ___ duty to cherish peace and avoid war.","opts":["conflict","violent","moral","memorial"],"ans":2,"source":"AI生成","rat":"moral duty（道德义务）符合“珍爱和平、避免战争是道德义务”。conflict 冲突；violent 暴力的；memorial 纪念的，均不符。"},
+    {"q":"Thousands of ___ lost their homes during the long war.","opts":["honours","justices","memorials","civilians"],"ans":3,"source":"AI生成","rat":"civilians 取“平民”的生义，符合“战争中数千平民失去家园”。honours 荣誉；justices 正义；memorials 纪念碑，均不符。"},
+    {"q":"The soldiers began their long ___ towards the capital at dawn.","opts":["march","honour","justice","memorial"],"ans":0,"source":"AI生成","rat":"march 取“行军”的生义（熟义是“三月”），their long march（长途行军）。honour 荣誉；justice 正义；memorial 纪念碑，均不符。"},
+    {"q":"The ___ soldiers were carried away from the battlefield for treatment.","opts":["honoured","wounded","declared","surrendered"],"ans":1,"source":"AI生成","rat":"wounded（受伤的）派生自 wound，the wounded soldiers（受伤的士兵）。honoured 受尊敬的；declared 宣布的；surrendered 投降的，均不符。"},
+    {"q":"The war finally ended, bringing ___ to the people who had suffered.","opts":["conflict","violence","liberation","memorial"],"ans":2,"source":"AI生成","rat":"liberation（解放）派生自 liberate，符合“战争结束给受苦的人民带来解放”。conflict 冲突；violence 暴力；memorial 纪念碑，均不符。"},
+    {"q":"___ from the war, the old soldier still remembered his fallen friends.","opts":["Returned","To return","Return","Returning"],"ans":3,"source":"AI生成","rat":"return 与逻辑主语 soldier 是主动关系（他归来），用现在分词 Returning 作状语。Returned（被动/完成不合此处主动义）、To return、Return 均不符主动状语用法。"}
+  ]
+}

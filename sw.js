@@ -1,8 +1,10 @@
 // 糖糖提分通 Service Worker：离线可用 + 本地资源缓存
-const CACHE = 'tt-cache-v4-capped';
+const CACHE = 'tt-cache-v6-capped';
 const NAVIGATION_TIMEOUT = 3000;
-// 运行时缓存上限（不含预缓存清单里的路径），超出时删最早写入的条目
+// 运行时缓存上限（不含预缓存清单和单元数据），超出时删最早写入的条目
 const RUNTIME_MAX_ENTRIES = 30;
+const UNIT_INDEX = '/unit-data/index.json';
+const UNIT_FILE = /^\/unit-data\/[BS][1-4]-[1-5]\.json$/;
 
 // 预缓存清单：页面 + 图标 + 预编译脚本和样式
 const PRECACHE = [
@@ -25,8 +27,10 @@ const precacheRequest = (u) => new Request(u, {
 // 缓存键去掉查询串和 #：静态站内容不随查询串变化，避免 ?utm=… 之类把同一文件存成无数份
 const cacheKey = (url) => url.origin + url.pathname;
 
+// 预缓存清单与单元数据数量固定，不参与淘汰
+const isPinned = (path) => PRECACHE_PATHS.has(path) || path === UNIT_INDEX || UNIT_FILE.test(path);
 const trimRuntime = async (cache) => {
-    const runtime = (await cache.keys()).filter((r) => !PRECACHE_PATHS.has(new URL(r.url).pathname));
+    const runtime = (await cache.keys()).filter((r) => !isPinned(new URL(r.url).pathname));
     const excess = runtime.length - RUNTIME_MAX_ENTRIES;
     if (excess > 0) await Promise.all(runtime.slice(0, excess).map((r) => cache.delete(r)));
 };
@@ -37,11 +41,43 @@ const putRuntime = async (url, res) => {
     await trimRuntime(cache);
 };
 
+let unitFill;
+function precacheUnits(cache) {
+    if (!unitFill) {
+        unitFill = fillMissingUnits(cache).finally(() => { unitFill = null; });
+    }
+    return unitFill;
+}
+
+async function fillMissingUnits(cache) {
+    const cachedIndex = await cache.match(UNIT_INDEX);
+    const response = cachedIndex || await fetch(precacheRequest(UNIT_INDEX));
+    if (!response.ok) return;
+    const keys = await response.clone().json();
+    if (!Array.isArray(keys)) return;
+    if (!cachedIndex) await cache.put(UNIT_INDEX, response);
+    const cached = new Set((await cache.keys()).map(request => new URL(request.url).pathname));
+    const missing = keys.map(key => '/unit-data/' + key + '.json')
+        .filter(path => UNIT_FILE.test(path) && !cached.has(path));
+    for (let i = 0; i < missing.length; i += 5) {
+        await Promise.allSettled(missing.slice(i, i + 5).map(path => fetchUnit(cache, precacheRequest(path))));
+    }
+}
+
+async function fetchUnit(cache, request, key = request) {
+    const response = await fetch(request);
+    if (response.ok && response.headers.get('Content-Type')?.includes('application/json')) {
+        await cache.put(key, response.clone()).catch(() => {});
+    }
+    return response;
+}
+
 self.addEventListener('install', (event) => {
     event.waitUntil(
-        caches.open(CACHE).then((cache) => Promise.allSettled([
-            ...PRECACHE.map((u) => cache.add(precacheRequest(u))),
-        ])).then(() => self.skipWaiting())
+        caches.open(CACHE).then(async (cache) => {
+            await Promise.allSettled(PRECACHE.map((u) => cache.add(precacheRequest(u))));
+            await precacheUnits(cache).catch(() => {});
+        }).then(() => self.skipWaiting())
     );
 });
 
@@ -66,7 +102,14 @@ self.addEventListener('fetch', (event) => {
 
     if (req.mode === 'navigate') {
         const network = fetch(req);
-        event.waitUntil(network.then((res) => putRuntime(url, res.clone())).catch(() => {}));
+        event.waitUntil(network.then((res) => {
+            if (!res.ok) return;
+            const copy = res.clone();
+            return Promise.allSettled([
+                putRuntime(url, copy),
+                caches.open(CACHE).then(precacheUnits),
+            ]);
+        }).catch(() => {}));
 
         const fallback = async () => {
             const hit = (await caches.match(cacheKey(url))) || (await caches.match('/')) || (await caches.match('/index.html'));
@@ -84,6 +127,13 @@ self.addEventListener('fetch', (event) => {
                 .catch(async () => (await fallback()) || Response.error())
                 .finally(() => clearTimeout(timer))
         );
+    } else if (UNIT_FILE.test(url.pathname)) {
+        event.respondWith((async () => {
+            const cache = await caches.open(CACHE);
+            const hit = await cache.match(cacheKey(url));
+            if (hit) return hit;
+            return fetchUnit(cache, req, cacheKey(url));
+        })());
     } else {
         // 本站其他资源：网络优先（保证更新及时），失败回退缓存
         const network = fetch(req);

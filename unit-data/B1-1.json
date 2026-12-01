@@ -1,0 +1,64 @@
+{
+  "title": "Teenage Life (青少年生活)",
+  "msg": "糖糖，欢迎来到高中英语的第一站！这一关我们要攻克的是“-ed”和“-ing”形容词的混淆点，这是很容易拿分的考点哦，加油！",
+  "words": [
+    {"w":"challenge","m":"n./v.挑战","d":"face a challenge","ex":"Starting high school is a big challenge for every teenager.","exCn":"上高中对每个青少年来说都是一大挑战。"},
+    {"w":"confused","m":"adj.感到困惑的","d":"confusing 令人困惑的","ex":"I was completely confused by the new timetable.","exCn":"新课表把我彻底搞糊涂了。"},
+    {"w":"solution","m":"n.解决办法","d":"solution to (to是介词)","ex":"We finally found a solution to the problem.","exCn":"我们终于找到了这个问题的解决办法。"},
+    {"w":"schedule","m":"n.时间表","d":"on schedule","ex":"My daily schedule is very tight this term.","exCn":"这学期我的日程安排得很紧。"},
+    {"w":"responsible","m":"adj.负责任的","d":"be responsible for","ex":"A monitor should be responsible for the whole class.","exCn":"班长应该对整个班级负责。"},
+    {"w":"extra-curricular","m":"adj.课外的","d":"activities","ex":"She takes part in many extra-curricular activities after class.","exCn":"她课后参加很多课外活动。"},
+    {"w":"improve","m":"v.提高","d":"improvement n.","ex":"Reading every day can improve your English quickly.","exCn":"每天阅读能迅速提高你的英语。"},
+    {"w":"survival","m":"n.生存","d":"survive v.","ex":"Water is necessary for the survival of all living things.","exCn":"水是一切生物生存的必需品。"},
+    {"w":"graduate","m":"v.毕业","d":"graduate from","ex":"He hopes to graduate from a top university.","exCn":"他希望从一所顶尖大学毕业。"},
+    {"w":"volunteer","m":"n.志愿者；v.自愿做/主动提出","d":"volunteer to do","ex":"Many students volunteer to help clean the park.","exCn":"许多学生自愿帮忙打扫公园。"}
+  ],
+  "l2": [
+    {"w":"course","m":"熟义:课程；生义:过程/进程"},
+    {"w":"suit","m":"熟义:西装；生义:适合"},
+    {"w":"content","m":"熟义:内容；生义:满足的(adj.)"},
+    {"w":"sign","m":"派生: signal(信号) / signature(签名)"},
+    {"w":"attract","m":"派生: attraction(吸引力/景点)"}
+  ],
+  "grammar": [
+    {"t":"形容词与副词各司其职","r":"先看空格修饰谁：修饰名词，或在 be/look/feel/seem 等系动词后描述主语状态 → 形容词；修饰动词、形容词或整句 → 副词。别只看到\"在动词后\"就填副词。","p":"She looks happy.（happy 描述她的状态）／ She smiled happily.（happily 说明她怎样笑）"},
+    {"t":"-ed vs -ing 情感分词生死线","r":"-ed 表示\"感受者的状态\"（I feel confused 我感到困惑）；-ing 表示\"引发感受的性质\"（a confusing problem 令人困惑的题）。人也可能\"令人…\"，如 an interesting teacher，所以按意思判断，别只按人/物。","p":"The confusing problem made me confused."},
+    {"t":"介词的隐形地雷","r":"look forward to、a solution to、be used to doing 中的 to 是介词，后接 doing 或名词。但 used to do（过去常常）和 be used to do（被用来做）里的 to 不是介词——先判断意思再定形式。","p":"I am looking forward to hearing from you."}
+  ],
+  "sentences": [
+    {"e":"I suggest that you should take part in some extra-curricular activities.","z":"我建议你应该参加一些课外活动。"},
+    {"e":"She was so focused on her book that she forgot the time.","z":"她太专注于书本以至于忘了时间。"}
+  ],
+  "examTips": [
+    {"t":"语法填空：给了词，要变形式","r":"括号里给一个词，先判断空格位置。名词前→变形容词；动词后/句末→变副词。本单元最爱考 -ed/-ing：形容人的感受用 -ed（confused 感到困惑），形容事物用 -ing（confusing 令人困惑）。","eg":"The news was so ___(surprise) that we were all ___(surprise). → surprising / surprised"},
+    {"t":"语法填空：横线后面是 to","r":"看到 look forward to、a solution to，这个 to 是介词，后面必须填 doing 或名词，绝不能填动词原形。判断窍门：把 to 当成「对/朝着」，后面自然跟名词。","eg":"I look forward to ___(hear) from you. → hearing"},
+    {"t":"完形填空：情感词怎么选","r":"完形里出现人物心情，先读上下文是好事还是坏事。好事→开心类（excited, pleased）；难题/压力→困惑、沮丧类（confused, frustrated）。本单元的 confused 就是高频选项。","eg":"Facing so many new subjects, Tom felt ___.（A. excited  B. confused✔）由「so many new」判断是压力，选 confused。"}
+  ],
+  "readingTips": [
+    {"t":"细节题：回原文定位","r":"细节题的答案一定在原文里。先圈出题干里的关键词（人名、数字、地点、专有名词），回到文章找到同一个词，答案就在那句话附近。读不懂全文没关系，能定位就能得分。"},
+    {"t":"正确答案 = 原文换个说法","r":"阅读的正确选项几乎都是原文某句话的「同义改写」，而不是原句照抄。看到和原文用词一模一样的选项，反而要小心是「偷换」。要学会认 same meaning, different words。"},
+    {"t":"猜词题：别查词典，看上下文","r":"遇到不认识的词别慌。看它前后：有没有 but/however（表相反）、or/that is（表相同）、such as（举例子）。用认识的词去推不认识的词，这正是高考想考的能力。"}
+  ],
+  "questions": [
+    {"q":"She is a ___ student who answers every question ___.","opts":["clever; cleverly","cleverly; clever","clever; clever","cleverly; cleverly"],"ans":0,"source":"AI生成","rat":"名词 student 前用形容词 clever；修饰动词 answers 用副词 cleverly。cleverly; clever 顺序颠倒；clever; clever 第二空缺副词；cleverly; cleverly 第一空缺形容词，均不符。"},
+    {"q":"He played football ___ and won first prize in the school match.","opts":["good","well","best","better"],"ans":1,"source":"AI生成","rat":"修饰动词 played 需用副词 well（好地）。good 是形容词；best、better 为比较/最高级，无比较对象，均不符。"},
+    {"q":"The maths problem was so ___ that many students felt ___ about it.","opts":["confused; confusing","confusing; confusing","confusing; confused","confused; confused"],"ans":2,"source":"AI生成","rat":"-ing 形容词修饰事物表“令人……的”，problem 用 confusing；-ed 修饰人表“感到……的”，students 用 confused。confused; confusing 主被颠倒；confusing; confusing 与 confused; confused 均不分人与物，故错。"},
+    {"q":"The news that our team won was really ___, and everyone felt ___.","opts":["excited; exciting","exciting; exciting","excited; excited","exciting; excited"],"ans":3,"source":"AI生成","rat":"news（事物）用 exciting“令人兴奋的”；everyone（人）用 excited“感到兴奋的”。excited; exciting 主被颠倒；exciting; exciting 与 excited; excited 均不分人与物，故错。"},
+    {"q":"She found the novel very ___ and became very ___ in it.","opts":["interesting; interested","interested; interesting","interesting; interesting","interested; interested"],"ans":0,"source":"AI生成","rat":"novel（事物）用 interesting；she（人）用 interested，be interested in 固定搭配。interested; interesting 主被颠倒；interesting; interesting 与 interested; interested 均不分人与物，故错。"},
+    {"q":"I'm really looking forward to ___ from you again soon.","opts":["hear","hearing","heard","be hearing"],"ans":1,"source":"AI生成","rat":"look forward to 中 to 是介词，后接动名词 hearing。hear 为原形、heard 为过去式、be hearing 结构错误，均违反“介词+doing”规则。"},
+    {"q":"A ___ to the problem of air pollution requires everyone's effort.","opts":["solve","solving","solution","solvable"],"ans":2,"source":"AI生成","rat":"solution（名词）是 a solution to（……的解决办法）的核心词，to 是介词。solve 动词；solving 分词；solvable 形容词，均不能作 a ___ to 的中心名词。"},
+    {"q":"As the monitor, Li Hua should be responsible ___ the class affairs.","opts":["to","of","with","for"],"ans":3,"source":"AI生成","rat":"固定搭配 be responsible for（对……负责）。其余介词与 responsible 均不搭配。"},
+    {"q":"After three years of hard work, she will ___ from high school next summer.","opts":["graduate","survive","volunteer","improve"],"ans":0,"source":"AI生成","rat":"graduate from（从……毕业）符合语境。survive 幸存；volunteer 自愿；improve 提高，均与“毕业”无关。"},
+    {"q":"He decided to ___ to teach English in a remote village during the gap year.","opts":["challenge","volunteer","schedule","struggle"],"ans":1,"source":"AI生成","rat":"volunteer to do（自愿做某事）符合语境。challenge 挑战；schedule 安排；struggle 挣扎，均不符“自愿去教书”。"},
+    {"q":"Facing a new ___, she took a deep breath and decided to give it a try.","opts":["schedule","solution","challenge","survival"],"ans":2,"source":"AI生成","rat":"face a challenge（面对挑战）是固定搭配，符合“鼓起勇气一试”。schedule 时间表；solution 解决办法；survival 生存，均不与 face 搭配此意。"},
+    {"q":"He made a strict study ___ and followed it every day to prepare for the exam.","opts":["survival","challenge","volunteer","schedule"],"ans":3,"source":"AI生成","rat":"study schedule（学习时间表）符合“严格备考计划”。survival 生存；challenge 挑战；volunteer 志愿者，均不符。"},
+    {"q":"This kind of lifestyle does not ___ me at all; I prefer being outdoors.","opts":["suit","suite","damage","improve"],"ans":0,"source":"AI生成","rat":"suit 作动词意为“适合”（生义，熟义是“西装”），does not suit me 表“不适合我”。suite 套房（名词）；damage 损害；improve 提高，均不符。"},
+    {"q":"After winning the prize, she felt perfectly ___ with her achievement.","opts":["contest","content","context","contract"],"ans":1,"source":"AI生成","rat":"content 作形容词意为“满足的”（生义，熟义是“内容”），be content with 表“对……满意”。contest 竞赛；context 语境；contract 合同，均不符。"},
+    {"q":"In the ___ of the next three months, she completed the research project.","opts":["schedule","challenge","course","solution"],"ans":2,"source":"AI生成","rat":"in the course of（在……过程中）是固定短语，course 此处取“过程/进程”的生义。schedule、challenge、solution 均不构成此固定搭配。"},
+    {"q":"There is already a clear ___ that the situation is improving.","opts":["schedule","challenge","survival","sign"],"ans":3,"source":"AI生成","rat":"a clear sign that...（明显的迹象表明……）固定搭配，sign 意为“迹象”。schedule 时间表；challenge 挑战；survival 生存，均不符。"},
+    {"q":"The new theme park has become one of the top tourist ___ in the city.","opts":["attractions","attracted","attracting","attractive"],"ans":0,"source":"AI生成","rat":"attraction（名词：景点）派生自 attract，此处用复数 attractions（旅游景点）。attracted 过去分词；attracting 现在分词；attractive 形容词，均不作名词。"},
+    {"q":"Regular exercise can greatly ___ your physical and mental health.","opts":["remove","improve","approve","prove"],"ans":1,"source":"AI生成","rat":"improve health（改善健康）是固定搭配。remove 移除；approve 批准；prove 证明，均不符“改善健康”。"},
+    {"q":"Taking part in ___ activities helps students develop skills beyond the classroom.","opts":["effective","external","extra-curricular","responsible"],"ans":2,"source":"AI生成","rat":"extra-curricular activities（课外活动）是高频固定搭配。effective 有效的；external 外部的；responsible 负责的，均不符“课外活动”。"},
+    {"q":"The only ___ of the avalanche was a young climber who hid in a snow cave.","opts":["survival","survive","surviving","survivor"],"ans":3,"source":"AI生成","rat":"survivor（幸存者，人）作主语符合语义。survival 生存（状态，不指人）；survive 动词；surviving 分词，均不符。"}
+  ]
+}

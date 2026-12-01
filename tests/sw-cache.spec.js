@@ -42,7 +42,7 @@ test('service worker normalizes query strings and caps runtime cache', async ({ 
     return (await cache.keys()).map((r) => new URL(r.url).pathname + new URL(r.url).search);
   }, cacheName);
 
-  await expect.poll(async () => (await cachedPaths()).length).toBeGreaterThanOrEqual(8);
+  await expect.poll(async () => (await cachedPaths()).filter((p) => p.startsWith('/unit-data/')).length).toBe(36);
 
   await page.goto(origin + '/?utm_source=test');
   await page.evaluate(async () => {
@@ -61,4 +61,5 @@ test('service worker normalizes query strings and caps runtime cache', async ({ 
   for (const p of ['/', '/index.html', '/app.js', '/tailwind.css', '/manifest.json']) expect(paths).toContain(p);
   expect(paths).toContain('/runtime-' + (total - 1) + '.txt');
   expect(paths).not.toContain('/runtime-0.txt');
+  expect(paths.filter((p) => p.startsWith('/unit-data/')), 'unit data is not evicted').toHaveLength(36);
 });

@@ -1,0 +1,53 @@
+{
+  "title": "Iconic Persons (标志性人物)",
+  "msg": "糖糖，向偶像致敬！这单元要注意被动语态的“免死金牌”（如happen, take place永远无被动），避开这些隐形雷区！",
+  "words": [
+    {"w":"iconic","m":"adj.标志性的","d":"icon n.","ex":"The Eiffel Tower is one of the most iconic landmarks in the world.","exCn":"埃菲尔铁塔是世界上最具标志性的地标之一。"},
+    {"w":"extraordinary","m":"adj.非凡的","d":"ordinary 反义","ex":"She showed extraordinary courage during the rescue operation.","exCn":"她在救援行动中展现出了非凡的勇气。"},
+    {"w":"commitment","m":"n.奉献","d":"commit v.","ex":"His commitment to helping others made him a highly respected figure in the community.","exCn":"他对帮助他人的执着付出，使他在社区中备受尊重。"},
+    {"w":"profound","m":"adj.深刻的","d":"profoundly adv.","ex":"The scientist's discovery had a profound effect on the field of biology.","exCn":"这位科学家的发现对生物学领域产生了深远的影响。"},
+    {"w":"breakthrough","m":"n.突破","d":"make a breakthrough","ex":"The new vaccine represented a major breakthrough in the fight against the disease.","exCn":"这种新疫苗代表了对抗该疾病的一次重大突破。"},
+    {"w":"persistent","m":"adj.坚持不懈的","d":"persistence n.","ex":"She was persistent in her efforts and eventually mastered the difficult skill.","exCn":"她坚持不懈地努力，最终掌握了这项困难的技能。"},
+    {"w":"genius","m":"n.天才","d":"gifted adj.","ex":"Einstein is widely regarded as one of the greatest geniuses in human history.","exCn":"爱因斯坦被普遍认为是人类历史上最伟大的天才之一。"},
+    {"w":"influential","m":"adj.有影响力的","d":"influence n.","ex":"Her influential speech inspired a whole generation of young scientists.","exCn":"她那场极具影响力的演讲激励了整整一代年轻的科学家。"},
+    {"w":"acknowledge","m":"v.承认","d":"be acknowledged as","ex":"The committee acknowledged his outstanding contributions to medical research.","exCn":"委员会承认并肯定了他对医学研究的杰出贡献。"},
+    {"w":"patent","m":"n.专利","d":"apply for a patent","ex":"The inventor applied for a patent to protect his new technology from being copied.","exCn":"发明家申请了专利，以保护他的新技术不被仿冒。"}
+  ],
+  "l2": [
+    {"w":"modest","m":"熟义:谦虚的；生义:不大的/适中的"},
+    {"w":"theory","m":"派生: theoretical(理论的)"},
+    {"w":"conduct","m":"生义:实施/执行 (conduct an experiment)"},
+    {"w":"fame","m":"生义:名声/名望 (win fame)"}
+  ],
+  "grammar": [
+    {"t":"commit vs devote 的陷阱","r":"be committed to doing / be devoted to doing。这里的 to 是介词，后面必须加 doing！","p":"He was committed to saving lives."},
+    {"t":"被动语态的免死金牌","r":"发生类(happen, take place)、状态类(belong to)永远无被动！","p":"The accident happened. (绝不能用 was happened)"},
+    {"t":"It is widely acknowledged that...","r":"众所周知/大家公认……。写作满分句式，代替 As we all know。","p":"It is widely acknowledged that he is a genius."}
+  ],
+  "sentences": [
+    {"e":"What makes him stand out is his extraordinary perseverance.","z":"使他脱颖而出的是他非凡的毅力。"},
+    {"e":"We should acknowledge their remarkable contributions to human progress.","z":"我们应该承认他们对人类进步的卓越贡献。"}
+  ],
+  "questions": [
+    {"q":"A serious traffic accident ___ at this crossroads last weekend.","opts":["happened","was happened","is happened","has been happened"],"ans":0,"source":"AI生成","rat":"happen 是不及物动词，没有被动语态，用一般过去时 happened。was happened、is happened、has been happened 均错。"},
+    {"q":"A great change ___ in this small village over the past ten years.","opts":["was taken place","took place","is taken place","has been taken place"],"ans":1,"source":"AI生成","rat":"take place 没有被动语态，用一般过去时 took place。was taken place、is taken place、has been taken place 均违反“take place 无被动”规则。"},
+    {"q":"The accident ___ before the police arrived at the scene.","opts":["was occurred","is occurred","occurred","has been occurred"],"ans":2,"source":"AI生成","rat":"occur 是不及物动词，无被动，用一般过去时 occurred。was occurred、is occurred、has been occurred 均错。"},
+    {"q":"Throughout his life, he was committed to ___ the lives of ordinary people.","opts":["improve","improved","to improve","improving"],"ans":3,"source":"AI生成","rat":"be committed to 中 to 是介词，后接动名词 improving。improve 原形；improved 过去式；to improve 不定式，均不符。"},
+    {"q":"The scientist devoted his whole life to ___ new sources of energy.","opts":["exploring","explore","explored","to explore"],"ans":0,"source":"AI生成","rat":"devote...to 中 to 是介词，后接动名词 exploring。explore 原形；explored 过去式；to explore 不定式，均不符。"},
+    {"q":"It is widely ___ that he is one of the greatest scientists of our time.","opts":["acknowledge","acknowledged","acknowledging","to acknowledge"],"ans":1,"source":"AI生成","rat":"It is widely acknowledged that...（人们普遍认为）为固定被动句式，用过去分词 acknowledged。acknowledge、acknowledging、to acknowledge 均不符。"},
+    {"q":"It is generally ___ that hard work leads to success.","opts":["believe","believing","believed","to believe"],"ans":2,"source":"AI生成","rat":"It is generally believed that...（人们普遍相信）为固定被动句式，用过去分词 believed。believe、believing、to believe 均不符。"},
+    {"q":"Her ___ efforts over many years finally led to a great breakthrough.","opts":["iconic","initial","virtual","persistent"],"ans":3,"source":"AI生成","rat":"persistent efforts（坚持不懈的努力）符合“多年努力终有突破”。iconic 标志性的；initial 最初的；virtual 虚拟的，均不符。"},
+    {"q":"Einstein is an ___ figure whose theories changed modern science.","opts":["iconic","initial","virtual","modest"],"ans":0,"source":"AI生成","rat":"an iconic figure（标志性人物）符合“理论改变了现代科学”。initial 最初的；virtual 虚拟的；modest 谦虚的，均不符。"},
+    {"q":"Her discovery had a ___ influence on the treatment of this disease.","opts":["initial","profound","virtual","persistent"],"ans":1,"source":"AI生成","rat":"a profound influence（深远的影响）符合“对这种疾病的治疗影响深远”。initial 最初的；virtual 虚拟的；persistent 坚持的，均不符。"},
+    {"q":"After years of research, the team finally made a great ___.","opts":["commitment","patent","breakthrough","genius"],"ans":2,"source":"AI生成","rat":"make a breakthrough（取得突破）符合“多年研究终有突破”。commitment 奉献；patent 专利；genius 天才，均不符。"},
+    {"q":"Many people regard him as a ___ because of his amazing talent.","opts":["commitment","breakthrough","patent","genius"],"ans":3,"source":"AI生成","rat":"a genius（天才）符合“因惊人才华被视为天才”。commitment 奉献；breakthrough 突破；patent 专利，均不符。"},
+    {"q":"Newton was one of the most ___ scientists in human history.","opts":["influential","initial","virtual","modest"],"ans":0,"source":"AI生成","rat":"influential（有影响力的）符合“人类历史上最有影响力的科学家之一”。initial 最初的；virtual 虚拟的；modest 谦虚的，均不符。"},
+    {"q":"The scientist applied for a ___ to protect his new invention.","opts":["genius","patent","commitment","breakthrough"],"ans":1,"source":"AI生成","rat":"apply for a patent（申请专利）符合“保护新发明”。genius 天才；commitment 奉献；breakthrough 突破，均不符。"},
+    {"q":"His deep ___ to science kept him working in the lab day and night.","opts":["patent","genius","commitment","breakthrough"],"ans":2,"source":"AI生成","rat":"commitment to science（对科学的奉献）符合“日夜在实验室工作”。patent 专利；genius 天才；breakthrough 突破，均不符。"},
+    {"q":"Though a famous scientist, she lived in a ___ house with simple furniture.","opts":["iconic","initial","virtual","modest"],"ans":3,"source":"AI生成","rat":"modest 取“不大的/适中的”生义（熟义是“谦虚的”），a modest house（不大的房子）。iconic 标志性的；initial 最初的；virtual 虚拟的，均不符。"},
+    {"q":"The scientists ___ a series of experiments to test the new theory.","opts":["conducted","acknowledged","committed","patented"],"ans":0,"source":"AI生成","rat":"conduct 取“实施/进行”的生义，conduct experiments（做实验）。acknowledge 承认；commit 致力于；patent 申请专利，均不符。"},
+    {"q":"His great discovery soon won him fame and ___ all over the world.","opts":["patent","honour","initial","virtual"],"ans":1,"source":"AI生成","rat":"win fame and honour（赢得名声和荣誉）符合语境，fame 取“名望”生义。patent 专利；initial 最初的；virtual 虚拟的，均不符。"},
+    {"q":"This scientific ___ has been widely tested and proved correct.","opts":["patent","genius","theory","commitment"],"ans":2,"source":"AI生成","rat":"a scientific theory（科学理论）符合“被广泛验证并证明正确”。patent 专利；genius 天才；commitment 奉献，均不符。"},
+    {"q":"A terrible earthquake ___ in that area many years ago.","opts":["was happened","is happened","has been happened","happened"],"ans":3,"source":"AI生成","rat":"happen 是不及物动词，没有被动语态，用一般过去时 happened。was happened、is happened、has been happened 均违反“happen 无被动”规则。"}
+  ]
+}

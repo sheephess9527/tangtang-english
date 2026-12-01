@@ -1,0 +1,53 @@
+{
+  "title": "The Virtual World (虚拟世界)",
+  "msg": "糖糖，这是高中英语的最后一关！搞定间接引语的“时空大挪移”，保持陈述语序，你就完成了高中英语的完美通关！",
+  "words": [
+    {"w":"artificial","m":"adj.人造的","d":"artificial intelligence","ex":"Artificial intelligence is changing the way we work, learn, and communicate.","exCn":"人工智能正在改变我们工作、学习和交流的方式。"},
+    {"w":"virtual","m":"adj.虚拟的","d":"virtual reality","ex":"Virtual reality technology allows students to visit historical sites without leaving the classroom.","exCn":"虚拟现实技术让学生无需离开教室就能参观历史遗址。"},
+    {"w":"interact","m":"v.互动","d":"interaction n.","ex":"The new app allows users to interact with the AI assistant using natural language.","exCn":"这款新应用让用户可以用自然语言与AI助手进行互动。"},
+    {"w":"simulation","m":"n.模拟","d":"simulate v.","ex":"Medical students use computer simulations to practise surgery safely.","exCn":"医学生使用计算机模拟安全地练习外科手术。"},
+    {"w":"ethics","m":"n.伦理","d":"ethical adj.","ex":"The ethics of using AI in decision-making is a major topic of debate today.","exCn":"在决策中使用人工智能的伦理问题是当今重大争议话题。"},
+    {"w":"breakthrough","m":"n.突破","d":"make a breakthrough","ex":"The scientists celebrated a major breakthrough in quantum computing research.","exCn":"科学家们庆祝量子计算研究取得了重大突破。"},
+    {"w":"application","m":"n.应用","d":"apply v.","ex":"The application of AI in medicine has the potential to save millions of lives.","exCn":"人工智能在医学中的应用有望拯救数百万人的生命。"},
+    {"w":"vision","m":"n.远见","d":"visionary adj.","ex":"The founder's bold vision of the future helped the company become a global leader.","exCn":"创始人对未来的大胆愿景帮助公司成为了全球领导者。"},
+    {"w":"initial","m":"adj.最初的","d":"initiative n.","ex":"The initial results of the experiment were very promising.","exCn":"实验的初步结果非常令人期待。"},
+    {"w":"enable","m":"v.使能够","d":"enable sb to do","ex":"Digital tools enable students to learn at their own pace from anywhere.","exCn":"数字化工具使学生能够在任何地方按照自己的节奏学习。"}
+  ],
+  "l2": [
+    {"w":"boundary","m":"生义:边界/界限"},
+    {"w":"enhance","m":"生义:增强/提高 (enhancement)"},
+    {"w":"reality","m":"派生: realistic(现实的)"},
+    {"w":"automatic","m":"派生: automatically(自动地)"}
+  ],
+  "grammar": [
+    {"t":"间接引语的时空大挪移","r":"转述别人的话，时态降级 (will->would, is->was)。","p":"He said he would come."},
+    {"t":"间接引语的语序陷阱","r":"疑问句必须变回陈述语序（主语在前，谓语在后）。绝不能倒装！","p":"He asked where the hotel was. (不能写 where was the hotel)"},
+    {"t":"enable sb to do sth","r":"使某人能够做某事。高考语法填空常客。","p":"Virtual reality enables us to explore the world."}
+  ],
+  "sentences": [
+    {"e":"Virtual reality enables us to explore the world without leaving our homes.","z":"虚拟现实使我们足不出户就能探索世界。"},
+    {"e":"While AI brings great convenience, we must consider ethical issues.","z":"虽然人工智能带来了极大便利，我们也必须考虑伦理问题。"}
+  ],
+  "questions": [
+    {"q":"The foreign visitor asked me where ___.","opts":["the station was","was the station","is the station","the station is"],"ans":0,"source":"AI生成","rat":"间接引语用陈述语序（主语在前），且主句为过去时，从句时态相应降为过去，故 the station was。was the station、is the station 用疑问语序；the station is 时态未降，均不符。"},
+    {"q":"She wondered why the program ___ on the screen so slowly.","opts":["did load","loaded","does load","loads"],"ans":1,"source":"AI生成","rat":"间接引语用陈述语序且主句为过去时，从句时态降级，用 loaded。did load、does load 不符陈述时态；loads 时态未降，均不符。"},
+    {"q":"He told us that he ___ visit the science museum the next day.","opts":["will","can","would","shall"],"ans":2,"source":"AI生成","rat":"间接引语中主句为过去时，直接引语的 will 相应变为 would。can、shall 不符时态降级规则，均不符。"},
+    {"q":"The teacher said that light ___ much faster than sound.","opts":["travelled","would travel","had travelled","travels"],"ans":3,"source":"AI生成","rat":"间接引语中若从句是客观真理，时态不降级，仍用一般现在时 travels。travelled、would travel、had travelled 均不符客观真理的时态处理。"},
+    {"q":"The robot asked the child what ___ to play that afternoon.","opts":["he wanted","did he want","does he want","wants he"],"ans":0,"source":"AI生成","rat":"间接引语用陈述语序且主句为过去时，从句时态降级，故 he wanted。did he want、does he want、wants he 用疑问语序或时态不符，均不符。"},
+    {"q":"Virtual reality technology ___ us to explore the deep sea without danger.","opts":["makes","enables","lets","has"],"ans":1,"source":"AI生成","rat":"enable sb to do（使某人能够做）符合结构。make/let sb do 后不接 to；has 不构成此意，故均不符。"},
+    {"q":"The new software ___ doctors to see inside the body more clearly.","opts":["makes","lets","enables","has"],"ans":2,"source":"AI生成","rat":"enable sb to do（使……能够）符合“让医生更清楚地观察体内”。make/let sb do 不接 to；has 不构成此意，均不符。"},
+    {"q":"___ Intelligence is gradually changing the way people work and live.","opts":["Virtual","Initial","Visual","Artificial"],"ans":3,"source":"AI生成","rat":"Artificial Intelligence（人工智能，AI）为固定术语。Virtual 虚拟；Initial 最初；Visual 视觉，均不与 Intelligence 构成该术语。"},
+    {"q":"In the ___ world, people can meet and talk without being in the same place.","opts":["virtual","artificial","initial","ethical"],"ans":0,"source":"AI生成","rat":"the virtual world（虚拟世界）符合“不在同一地点也能见面交谈”。artificial 人造的；initial 最初的；ethical 伦理的，均不符。"},
+    {"q":"A good game allows players to ___ with each other in real time.","opts":["simulate","interact","enable","enhance"],"ans":1,"source":"AI生成","rat":"interact with（互动）符合“玩家实时互动”。simulate 模拟；enable 使能够；enhance 增强，均不符。"},
+    {"q":"This flight ___ allows pilots to practise safely on the ground.","opts":["interaction","ethics","simulation","vision"],"ans":2,"source":"AI生成","rat":"flight simulation（飞行模拟）符合“让飞行员在地面安全练习”。interaction 互动；ethics 伦理；vision 远见，均不符。"},
+    {"q":"As AI develops fast, we must think carefully about its ___ problems.","opts":["virtual","initial","visual","ethical"],"ans":3,"source":"AI生成","rat":"ethical problems（伦理问题）符合“AI 快速发展须考虑伦理”。virtual 虚拟的；initial 最初的；visual 视觉的，均不符。"},
+    {"q":"Scientists made a great ___ in computer technology last year.","opts":["breakthrough","simulation","ethics","vision"],"ans":0,"source":"AI生成","rat":"make a breakthrough（取得突破）符合“去年在计算机技术上取得重大突破”。simulation 模拟；ethics 伦理；vision 远见，均不符。"},
+    {"q":"This new technology has wide ___ in medicine, education and industry.","opts":["simulations","applications","ethics","visions"],"ans":1,"source":"AI生成","rat":"wide applications（广泛的应用）符合“在医学、教育、工业中应用广泛”。simulations 模拟；ethics 伦理；visions 远见，均不符。"},
+    {"q":"A great leader should have a clear ___ of the future.","opts":["simulation","ethics","vision","application"],"ans":2,"source":"AI生成","rat":"a clear vision（清晰的远见）符合“伟大的领导者应有对未来的远见”。simulation 模拟；ethics 伦理；application 应用，均不符。"},
+    {"q":"At the ___ stage of the project, the team met many difficulties.","opts":["virtual","ethical","artificial","initial"],"ans":3,"source":"AI生成","rat":"at the initial stage（在最初阶段）符合“项目初期遇到许多困难”。virtual 虚拟的；ethical 伦理的；artificial 人造的，均不符。"},
+    {"q":"This smart device can greatly ___ the way we learn languages.","opts":["enhance","enable","simulate","interact"],"ans":0,"source":"AI生成","rat":"enhance 取“增强/提高”的生义，enhance the way we learn（提升学习方式）。enable 使能够（后须接 sb to do）；simulate 模拟；interact 互动，均不符。"},
+    {"q":"Modern technology has broken the ___ between the real and virtual worlds.","opts":["simulation","boundary","ethics","vision"],"ans":1,"source":"AI生成","rat":"boundary 取“边界/界限”的生义，break the boundary（打破界限）。simulation 模拟；ethics 伦理；vision 远见，均不符。"},
+    {"q":"The new VR system feels so ___ that you almost forget it is not real.","opts":["artificial","initial","realistic","ethical"],"ans":2,"source":"AI生成","rat":"realistic（逼真的）派生自 reality，符合“VR 系统逼真到让你忘记它不是真的”。artificial 人造的；initial 最初的；ethical 伦理的，均不符。"},
+    {"q":"The lights turn on ___ as soon as someone enters the smart room.","opts":["artificially","ethically","visually","automatically"],"ans":3,"source":"AI生成","rat":"automatically（自动地）派生自 automatic，符合“有人进入智能房间灯就自动亮”。artificially 人造地；ethically 伦理地；visually 视觉上，均不符。"}
+  ]
+}

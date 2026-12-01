@@ -5,6 +5,7 @@ const NAVIGATION_TIMEOUT = 3000;
 const RUNTIME_MAX_ENTRIES = 30;
 const UNIT_INDEX = '/unit-data/index.json';
 const UNIT_FILE = /^\/unit-data\/[BS][1-4]-[1-5]\.json$/;
+const PRE_MOCK_UNIT_CACHE = /^tt-cache-v[5-9]-/;
 
 // 预缓存清单：页面 + 图标 + 预编译脚本和样式
 const PRECACHE = [
@@ -80,6 +81,9 @@ self.addEventListener('install', (event) => {
         caches.open(CACHE).then(async (cache) => {
             await Promise.allSettled(PRECACHE.map((u) => cache.add(precacheRequest(u))));
             await precacheUnits(cache).catch(() => {});
+            if (self.registration.active && (await caches.keys()).some((key) => PRE_MOCK_UNIT_CACHE.test(key))) {
+                await self.skipWaiting();
+            }
         })
     );
 });

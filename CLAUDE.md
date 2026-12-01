@@ -61,7 +61,7 @@ npm run build
 `.github/workflows/ci.yml` 使用 Node.js 22 构建，检查哈希产物、`index.html` 和 `sw.js` 是否与提交一致（包括漏提交和已过时的文件）。本地运行 `npm ci && npm run build` 后，用 `npx playwright install chromium` 安装浏览器，再运行 `npm run test:smoke`。测试自动启动本地服务，读取 `_headers`，检查哈希和缓存响应头、PWA 清单及安装资源、首页、今日任务、单元按需加载和离线练习、控制台和 CSP，不部署站点。`npm run test:sw`（`tests/sw-cache.spec.js`，CI 也跑）检查 SW 缓存键去查询串、运行时条目上限与预缓存保留。其他功能及布局仍需单独验证；Python 静态服务器不会自动发送 `_headers` 中的响应头。
 
 ## 关键数据/组件位置（行号约值，改前用 grep 复核）
-- SW 更新：`src/main.js` 的 `watchServiceWorkerUpdates` 检查等待中的新版并监听 `controllerchange`；`index.html` 存放默认隐藏的提示条。`sw.js` 只在收到 `SKIP_WAITING` 消息时跳过等待。Playwright 更新流程测试在 `tests/sw-cache.spec.js`（`npm run test:sw`）。
+- SW 更新：`src/main.js` 的 `watchServiceWorkerUpdates` 检查等待中的新版并监听 `controllerchange`；`index.html` 存放默认隐藏的提示条。`sw.js` 通常只在收到 `SKIP_WAITING` 后跳过等待；从模考前的 v5–v9 单元缓存迁移时直接激活新版，但不自动重载页面。测试在 `tests/sw-cache.spec.js`（`npm run test:sw`）。
 - 静态产物：`src/build.js` 以最终字节生成 SHA-256 文件名（前 16 位），同步更新页面引用、SW 预缓存路径及缓存名的哈希后缀。只有 `hashed-assets/` 中的哈希产物使用 `public, max-age=31536000, immutable`；`/`、`/index.html`、`/sw.js` 使用 `no-cache`。只改单元数据等非 JS/CSS 预缓存内容时，仍须手动提高 `sw.js` 的版本数字。
 - 单元数据：`unit-data/<单元>.json` 存 35 单元学习内容（`words` 含 w/m/d/ex/exCn）、700 道精选题（`questions`，无 meta/难度字段）及四套文章题库（`grammarFill` 空格带 tag、`reading` 题带 skill、`cloze`、`seven`）。原内联数据库已迁出。`unit-data/index.json` 共用于应用与 SW；`src/unit-data.js` 管理单元读取和缓存；`src/app.jsx` 的 `useRequiredUnits` / `useUnitAction` 协调界面和练习操作。
 - 其他数据仍在 `src/app.jsx`：`WRITING_DB` 写作宝典 · `EXAM_TIPS_DB` 每单元诀窍 · `SRS_INTERVALS` · `VOCAB_LADDER` 单词记忆阶梯 · `MISTAKE_CAUSES` 错因六分类 · `WRITING_TRAIN_DB` 写作四步训练3套。行号会漂移，用 rg 按符号定位。
@@ -155,6 +155,8 @@ npm run build
 
 ## 更新日志（最新在上；每次改动后必须在此追加一条）
 > 格式：`提交简述 —— 做了什么 / 为什么`。这是给下一个 AI 的记忆，别省。
+
+- **12-01 兼容旧版单元缓存** —— 从 v5–v9 预缓存升级时直接激活新 SW 而不重载页面，Playwright 验证升级前旧缓存不能用查询串绕过、升级后能打开今日任务 / 防止新版应用读到缺少模考字段的旧题库。
 
 - **12-01 新版本更新提示（优化项 7）** —— SW 就绪后显示可关闭的中文提示，新版等待用户刷新或旧页面关闭；补上双标签页 Playwright 测试，禁用 SW 时不监听更新 / 避免自动重载打断练习。
 

@@ -4,6 +4,7 @@ const { createServer } = require('node:http');
 const { join } = require('node:path');
 const { test, expect } = require('@playwright/test');
 const { createSiteServer } = require('./site-server');
+const firstUnit = require('../unit-data/B1-1.json');
 
 let server;
 let origin;
@@ -11,6 +12,7 @@ let cacheName;
 let runtimeMax;
 let workerSource;
 let workerUpdate;
+let serveLegacyUnit;
 
 test.beforeAll(async () => {
   const site = createSiteServer().listeners('request')[0];
@@ -19,6 +21,11 @@ test.beforeAll(async () => {
     const { pathname } = new URL(request.url, 'http://127.0.0.1');
     if (pathname === '/sw.js' && workerUpdate) {
       response.writeHead(200, { 'Content-Type': 'text/javascript', 'Cache-Control': 'no-cache' }).end(workerUpdate);
+      return;
+    }
+    if (pathname === '/unit-data/B1-1.json' && serveLegacyUnit) {
+      const { words, grammar, sentences, questions } = firstUnit;
+      response.writeHead(200, { 'Content-Type': 'application/json' }).end(JSON.stringify({ words, grammar, sentences, questions }));
       return;
     }
     if (/^\/runtime-\d+\.txt$/.test(pathname)) {
@@ -35,7 +42,10 @@ test.beforeAll(async () => {
   runtimeMax = Number(workerSource.match(/const RUNTIME_MAX_ENTRIES = (\d+)/)[1]);
 });
 
-test.afterEach(() => { workerUpdate = undefined; });
+test.afterEach(() => {
+  workerUpdate = undefined;
+  serveLegacyUnit = false;
+});
 
 test.afterAll(async () => {
   if (server?.listening) {
@@ -127,4 +137,36 @@ test('a waiting update prompts each tab and reloads only the tab that accepts it
   await expect(banner(page)).toBeHidden();
   await expect(input).toHaveValue('123');
   expect(await loadCount(page)).toBe(1);
+});
+
+test('upgrading incompatible legacy unit data does not reload the tab', async ({ page, context, request }) => {
+  await context.route((url) => url.origin !== origin, (route) => route.abort());
+  serveLegacyUnit = true;
+  workerUpdate = workerSource.replace(cacheName, 'tt-cache-v9-hashed-340f22a5e2e7b64d');
+  await page.goto(origin);
+  await page.waitForFunction(() => navigator.serviceWorker.controller);
+  const input = page.getByPlaceholder('请输入密码');
+  await input.fill('9999');
+
+  serveLegacyUnit = false;
+  workerUpdate = undefined;
+  const unitPath = '/unit-data/B1-1.json';
+  expect((await (await request.get(origin + unitPath)).json()).reading.qs).toBeDefined();
+  expect(await page.evaluate(async path => {
+    const response = await fetch(path + '?revision=10', { cache: 'reload' });
+    return Boolean((await response.json()).reading);
+  }, unitPath)).toBe(false);
+
+  await page.evaluate(async () => {
+    window.legacyController = navigator.serviceWorker.controller;
+    await (await navigator.serviceWorker.ready).update();
+  });
+  await expect.poll(() => page.evaluate(() =>
+    navigator.serviceWorker.controller !== window.legacyController &&
+    navigator.serviceWorker.controller?.state === 'activated'
+  )).toBe(true);
+  await expect(input).toHaveValue('9999');
+  await page.getByRole('button', { name: '进入学习' }).click();
+  await expect(page.getByRole('heading', { name: '今天的自适应学习路线' })).toBeVisible();
+  expect(await page.evaluate(() => caches.keys())).toEqual([cacheName]);
 });

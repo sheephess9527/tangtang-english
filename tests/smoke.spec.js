@@ -61,6 +61,16 @@ test('favicon is served as an ICO image', async ({ request }) => {
   expect((await response.body()).subarray(0, 4)).toEqual(Buffer.from([0, 0, 1, 0]));
 });
 
+test.describe('with JavaScript disabled', () => {
+  test.use({ javaScriptEnabled: false });
+
+  test('homepage explains how to enable JavaScript', async ({ page }) => {
+    await page.goto(origin);
+    await expect(page.getByRole('heading', { name: '糖糖提分通需要 JavaScript' })).toBeVisible();
+    await expect(page.getByText(/启用 JavaScript 后刷新页面.*换用新版浏览器/)).toBeVisible();
+  });
+});
+
 test('homepage login opens Today’s Tasks without console or CSP errors', async ({ page, context }) => {
   const errors = [];
   page.on('console', (message) => {
@@ -80,6 +90,7 @@ test('homepage login opens Today’s Tasks without console or CSP errors', async
   expect(response.status()).toBe(200);
   expect(response.headers()['content-security-policy']).toBeTruthy();
   await expect(page.getByRole('heading', { name: '糖糖提分通' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: '糖糖提分通需要 JavaScript' })).toBeHidden();
 
   const password = page.getByPlaceholder('请输入密码');
   await password.fill('9999');

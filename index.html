@@ -83,6 +83,19 @@
             border-radius: var(--r-card);
             box-shadow: inset 0 1px 0 rgba(255,255,255,0.95), var(--shadow-sm);
         }
+        .noscript-notice {
+            width: calc(100% - 2rem);
+            max-width: 32rem;
+            margin: 2rem auto;
+            padding: 1.5rem;
+            line-height: 1.6;
+        }
+        .noscript-notice h1 {
+            margin-bottom: .5rem;
+            color: var(--c-brand1);
+            font-size: 1.25rem;
+            font-weight: 700;
+        }
         .card-lg {
             background: var(--c-surface-strong);
             border: 1px solid var(--c-border);
@@ -249,6 +262,12 @@
     <link rel="stylesheet" href="/tailwind.css">
 </head>
 <body>
+    <noscript>
+        <main class="card noscript-notice">
+            <h1>糖糖提分通需要 JavaScript</h1>
+            <p>请在浏览器设置中启用 JavaScript 后刷新页面。如果当前浏览器不支持 JavaScript，请换用新版浏览器再打开本站。</p>
+        </main>
+    </noscript>
     <div id="root"></div>
 
 <script src="/app.js" defer></script>

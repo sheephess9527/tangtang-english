@@ -4323,6 +4323,7 @@ Which option best expresses its meaning?`,
                     }
                     ms.forEach((m, i) => {
                         lines.push(`   ${i + 1}) ${(m.q || '').replace(/\s*\n\s*/g, ' ')}`);
+                        if (m.context) lines.push(`      原文：${m.context.replace(/\n/g, '\n      ')}`);
                         lines.push(`      错选：${m.wrongOpt} ｜ 正确：${m.correctOpt}${m.cause ? ` ｜ 错因：${causeOf(m.cause)?.label || m.cause}` : ''}`);
                         if (m.rat) lines.push(`      解析：${m.rat.replace(/^\[解析\]\s*/, '').replace(/\s*\n\s*/g, ' ')}`);
                     });

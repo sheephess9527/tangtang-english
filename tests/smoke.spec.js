@@ -1,5 +1,6 @@
 const { createHash } = require('node:crypto');
 const { once } = require('node:events');
+const { readFile } = require('node:fs/promises');
 const { test, expect } = require('@playwright/test');
 const { createSiteServer } = require('./site-server');
 const unitKeys = require('../unit-data/index.json');
@@ -219,6 +220,10 @@ test.describe('with service workers disabled', () => {
     await notebookCard.click();
     await expect(main.getByText(/On my first day, I was completely confused/)).toBeVisible();
     await expect(main.getByText('正确答案：', { exact: false })).toHaveCount(0);
+    const download = page.waitForEvent('download');
+    await main.getByRole('button', { name: /导出 TXT/ }).click();
+    const report = await readFile(await (await download).path(), 'utf8');
+    expect(report).toContain('原文：' + original.context.replace(/\n/g, '\n      '));
     await openMock();
     await main.getByRole('button', { name: '返回模考设置' }).click();
     await main.getByRole('button', { name: '开始模考' }).click();

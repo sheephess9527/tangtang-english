@@ -49,5 +49,60 @@
     {"q":"It is the ___ of this town to hold a grand art show every spring.","opts":["sculpture","convention","reputation","perspective"],"ans":1,"source":"AI生成","rat":"convention 取“习俗/惯例”的生义（熟义是“会议”），the convention of（……的惯例）。sculpture 雕塑；reputation 名誉；perspective 视角，均不符。"},
     {"q":"Many modern artists ___ new ideas from traditional Chinese painting.","opts":["rank","repute","adopt","coincide"],"ans":2,"source":"AI生成","rat":"adopt 取“采用/采纳”的生义（熟义是“收养”），adopt new ideas（采纳新理念）。rank 排名；repute；coincide 巧合，均不符。"},
     {"q":"Art plays a crucial role in helping us see the world from different ___.","opts":["reputations","coincidences","sculptures","perspectives"],"ans":3,"source":"AI生成","rat":"from different perspectives（从不同角度）符合“帮我们从不同角度看世界”。reputations 名誉；coincidences 巧合；sculptures 雕塑，均不符。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "A Visit to the Art Museum",
+    "text": "If I {1} (be) you, I would not miss the new exhibition at the city art museum. I wish I {2} (have) more time to enjoy it last Sunday! The exhibition, from a realistic perspective, shows how Chinese painting {3} (develop) over 2,000 years. One landscape painting is worthy {4} special attention: its visual technique influenced generations of artists. The painter's reputation was established when he was alive, {5} was rare at that time. By coincidence, I met my art teacher there, and she explained the {6} (influence) styles of different dynasties. Were I a painter, I {7} (spend) a whole month copying these works. The sculptures on the second floor, {8} (rank) among the finest in Asia, are also impressive. Art, {9} its various forms, records the soul of a {10} (civilise).",
+    "blanks": [
+      {"hint":"be","ans":["were"],"tag":"虚拟语气 If I were you"},
+      {"hint":"have","ans":["had had"],"tag":"wish对过去的遗憾：had done"},
+      {"hint":"develop","ans":["has developed","developed"],"tag":"over 2000 years 完成时"},
+      {"hint":"","ans":["of"],"tag":"be worthy of 固定搭配"},
+      {"hint":"","ans":["which"],"tag":"非限制性定语从句指代整件事"},
+      {"hint":"influence","ans":["influential"],"tag":"名词前用形容词"},
+      {"hint":"spend","ans":["would spend"],"tag":"虚拟语气主句 would+原形"},
+      {"hint":"rank","ans":["ranking","ranked"],"tag":"分词作定语（跻身…之列）"},
+      {"hint":"","ans":["in","with"],"tag":"介词：以各种形式"},
+      {"hint":"civilise","ans":["civilisation","civilization"],"tag":"冠词后填名词"}
+    ]
+  },
+  "reading": {
+    "title": "The Painting Under the Painting",
+    "genre": "说明文 · 艺术",
+    "text": "In 2008, scientists pointed a special X-ray beam at Vincent van Gogh's Patch of Grass — and found a woman's face staring back from beneath the paint.\n\nThe discovery confirmed what art historians had long suspected. Van Gogh, poor for most of his life, could rarely afford new canvases, so he often painted over his earlier works. Researchers estimate that about one third of his early paintings hide another picture underneath.\n\nTo art lovers, such hidden layers are more than curiosities. They record the artist's changing mind: what he abandoned, what he kept, and how a dark peasant portrait could give way to a field of sunlit grass. \"We are not just seeing a lost painting,\" said one researcher. \"We are watching him decide.\"\n\nThe technique, which does no harm to the artwork, has since been used on paintings by Picasso and Rembrandt, revealing goats, portraits and whole scenes that their creators chose to bury. Museums now face a curious question: when one canvas holds two works of art, which one is the masterpiece?",
+    "qs": [
+      {"q":"Why did van Gogh paint over his earlier works?","opts":["He could rarely afford new canvases.","He was ashamed of them.","His teacher told him to.","He wanted to hide them from thieves."],"ans":0,"skill":"细节题：so 前找原因","rat":"\"poor for most of his life, could rarely afford new canvases, so he often painted over his earlier works\"——原因在 so 之前：买不起新画布。"},
+      {"q":"How many of van Gogh's early paintings may hide another picture?","opts":["Almost all of them.","About one third.","About half.","Only Patch of Grass."],"ans":1,"skill":"数字题：估算词也要对应","rat":"\"about one third of his early paintings hide another picture\" → B。注意 estimate/about 这类估算词，选项换成 half/all 就错了。"},
+      {"q":"What does the researcher mean by \"We are watching him decide\"?","opts":["The X-ray shows van Gogh's face.","The hidden layers reveal the artist's changing choices.","Scientists decide which painting is better.","Van Gogh is still alive in films."],"ans":1,"skill":"句意理解题：往上找解释","rat":"上文：\"They record the artist's changing mind: what he abandoned, what he kept\"——隐藏图层让人看到画家的取舍过程。B 是同义转述。"},
+      {"q":"What is the author's attitude towards the X-ray technique?","opts":["Worried about its damage.","Doubtful about its results.","Appreciative of its value.","Bored by its popularity."],"ans":2,"skill":"态度题：形容词是信号","rat":"文中评价均为正面：\"does no harm\"、\"more than curiosities\"、revealing 新发现，且结尾以有趣的问题收束——是欣赏与肯定。A 与 does no harm 相反。"}
+    ]
+  },
+  "cloze": {
+    "title": "Learning to See",
+    "text": "I signed up for the art elective expecting an easy grade. Our teacher, Ms Bai, gave us a strange first {1}: draw the old pine tree outside the window — without looking at the paper even {2}.\n\nMy line went everywhere. The class {3} at our monster trees, but Ms Bai pinned them all on the wall. \"Today you drew badly but looked {4},\" she said. \"Most people spend their lives doing the opposite.\"\n\nWeek by week, she trained not our hands but our {5}. We drew the same cup ten times under different light; we {6} colours in a leaf that I had always called simply \"green\" — grey-green, gold-green, almost-purple green. Once she made us stare at Van Gogh's Starry Night for a full twenty minutes in {7}. Around the twelfth minute, the sky in the painting seemed to start {8}, and a girl behind me quietly began to cry.\n\nMy sketchbook improved slowly, but something else changed {9}. Waiting for the bus, I studied how evening light climbed a wall. My essays grew richer with small, true {10} — my Chinese teacher even asked what had happened to me. Beauty, I discovered, had always been there; I had simply walked past it, eyes open but not {11}.\n\nAt the term exhibition, my drawing of Grandpa's hands won a small prize. \"Technique?\" Ms Bai said to the visitors. \"Average. But look — she has learned the first {12} of art: attention.\" I {13} at the word. It sounded modest, yet no other course had given me anything so {14}.\n\nArt, I finally understand, is not mainly about making beautiful things. It is about becoming someone who notices — and a life that is noticed becomes twice as {15}.",
+    "qs": [
+      {"opts":["prize","assignment","rule","warning"],"ans":1,"rat":"第一份奇怪的\"作业\"：不看纸画松树。"},
+      {"opts":["twice","once","first","now"],"ans":1,"rat":"连\"一眼\"都不许看纸（not even once）。"},
+      {"opts":["pointed","stared","roared","cried"],"ans":2,"rat":"面对怪物树，全班\"哄堂大笑\"。"},
+      {"opts":["quickly","sadly","twice","honestly"],"ans":3,"rat":"\"画得糟但看得\"诚实\"\"——多数人一生相反。"},
+      {"opts":["hands","minds","hearts","eyes"],"ans":3,"rat":"她训练的不是手而是\"眼睛\"，全文主旨。"},
+      {"opts":["painted","mixed","ignored","counted"],"ans":3,"rat":"在一片叶子里\"数\"出多种绿色。"},
+      {"opts":["pairs","silence","turn","class"],"ans":1,"rat":"在\"寂静\"中盯着《星月夜》二十分钟。"},
+      {"opts":["falling","fading","moving","burning"],"ans":2,"rat":"第十二分钟，画中的天空仿佛开始\"流动\"。"},
+      {"opts":["outside","faster","worse","first"],"ans":0,"rat":"画技慢慢进步，而课堂\"之外\"的变化更大。"},
+      {"opts":["words","jokes","quotes","details"],"ans":3,"rat":"作文因真实的小\"细节\"而丰富。"},
+      {"opts":["open","closed","dry","seeing"],"ans":3,"rat":"睁着眼却未曾\"看见\"，eyes open but not seeing。"},
+      {"opts":["prize","step","rule","lesson"],"ans":3,"rat":"她学会了艺术的第一\"课\"：专注（attention）。"},
+      {"opts":["laughed","jumped","pointed","blushed"],"ans":3,"rat":"被当众夸奖，不好意思地\"脸红\"。"},
+      {"opts":["easy","lasting","cheap","strange"],"ans":1,"rat":"没有哪门课给过我如此\"持久\"的东西。"},
+      {"opts":["rich","long","fast","loud"],"ans":0,"rat":"被认真注视的生活加倍\"丰盈\"，点题。"}
+    ]
+  },
+  "seven": {
+    "title": "How to Look at a Painting",
+    "text": "Most museum visitors spend fifteen seconds before a painting that took fifteen months to make. {1}\n\nBegin with pure looking. {2} Name what you literally see — colours, light, faces — before deciding what it means.\n\nThen find the painter's choices. Every painting is a series of decisions. {3} Each choice quietly answers the question: what did the artist want you to feel?\n\nNext, step close, then far. {4} Brushstrokes tell one story at ten centimetres and another at three metres.\n\nLast, let one question follow you home. {5} A painting you keep thinking about has already become part of you.",
+    "options": ["Why is the girl looking away? What is outside the window?","Resist the urge to read the label first.","Fair enough — but those who stay a little longer walk away with far more.","Why this angle and not another? Why morning light? Why leave that corner dark?","Distance changes the painting more than any explanation.","Paintings older than one century are always better.","Understanding art requires memorizing all art history first."],
+    "ans": [2,1,3,4,0],
+    "rats": ["让步钩：十五秒 vs 十五个月的对比后，先让步 Fair enough 再转折——多待一会儿收获更多。","话题词钩：本段讲\"纯看\"，先忍住不读标签是配套动作；下文\"先命名所见再判断含义\"承接。","话题词钩：上句说绘画是一连串决定，该句用三连问展开\"选择\"——角度/晨光/暗角。","话题词钩：本段讲近看远看，\"距离比任何讲解更能改变画\"点题；下文笔触两种故事呼应。","话题词钩：本段讲带一个问题回家，\"她为何望向别处/窗外是什么\"是问题示例。"]
+  }
 }

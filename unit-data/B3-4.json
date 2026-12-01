@@ -49,5 +49,60 @@
     {"q":"The exciting football match ___ for nearly two hours last night.","opts":["launched","lasted","attached","orbited"],"ans":1,"source":"AI生成","rat":"last 取“持续”的生义（熟义是“最后的”），lasted for two hours（持续两小时）。launch 发射；attach 附上；orbit 绕轨，均不符。"},
     {"q":"The famous ___ spent his whole life studying distant stars and planets.","opts":["astronomy","astronomical","astronomer","astronaut"],"ans":2,"source":"AI生成","rat":"astronomer（天文学家，人）派生自 astronomy，符合“研究遥远星球”。astronomy 天文学（学科）；astronomical 形容词；astronaut 宇航员（语义偏，研究星星的是天文学家），均不如 astronomer 贴切。"},
     {"q":"With the development of technology, more space ___ will be uncovered.","opts":["resources","signals","orbits","mysteries"],"ans":3,"source":"AI生成","rat":"space mysteries（太空之谜）符合“更多谜团将被揭开”。resources 资源；signals 信号；orbits 轨道，均不符“被揭开的谜”。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "Reaching for the Stars",
+    "text": "China's space industry has attached great importance {1} exploration since the 1950s. The first satellite, Dongfanghong-1, {2} (launch) in 1970, marked a new age. Scientists {3} have worked so hard must have made countless sacrifices — we can imagine how difficult it {4} (be) in those years. Today, our astronauts {5} (train) for new missions right now, and a new space station is to {6} (complete) in the near future. The universe holds many {7} (mystery), such as black holes, {8} gravity is so strong that even light cannot escape. Some resources on the moon may {9} (use) to benefit mankind one day. Our signal to the stars is clear: we come in peace, with curiosity and {10} (determine).",
+    "blanks": [
+      {"hint":"","ans":["to"],"tag":"attach importance to（to是介词）"},
+      {"hint":"launch","ans":["launched"],"tag":"过去分词作后置定语（被发射）"},
+      {"hint":"","ans":["who","that"],"tag":"定语从句指人作主语"},
+      {"hint":"be","ans":["was"],"tag":"感叹句谓语（过去）"},
+      {"hint":"train","ans":["are training","are being trained"],"tag":"right now → 现在进行时"},
+      {"hint":"complete","ans":["be completed"],"tag":"be to be done（计划被完成）"},
+      {"hint":"mystery","ans":["mysteries"],"tag":"many 后可数名词复数"},
+      {"hint":"","ans":["whose"],"tag":"定语从句表所属（黑洞的引力）"},
+      {"hint":"use","ans":["be used"],"tag":"情态动词被动：may be used"},
+      {"hint":"determine","ans":["determination"],"tag":"介词 with 后填名词"}
+    ]
+  },
+  "reading": {
+    "title": "Rice That Touched the Stars",
+    "genre": "科普 · 太空探索",
+    "text": "In 2022, Chinese astronauts aboard the Tiangong space station completed something no one had done before: they grew rice from seed to seed entirely in space.\n\nThe experiment lasted 120 days. In microgravity — the near-weightless condition of orbit — water does not flow downwards and roots do not know which way to grow. Yet the rice managed to flower and produce new seeds. Scientists then brought the space seeds back to Earth and planted them, and the seeds grew normally.\n\nWhy does this matter? Future astronauts travelling to Mars will be away from Earth for years. Carrying all their food would take up too much room, so they will need to grow crops on the way. \"Every long journey in history began with solving the food problem,\" one researcher explained. \"Sailing ships carried salted meat; spaceships may carry rice fields.\"",
+    "qs": [
+      {"q":"What did the astronauts achieve in 2022?","opts":["They grew rice from seed to seed in space.","They planted rice on Mars.","They stayed in space for years.","They invented a new kind of seed."],"ans":0,"skill":"细节题：首段抓成就","rat":"首段 \"grew rice from seed to seed entirely in space\" → A。B 偷换地点（是空间站不是火星）；C 篡改时长（120天）。"},
+      {"q":"The underlined word \"microgravity\" means a condition where ______.","opts":["water flows faster","things hardly have weight","plants grow better","the air is thinner"],"ans":1,"skill":"猜词题：破折号后是定义","rat":"\"in microgravity — the near-weightless condition of orbit\"，破折号后直接定义：近乎失重。A 与\"水不往下流\"矛盾。"},
+      {"q":"How did scientists check the space seeds?","opts":["By eating them.","By comparing them with Mars soil.","By planting them back on Earth.","By keeping them in the station."],"ans":2,"skill":"细节题：实验步骤定位","rat":"\"brought the space seeds back to Earth and planted them, and the seeds grew normally\" → C。科普文的实验步骤（做了什么→结果如何）是细节题高发区。"},
+      {"q":"Why is growing rice in space important for Mars travel?","opts":["Rice grows faster in space.","Mars has large rice fields.","Salted meat is unhealthy.","Astronauts cannot carry enough food for years."],"ans":3,"skill":"推断题：Why does this matter 段","rat":"\"Carrying all their food would take up too much room, so they will need to grow crops on the way\" → D。C 是类比里的细节，不是原因。"}
+    ]
+  },
+  "cloze": {
+    "title": "A Telescope and a Promise",
+    "text": "For my fourteenth birthday, Uncle Ming gave me a second-hand telescope. \"The universe is the cheapest {1} in the world,\" he said. \"Admission: one clear night.\"\n\nThat evening we drove out of the city, away from its {2}. When Uncle Ming finally adjusted the lens and stepped aside, I looked in — and forgot to {3}. Saturn hung there, tiny but complete, wearing its rings like a gentleman's {4}.\n\n\"Light from some stars,\" Uncle Ming said quietly, \"travels for thousands of years to reach your eye. When you look up, you are actually looking {5}.\" The thought made my homework troubles feel suddenly {6}.\n\nFrom then on, stargazing became our monthly {7}. I learned to find planets, to tell satellites from {8} stars, and to check weather forecasts like a farmer. Mum joked that I finally had a reason to {9} early.\n\nLast month, Uncle Ming was sent abroad to work for two years. At the airport, he handed me a small box: his star maps, with notes in the margins. \"Keep the {10} running,\" he said. \"When we both look at the Moon, we are not really {11}.\"\n\nNow, every full moon, I set up the telescope on the balcony and send him one {12}: tonight's sky. He replies from the other side of the world with his own. The distance between us is eight thousand kilometres, but through two lenses and one sky, it {13} to nothing.\n\nSome gifts wear out. Others, like a telescope and a {14}, only grow more precious — because what Uncle Ming really gave me was not a tool, but a lifelong habit of looking {15}.",
+    "qs": [
+      {"opts":["school","game","trip","theatre"],"ans":3,"rat":"宇宙是最便宜的\"剧场\"：门票只需一个晴夜。"},
+      {"opts":["crowds","lights","prices","walls"],"ans":1,"rat":"观星要驶离城市的\"灯光\"。"},
+      {"opts":["breathe","smile","stand","ask"],"ans":0,"rat":"看见土星美到\"忘了呼吸\"。"},
+      {"opts":["watch","coat","ring","hat"],"ans":3,"rat":"土星戴着环，像绅士的\"帽子\"，比喻。"},
+      {"opts":["around","ahead","back in time","for answers"],"ans":2,"rat":"星光走了几千年：抬头即是\"回望过去\"。"},
+      {"opts":["small","heavy","real","close"],"ans":0,"rat":"宇宙尺度下，作业烦恼显得\"渺小\"。"},
+      {"opts":["test","date","fight","job"],"ans":1,"rat":"观星成了每月的\"约定\"（monthly date）。"},
+      {"opts":["falling","bright","far","fixed"],"ans":0,"rat":"分辨卫星与\"流\"星（falling stars）。"},
+      {"opts":["sleep","eat","rise","study"],"ans":2,"rat":"妈妈打趣：终于有理由\"早起\"（看凌晨的行星）。"},
+      {"opts":["sky-watch","engine","water","clock"],"ans":0,"rat":"把\"观星\"这件事继续下去：keep the sky-watch running。"},
+      {"opts":["together","family","friends","apart"],"ans":3,"rat":"同望一轮月，我们就不算真正\"分离\"。"},
+      {"opts":["letter","photo","gift","wish"],"ans":1,"rat":"每逢满月给他发一张\"照片\"：今晚的天空。"},
+      {"opts":["grows","shrinks","returns","adds"],"ans":1,"rat":"八千公里经由两片镜片\"缩\"为零。"},
+      {"opts":["promise","map","box","plane"],"ans":0,"rat":"望远镜和一个\"约定\"，呼应标题。"},
+      {"opts":["up","down","away","back"],"ans":0,"rat":"舅舅给我的是一生\"仰望\"的习惯，点题。"}
+    ]
+  },
+  "seven": {
+    "title": "A Beginner's Guide to Stargazing",
+    "text": "The night sky is the oldest free show on Earth, yet most of us have never really watched it. {1}\n\nFirst, escape the light. {2} Even a city park is twice as good as a bright street.\n\nSecond, give your eyes time. {3} Look at your phone once, and the clock restarts.\n\nStart naming what you see. Begin with the Moon, then the brightest \"stars\" that do not twinkle — planets. {4}\n\nFinally, make it a habit, not an event. {5} The sky changes all year; watching it slowly is like reading one great book a season.",
+    "options": ["They need about twenty minutes in darkness to reach full power.","A free star map app can turn confusing dots into old friends.","Getting started needs no telescope — only eyes, patience and a dark corner.","The farther you get from city lights, the deeper the sky becomes.","Fifteen minutes on every clear Friday beats one grand trip a year.","Stars can only be seen properly through expensive equipment.","The Moon is actually brighter than the Sun."],
+    "ans": [2,3,0,1,4],
+    "rats": ["逻辑钩：总起句后点明门槛之低——不需要望远镜，只要眼睛耐心和黑暗角落。","话题词钩：本段讲逃离灯光，\"离灯越远天越深\"点题；下文公园对比亮街呼应。","代词钩：本段讲给眼睛时间，该句说明需要约二十分钟暗适应；下文\"看一眼手机重新计时\"呼应。","话题词钩：本段讲命名所见，星图 App 把困惑的点变老朋友是工具支持。","逻辑钩：本段讲习惯而非事件，\"每个晴朗周五十五分钟胜过一年一次盛大出行\"对照点题。"]
+  }
 }

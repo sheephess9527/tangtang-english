@@ -49,5 +49,60 @@
     {"q":"This area is ___ with rich natural resources and beautiful scenery.","opts":["visible","blessed","broad","remote"],"ans":1,"source":"AI生成","rat":"be blessed with（有幸拥有）是固定搭配，符合“拥有丰富资源和美景”。visible 可见的；broad 宽阔的；remote 偏僻的，均不符。"},
     {"q":"Protecting the environment is our common ___, not just the government's.","opts":["responsible","responsibly","responsibility","response"],"ans":2,"source":"AI生成","rat":"responsibility（名词：责任）符合“我们共同的责任”。responsible 形容词；responsibly 副词；response 回应，均不作此名词。"},
     {"q":"Standing on the hilltop, we enjoyed the ___ view of the whole valley.","opts":["visible","remote","internal","fascinating"],"ans":3,"source":"AI生成","rat":"fascinating view（迷人的景色）符合“山顶俯瞰山谷美景”。visible 可见的；remote 偏僻的；internal 内部的，均不符。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "A Walk in the National Park",
+    "text": "{1} (visit) a national park is like walking into a living museum. Last month, our class went to a wetland park, {2} appeal lies in its untouched beauty. {3} (protect) the environment, visitors are prohibited {4} feeding the wild birds. Our guide said that {5} (conserve) water and energy is everyone's duty, and even a small action makes a difference. Wandering along the paths, we observed birds {6} (build) their nests. The scenery was so fascinating {7} we forgot the time. The park charges no fee, but the number of visitors {8} (limit) to 2,000 per day, which is a wise theme of management. Broad forests, visible stars at night, fresh air — all these remind us {9} nature gives us and why it is worth {10} (preserve).",
+    "blanks": [
+      {"hint":"visit","ans":["visiting"],"tag":"-ing作主语（谓语is单数）"},
+      {"hint":"","ans":["whose"],"tag":"定语从句表所属（公园的魅力）"},
+      {"hint":"protect","ans":["to protect"],"tag":"不定式作目的状语"},
+      {"hint":"","ans":["from"],"tag":"prohibit...from doing"},
+      {"hint":"conserve","ans":["conserving"],"tag":"-ing作主语（谓语is单数）"},
+      {"hint":"build","ans":["building"],"tag":"observe sb doing（正在筑巢）"},
+      {"hint":"","ans":["that"],"tag":"so...that 结果状语从句"},
+      {"hint":"limit","ans":["is limited"],"tag":"一般现在时被动（被限制）"},
+      {"hint":"","ans":["what"],"tag":"宾语从句缺宾语用 what"},
+      {"hint":"preserve","ans":["preserving"],"tag":"be worth doing"}
+    ]
+  },
+  "reading": {
+    "title": "The Wolves That Changed a River",
+    "genre": "说明文 · 国家公园生态",
+    "text": "When wolves were brought back to Yellowstone National Park in 1995, after being absent for seventy years, no one expected them to redesign the landscape itself.\n\nHere is what happened. For decades, huge numbers of deer had eaten young trees down to the ground, leaving riverbanks bare. The returning wolves hunted some deer, but more importantly, they changed the deer's behaviour: the deer began avoiding open valleys where they could be easily caught.\n\nFreed from hungry mouths, trees along the rivers grew back quickly. Birds returned to the new branches. Beavers came back to eat the trees and built dams, which created ponds for fish, ducks and other animals. Even the rivers changed: stronger tree roots held the soil together, so the banks stopped falling apart and the water flowed in cleaner, more stable paths.\n\nScientists call this a \"trophic cascade\" — a chain reaction that starts at the top of the food chain and flows all the way down. Remove one animal, and you may quietly remove a whole world.",
+    "qs": [
+      {"q":"What is Paragraph 2 mainly about?","opts":["How deer learned to hunt.","Why wolves left Yellowstone.","Why valleys are dangerous for wolves.","How wolves changed the deer's behaviour."],"ans":3,"skill":"段落大意题：首句+核心","rat":"该段核心：\"they changed the deer's behaviour: the deer began avoiding open valleys\"。段落大意题选能覆盖全段的，不选某个细节。"},
+      {"q":"How did beavers help other animals?","opts":["By hunting the deer.","By planting new trees.","By building dams that created ponds.","By cleaning the river water."],"ans":2,"skill":"细节题：因果链定位","rat":"\"built dams, which created ponds for fish, ducks and other animals\" → C。生态类文章是一条因果链，标出每一环，题目按环定位。"},
+      {"q":"Why did the riverbanks become more stable?","opts":["Wolves guarded the banks.","Beavers repaired them with mud.","Tree roots held the soil together.","The deer stopped drinking there."],"ans":2,"skill":"细节题：so 前找原因","rat":"\"stronger tree roots held the soil together, so the banks stopped falling apart\"——so 前面就是原因。C 是原文复述。"},
+      {"q":"What does \"trophic cascade\" mean in the text?","opts":["A waterfall inside the park.","A disease spreading among deer.","A chain reaction through the food chain.","A way of counting wolves."],"ans":2,"skill":"猜词题：破折号后是定义","rat":"\"— a chain reaction that starts at the top of the food chain and flows all the way down\"，破折号后直接给定义。A 按字面把 cascade 理解成瀑布，典型陷阱。"}
+    ]
+  },
+  "cloze": {
+    "title": "A Day as a Park Guide",
+    "text": "\"Welcome to Wetland Park. Please don't feed the birds!\" I repeated the line to the mirror five times before leaving home. It was my first day as a {1} guide, a role I had won through a school programme.\n\nMy first group was a family with two boys who seemed far more interested in their {2} than in nature. \"Birds are boring,\" the younger one announced. I felt my confidence {3}.\n\nThen I remembered our training: don't lecture — {4}. I knelt down and whispered, \"Want to see a bird that can walk on water?\" Their eyes {5}. I led them along the boardwalk to where jacanas stepped across floating leaves. The boys gasped. For the next hour, they were the ones dragging {6} forward.\n\nTrouble came at noon. A visitor was about to throw bread to the ducks. My heart pounded — correcting an {7} felt scary. But I walked over with a smile: \"Sir, human food actually hurts their stomachs. If you'd like, the centre sells proper feed, and the ducks will love you even {8}.\" To my relief, he laughed and thanked me. My supervisor, watching from a distance, gave me a thumbs-{9}.\n\nBy late afternoon my legs ached and my voice was almost {10}, yet something unexpected had happened: in explaining the wetland a dozen times, I had come to truly {11} it myself — every reed, every ripple.\n\nOn the bus home, the younger boy's words replayed in my mind. At the gate he had tugged my sleeve: \"When I grow up, I want your {12}.\" I used to think protecting nature meant doing something {13}. Now I know it can start with one sentence, said {14}, to one visitor — because no one protects what they do not {15}.",
+    "qs": [
+      {"opts":["tour","museum","shopping","volunteer"],"ans":3,"rat":"通过学校项目赢得的\"志愿\"讲解员身份。"},
+      {"opts":["books","phones","shoes","snacks"],"ans":1,"rat":"两个男孩只顾盯着\"手机\"，对自然没兴趣。"},
+      {"opts":["grow","sink","return","burst"],"ans":1,"rat":"被一句\"鸟很无聊\"打击，自信\"下沉\"。"},
+      {"opts":["shout","wait","leave","show"],"ans":3,"rat":"培训要点：别说教，要\"展示\"。"},
+      {"opts":["closed","lit up","rolled","watered"],"ans":1,"rat":"\"想看会水上漂的鸟吗\"——眼睛\"亮了\"。"},
+      {"opts":["him","birds","me","bags"],"ans":2,"rat":"角色反转：这回是孩子拖着\"我\"往前走。"},
+      {"opts":["animal","error","order","adult"],"ans":3,"rat":"纠正一位\"成年人\"让我紧张。"},
+      {"opts":["more","less","once","so"],"ans":0,"rat":"委婉劝阻的话术：鸭子会\"更\"爱你。"},
+      {"opts":["down","war","up","nail"],"ans":2,"rat":"thumbs-up 点赞，主管远远竖起大拇指。"},
+      {"opts":["loud","sweet","gone","back"],"ans":2,"rat":"讲了一天，嗓子几乎\"哑了\"。"},
+      {"opts":["forget","love","own","see"],"ans":1,"rat":"讲解十几遍后，自己真正\"爱上\"了湿地。"},
+      {"opts":["job","phone","badge","voice"],"ans":0,"rat":"男孩拽袖子说：长大想做你的\"工作\"。"},
+      {"opts":["easy","new","big","green"],"ans":2,"rat":"曾以为保护自然必须做\"大\"事。"},
+      {"opts":["loudly","kindly","quickly","twice"],"ans":1,"rat":"呼应劝阻场景：一句\"善意地\"说出的话。"},
+      {"opts":["fear","visit","need","love"],"ans":3,"rat":"名言式收尾：无人会保护自己不\"爱\"的东西。"}
+    ]
+  },
+  "seven": {
+    "title": "Park Rules Worth Keeping",
+    "text": "National parks welcome millions of visitors, yet their beauty survives on a fragile agreement. {1}\n\nStay on the marked trail. {2} One shortcut becomes a scar that takes the hillside years to heal.\n\nTake nothing but photos. A flower picked lasts an hour. {3}\n\nFeed no animal, however cute the begging. {4} A fed bear, rangers say sadly, is soon a dead bear.\n\nPack out what you pack in. {5} If every visitor leaves one \"harmless\" wrapper, a million visitors bury the meadow.",
+    "options": ["A flower left blooms for every visitor after you.","Human snacks change wild stomachs — and wild behaviour.","The rules are few, and each exists because someone once broke it.","Your bag should leave the park exactly as heavy as it entered.","Boots wander a metre off the path, and rare plants pay the price.","Parks would be better without any visitors at all.","Loud music helps animals get used to humans."],
+    "ans": [2,4,0,1,3],
+    "rats": ["逻辑钩：脆弱约定之后总起规则——规则很少，每条背后都有人破坏过的教训。","话题词钩：本段讲不离步道，\"偏离一米珍稀植物付出代价\"解释后果；下文 shortcut 成疤呼应。","对照钩：上句\"摘下的花只活一小时\"，该句对仗——留下的花为之后每位访客开放。","话题词钩：本段讲不投喂，人类零食改变野生肠胃与行为是机制；下文\"喂熟的熊很快是死熊\"呼应。","话题词钩：本段讲垃圾带走，\"背包出园应与入园一样重\"是形象化标准。"]
+  }
 }

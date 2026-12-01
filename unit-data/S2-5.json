@@ -49,5 +49,60 @@
     {"q":"It is necessary to keep calm and ___ pressure to the wound.","opts":["appeal","apply","attach","adopt"],"ans":1,"source":"AI生成","rat":"apply pressure to（对……施加压力）符合急救“按压伤口”，apply 取“施加”生义。appeal 呼吁；attach 附上；adopt 采纳，均不符。"},
     {"q":"When giving first aid, every second is ___ to saving a life.","opts":["temporary","slippery","vital","modest"],"ans":2,"source":"AI生成","rat":"be vital to（对……至关重要）符合“每一秒对救命都至关重要”。temporary 暂时的；slippery 滑的；modest 谦虚的，均不符。"},
     {"q":"Cover the wound with a clean cloth ___ no bandage is at hand.","opts":["unless","while","since","if"],"ans":3,"source":"AI生成","rat":"if（如果）符合“如果手边没有绷带，就用干净的布盖住伤口”。unless 除非；while 当……时；since 既然，均不符语境。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "First Aid Saves Lives",
+    "text": "First aid is the temporary help given before a doctor arrives, and {1} (master) basic skills is vital for everyone. If {2} (treat) in time, an injury may get worse quickly. Take bleeding as an example: apply pressure {3} the wound with a clean bandage, and the bleeding will usually stop within minutes. It is essential that the wound {4} (keep) clean to prevent infection. When someone gets burned, cool the burned area with running water — this is far more {5} (help) than ice. If the victim shows severe symptoms, such as {6} (breathe) difficulties, call 120 without delay. A knowledge of first aid techniques makes {7} possible to save a life {8} doctors arrive. Last term, our school organized a training course, {9} we learned these skills. Remember: quick and correct reactions truly make a {10} (different).",
+    "blanks": [
+      {"hint":"master","ans":["mastering"],"tag":"-ing作主语（谓语is单数）"},
+      {"hint":"treat","ans":["not treated"],"tag":"状从省略+否定：若不及时处理"},
+      {"hint":"","ans":["to"],"tag":"apply pressure to 固定搭配"},
+      {"hint":"keep","ans":["be kept","should be kept"],"tag":"essential that+(should)+原形被动"},
+      {"hint":"help","ans":["helpful"],"tag":"more 后接形容词"},
+      {"hint":"breathe","ans":["breathing"],"tag":"-ing作定语（呼吸困难）"},
+      {"hint":"","ans":["it"],"tag":"make it possible to do 形式宾语"},
+      {"hint":"","ans":["before"],"tag":"连词：在医生到达之前"},
+      {"hint":"","ans":["where","in which"],"tag":"定语从句（在课程中）"},
+      {"hint":"different","ans":["difference"],"tag":"make a difference 固定搭配"}
+    ]
+  },
+  "reading": {
+    "title": "When Someone Faints",
+    "genre": "说明文 · 急救",
+    "text": "Fainting looks frightening, but in most cases it is the brain's brief protest against a shortage of blood — and quick, correct help can make all the difference.\n\nIf someone near you faints, act in order. First, catch the person if you can and help them lie flat on their back; a fall often hurts more than the faint itself. Next, raise their legs about 30 centimetres, which helps blood flow back to the brain. Then loosen tight clothing around the neck and make sure fresh air can reach them — ask onlookers to step back. Most people wake within one minute.\n\nAfter the person wakes, do not let them jump to their feet; keep them lying quietly for ten more minutes and offer small sips of water.\n\nSome situations, however, are true emergencies. Call 120 immediately if the person does not wake within one minute, is pregnant, has chest pain, or fainted during exercise. When in doubt, always make the call — a wasted trip to hospital is better than a missed one.",
+    "qs": [
+      {"q":"What should you do FIRST when someone faints?","opts":["Give them water at once.","Raise their arms high.","Call their family.","Help them lie flat on their back."],"ans":3,"skill":"步骤顺序题：找序列词","rat":"\"First, catch the person... help them lie flat on their back\" → D。步骤题按 First/Next/Then/After 定位，喝水是醒来之后的步骤。"},
+      {"q":"Why should the legs be raised?","opts":["To keep the person warm.","To prevent another fall.","To make breathing slower.","To help blood return to the brain."],"ans":3,"skill":"细节题：which 从句给原因","rat":"\"raise their legs... which helps blood flow back to the brain\" → D。which 从句常常补充\"这样做的作用\"，正是出题点。"},
+      {"q":"What should you do after the person wakes up?","opts":["Keep them lying for about ten more minutes.","Help them stand up quickly.","Give them a big meal.","Leave them alone to rest."],"ans":0,"skill":"细节题：After 段定位","rat":"\"do not let them jump to their feet; keep them lying quietly for ten more minutes\" → A。B 与原文的 do not 直接相反。"},
+      {"q":"In which situation should you call 120 at once?","opts":["The person wakes within a minute.","The person fainted during exercise.","The person feels a little thirsty.","The person wants to go home."],"ans":1,"skill":"细节题：紧急清单核对","rat":"紧急情况列表：\"does not wake within one minute, is pregnant, has chest pain, or fainted during exercise\" → B。A 恰好是\"正常\"情形。"}
+    ]
+  },
+  "cloze": {
+    "title": "Ninety Seconds",
+    "text": "It happened during the morning PE class. We were doing warm-up runs when Chen Rui, two rows ahead of me, suddenly {1} without a sound.\n\nFor a second, everyone {2}. Someone laughed, thinking it was a joke; someone screamed. I felt my mind go white — then, strangely, last month's first-aid {3} started playing in my head like a film.\n\n\"Don't crowd around!\" I heard myself shout, kneeling beside him. Check response: I called his name and tapped his {4} — nothing. Check breathing: his chest was still. My hands were trembling, but the training pushed them into {5}: palms centred on his chest, arms straight, press hard, press {6}. \"One-and-two-and...\" Wang Li was already dialling 120 on my instruction, and Liu Yang ran to the medical room for the {7}.\n\nThirty presses, and my arms were burning. \"Switch!\" Our PE teacher arrived and took over, his rhythm steadier than {8}. Time stretched — those minutes felt like {9}. Then Chen Rui coughed, weakly, and the whole playground seemed to breathe {10} with him.\n\nThe ambulance doctor later told our class: \"For a stopped heart, every minute without help cuts the chance of survival by ten percent. Those first ninety {11} were everything.\" Chen Rui, it turned out, had a hidden heart condition; he returned to school a month later, {12} but healthy.\n\nOur school has now made first-aid training a required {13} for every grade. On the notice board hangs a new slogan, written by our headmaster: \"Knowledge in your head may earn you marks; knowledge in your {14} can save a life.\" I used to think heroes were born {15}. Now I know they are trained, one drill at a time.",
+    "qs": [
+      {"opts":["stopped","turned","collapsed","jumped"],"ans":2,"rat":"毫无声息地\"倒下\"，事件起点。"},
+      {"opts":["ran","nodded","froze","left"],"ans":2,"rat":"那一秒所有人都\"僵住了\"。"},
+      {"opts":["exam","game","video","training"],"ans":3,"rat":"上个月的急救\"培训\"像电影一样在脑中回放。"},
+      {"opts":["head","shoulder","hand","back"],"ans":1,"rat":"判断意识：呼唤+拍\"肩\"。"},
+      {"opts":["pockets","action","shape","pieces"],"ans":1,"rat":"训练推着颤抖的手进入\"行动\"。"},
+      {"opts":["fast","slow","soft","once"],"ans":0,"rat":"胸外按压要领：用力压、\"快速\"压。"},
+      {"opts":["towel","AED","water","phone"],"ans":1,"rat":"跑去医务室取\"AED\"（除颤仪），急救标配。"},
+      {"opts":["music","mine","usual","ever"],"ans":1,"rat":"老师接手，节奏比\"我的\"更稳。"},
+      {"opts":["seconds","dreams","hours","games"],"ans":2,"rat":"度秒如年：几分钟漫长如\"几小时\"。"},
+      {"opts":["hard","first","again","deeply"],"ans":2,"rat":"他咳嗽了，操场仿佛跟他一起\"重新\"呼吸。"},
+      {"opts":["friends","presses","words","seconds"],"ans":3,"rat":"呼应标题：最初的九十\"秒\"决定一切。"},
+      {"opts":["taller","thinner","paler","quieter"],"ans":2,"rat":"一个月后返校，\"脸色苍白\"但健康。"},
+      {"opts":["sport","exam","course","club"],"ans":2,"rat":"学校把急救培训设为各年级必修\"课程\"。"},
+      {"opts":["hands","heart","eyes","notes"],"ans":0,"rat":"\"头脑里的知识得分，\"双手\"上的知识救命。\""},
+      {"opts":["lucky","strong","ready","brave"],"ans":3,"rat":"曾以为英雄天生\"勇敢\"，实则由训练造就。"}
+    ]
+  },
+  "seven": {
+    "title": "Building a Home First-Aid Kit",
+    "text": "Accidents rarely make appointments, and the first five minutes usually belong to whoever is nearby — not to a doctor. {1}\n\nStart with the container itself. {2} A biscuit tin under a pile of winter clothes helps nobody.\n\nStock for your family's real life. {3} A home with a baby, an athlete or a grandparent needs three different kits.\n\nCheck expiry dates twice a year. {4} Tie the habit to a fixed signal, like the start of each school term.\n\nFinally, remember that the kit's most important part weighs nothing. {5} A box of bandages in trained hands is a clinic; in untrained hands, it is only a box.",
+    "options": ["Choose something waterproof, clearly marked, and stored where every family member can reach it.","Expired medicine is at best weak and at worst risky.","That is why a well-stocked kit at home matters more than most furniture.","It is the knowledge in the head of whoever opens it.","List the small emergencies of the past two years, and stock against those first.","A first-aid kit should be locked away from children and adults alike.","Buying the largest kit available guarantees safety."],
+    "ans": [2,0,4,1,3],
+    "rats": ["逻辑钩：头五分钟属于身边人，所以家中急救箱比大多数家具都重要——That is why 因果承接。","话题词钩：本段讲容器本身，防水、标识清楚、全家够得着是标准；下文饼干盒反例对照。","话题词钩：本段讲按真实生活配置，\"列出过去两年的小事故优先配齐\"是方法；下文三种家庭呼应。","话题词钩：本段讲查有效期，\"过期药轻则无效重则有险\"给理由；下文\"绑定开学信号\"承接。","代词钩：最重要的部分\"没有重量\"设置悬念，该句揭晓——是打开箱子那个人头脑里的知识。"]
+  }
 }

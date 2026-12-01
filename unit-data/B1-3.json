@@ -49,5 +49,60 @@
     {"q":"Good ___ habits and regular exercise form the basis of a healthy life.","opts":["determination","diet","strength","legend"],"ans":1,"source":"AI生成","rat":"diet habits（饮食习惯）符合“良好饮食习惯是健康基础”。determination 决心；strength 力量；legend 传奇，均不与 habits 搭配此意。"},
     {"q":"He pushed through the pain, with ___ rolling down his face, to finish the race.","opts":["cheer","track","sweat","diet"],"ans":2,"source":"AI生成","rat":"sweat（汗水）符合“汗水顺着脸往下流”。cheer 欢呼；track 跑道；diet 饮食，均不符。"},
     {"q":"He trained day and night out of a strong ___ to become a champion.","opts":["failure","sweat","cheer","determination"],"ans":3,"source":"AI生成","rat":"determination（决心）符合“强烈意志成为冠军”。failure 失败；sweat 汗水；cheer 欢呼，均不与“强烈的……成为冠军”搭配。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "The Road to Fitness",
+    "text": "{1} matters most in sports is not winning but never giving up. My cousin Lin used to be weak, so he decided that something must {2} (do) about it. Every morning he runs on the {3} (track) near his home, and his diet {4} (balance) carefully by his mother every day. He believes athletes should {5} (keep) a positive attitude even after failure. Last month, he competed {6} the school swimming match. Though he didn't win, the crowd cheered {7} (loud) for his determination. Sweat never lies — his {8} (strong) has improved greatly. Now he is {9} (physical) fit and full of energy. His story tells us that great {10} (determine) leads to success.",
+    "blanks": [
+      {"hint":"","ans":["what"],"tag":"What 引导主语从句（缺主语）"},
+      {"hint":"do","ans":["be done"],"tag":"情态动词被动：must be done"},
+      {"hint":"track","ans":["track"],"tag":"原词（考0变化辨析）","noChange":true},
+      {"hint":"balance","ans":["is balanced"],"tag":"一般现在时被动（every day）"},
+      {"hint":"keep","ans":["keep"],"tag":"情态动词后接原形（零变化陷阱）","noChange":true},
+      {"hint":"","ans":["in"],"tag":"compete in 固定搭配"},
+      {"hint":"loud","ans":["loudly"],"tag":"修饰动词用副词"},
+      {"hint":"strong","ans":["strength"],"tag":"物主代词后填名词"},
+      {"hint":"physical","ans":["physically"],"tag":"修饰形容词 fit 用副词"},
+      {"hint":"determine","ans":["determination"],"tag":"形容词 great 后填名词"}
+    ]
+  },
+  "reading": {
+    "title": "The Slowest Runner",
+    "genre": "记叙文 · 体育励志",
+    "text": "At the city marathon last year, most eyes were on the fastest runners. Mine were on the slowest one.\n\nHer name was Granny Zhao, aged 68. She had started running only three years before, after a serious illness almost took her life. \"The doctor said walking would help my recovery,\" she told reporters, wiping the sweat from her face. \"So I walked. Then one day, I ran a little. And I never stopped.\"\n\nDuring the race, her legs shook and her speed dropped, but she refused to get on the rescue bus. Young runners passed her, then turned back to run beside her and cheer her on. When she finally crossed the finish line — five hours and forty minutes after the start — the crowd stood up and clapped as if she had won the championship.\n\nIn a way, she had. The prize she won was not a medal, but the belief that it is never too late to start.",
+    "qs": [
+      {"q":"Why did Granny Zhao start running?","opts":["To win a marathon medal.","To become famous in the city.","To help her body recover.","To make young friends."],"ans":2,"skill":"细节题：找原因看引语","rat":"定位她的原话：\"The doctor said walking would help my recovery\"——先走路助康复，后来才开始跑。C 是同义改写。A、B、D 无原文依据。"},
+      {"q":"What happened during the race?","opts":["She gave up halfway.","Young runners encouraged her.","She took the rescue bus.","She finished first in her group."],"ans":1,"skill":"细节题：动作链定位","rat":"原文 \"turned back to run beside her and cheer her on\"，B 中 encourage = cheer on（同义改写）。A、C 与 \"refused to get on the rescue bus\" 相反。"},
+      {"q":"The underlined phrase \"In a way, she had\" means she had ______.","opts":["broken the marathon record","received a real medal","lost the race completely","won something more valuable"],"ans":3,"skill":"猜词/句意题：看上下文","rat":"往下看下一句：\"The prize she won was not a medal, but the belief...\"——她赢得的是比奖牌更珍贵的东西（信念）。理解代词和省略要看前后句。"},
+      {"q":"What does the story mainly tell us?","opts":["It is never too late to begin.","Marathons are dangerous for old people.","Fast runners deserve more attention.","Doctors give the best training advice."],"ans":0,"skill":"主旨题：末段点题","rat":"记叙文主旨常在末段升华句：\"it is never too late to start\"，A 是其同义改写。B、C、D 均与文章立场相反或无关。"}
+    ]
+  },
+  "cloze": {
+    "title": "The Last One to Finish",
+    "text": "I have never been good at sports. In last year's fitness test, the 800-metre run was my biggest {1}. The moment the teacher blew the whistle, my classmates rushed ahead like arrows, while I fell behind almost {2}.\n\nHalfway through, my legs felt as heavy as stones and my throat was {3}. \"Why not just give up?\" a voice inside me whispered. I was about to stop when I {4} my PE teacher running beside me. \"Don't look at the others,\" he said. \"Just {5} your own pace. One step, then another.\"\n\nI fixed my eyes on the track and kept {6}. Students who had finished began to {7} for me from the side: \"Come on! You're almost there!\" Their voices gave me new {8}. When I finally crossed the line — the last one — the class burst into the loudest {9} of the whole afternoon.\n\nMy time was terrible, but my teacher wrote in my report: \"Sports is not about beating {10}; it is about not quitting.\" From that day on, I ran every {11}. Month by month, my legs grew {12} and my time improved.\n\nThis year, I passed the test {13}. Standing at the finish line, breathing hard but smiling, I finally understood: the real prize is not the score, {14} the person you become while {15} for it.",
+    "qs": [
+      {"opts":["joy","game","worry","chance"],"ans":2,"rat":"不擅长运动的我，800 米自然是最大的\"担忧\"。"},
+      {"opts":["happily","quietly","finally","immediately"],"ans":3,"rat":"哨声一响别人如箭冲出，我\"立刻\"就掉队了。"},
+      {"opts":["sweet","full","burning","closed"],"ans":2,"rat":"跑到中途嗓子\"火辣辣\"，体力透支的典型描写。"},
+      {"opts":["heard","missed","noticed","called"],"ans":2,"rat":"正要停下时\"注意到\"体育老师在身旁陪跑。"},
+      {"opts":["change","keep","forget","count"],"ans":1,"rat":"老师的建议：别看别人，\"保持\"自己的节奏。"},
+      {"opts":["talking","crying","waiting","moving"],"ans":3,"rat":"盯着跑道继续\"移动\"，一步接一步。"},
+      {"opts":["wait","laugh","cheer","search"],"ans":2,"rat":"跑完的同学在边上为我\"加油\"，下文有他们的呐喊。"},
+      {"opts":["problems","ideas","fear","strength"],"ans":3,"rat":"呐喊声给了我新的\"力量\"。"},
+      {"opts":["tears","questions","silence","cheers"],"ans":3,"rat":"最后一名冲线却收获全场最响的\"欢呼\"。"},
+      {"opts":["others","yourself","time","records"],"ans":0,"rat":"与 not quitting 对照：体育不是为了打败\"别人\"。"},
+      {"opts":["exam","lesson","morning","winter"],"ans":2,"rat":"从那天起每天\"早晨\"坚持跑步。"},
+      {"opts":["stronger","heavier","longer","thinner"],"ans":0,"rat":"月复一月，双腿变\"强壮\"，成绩随之提高。"},
+      {"opts":["secretly","nervously","easily","sadly"],"ans":2,"rat":"坚持训练后，今年\"轻松\"通过测试。"},
+      {"opts":["but","and","or","so"],"ans":0,"rat":"not...but... 结构：不是分数，\"而是\"成为的那个人。"},
+      {"opts":["looking","paying","fighting","asking"],"ans":2,"rat":"fight for it 为之拼搏；奖赏是拼搏路上成长的自己。"}
+    ]
+  },
+  "seven": {
+    "title": "Making Exercise a Habit",
+    "text": "Everyone knows exercise is good for us, yet gyms are full in January and empty by March. {1}\n\nThe first secret is to start embarrassingly small. {2} Two minutes sounds useless, but it builds the habit loop that twenty ambitious minutes cannot.\n\nSecond, tie exercise to a fixed signal. {3} The signal does the remembering, so your willpower doesn't have to.\n\nThird, prepare the night before. Leaving your running shoes by the door {4}\n\nLast, track your chain of days on a calendar. {5} Protect the chain, and the chain will protect your health.",
+    "options": ["For example, always stretch right after brushing your teeth.","The problem is not knowledge; it is keeping going.","Promise yourself just two minutes of movement a day.","removes the biggest barrier of all: getting started.","Each cross you draw makes you less willing to break the line.","Expensive equipment is the key to a lasting habit.","Morning exercise burns more fat than evening exercise."],
+    "ans": [1,2,0,3,4],
+    "rats": ["逻辑钩：一月满三月空的现象后需要点出问题——难在坚持，不在懂道理。","话题词钩：本段 secret 是\"从小得难为情开始\"，\"每天只承诺两分钟\"是具体化；下文 Two minutes 直接呼应。","关联词钩：下文 The signal 需要先出现一个信号的例子——\"刷牙后拉伸\"。","语法钩：空前是主语 Leaving your shoes...，需要谓语补全句子——\"移除最大障碍\"。","代词钩：上句说在日历上画链条，\"每画一个叉\"承接；下文 the chain 重复。"]
+  }
 }

@@ -49,5 +49,60 @@
     {"q":"Clean water is ___ to the survival of all living things on earth.","opts":["conventional","essential","scenic","remote"],"ans":1,"source":"AI生成","rat":"essential 取“必不可少的”生义，be essential to（对……至关重要）。conventional 传统的；scenic 风景的；remote 偏僻的，均不符。"},
     {"q":"If there is no rice, potatoes can be a good ___ for daily meals.","opts":["shortage","pioneer","alternative","yield"],"ans":2,"source":"AI生成","rat":"alternative 取“可供选择的替代品”生义，a good alternative（好的替代品）。shortage 短缺；pioneer 先驱；yield 产量，均不符。"},
     {"q":"It is necessary that every farmer ___ trained in using the new seeds.","opts":["is","was","being","be"],"ans":3,"source":"AI生成","rat":"It is necessary that 从句用虚拟语气 (should) be done，故 be trained。is、was、being 均不符虚拟语气被动结构。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "The Father of Hybrid Rice",
+    "text": "Yuan Longping devoted his life to a dream: {1} (attain) high rice yields to feed the world. In the 1960s, food shortage was a serious problem, and it was essential that a solution {2} (find) quickly. It was in the rice fields {3} Yuan spent most of his time. Facing doubts, he held a conventional-breaking belief {4} hybrid rice could greatly increase production. After years of hard work, he and his team obtained {5} (astonish) results — yields rose by more than 20 percent. His innovation {6} (regard) as a great breakthrough worldwide since then. Even in his eighties, he insisted on {7} (examine) the fields in person every day. It is no exaggeration to say that his expansion of agricultural science tackled world hunger {8} (effective). He once said, \"I am merely a farmer {9} knows some science.\" Such modesty, together with his achievements, {10} (make) him a true pioneer.",
+    "blanks": [
+      {"hint":"attain","ans":["attaining","to attain"],"tag":"同位语解释 dream"},
+      {"hint":"find","ans":["be found","should be found"],"tag":"essential that + (should)+原形被动"},
+      {"hint":"","ans":["that"],"tag":"强调句：It was...that（强调地点状语）"},
+      {"hint":"","ans":["that"],"tag":"同位语从句解释 belief"},
+      {"hint":"astonish","ans":["astonishing"],"tag":"-ing 表引发感受的性质（惊人的结果）"},
+      {"hint":"regard","ans":["has been regarded"],"tag":"since then → 完成时被动"},
+      {"hint":"examine","ans":["examining"],"tag":"insist on + doing（to/on是介词类考法）"},
+      {"hint":"effective","ans":["effectively"],"tag":"修饰动词用副词"},
+      {"hint":"","ans":["who","that"],"tag":"定语从句指人作主语"},
+      {"hint":"make","ans":["makes","made"],"tag":"together with 不影响主语单数"}
+    ]
+  },
+  "reading": {
+    "title": "Farms That Grow Upwards",
+    "genre": "说明文 · 农业科技",
+    "text": "By 2050, the world will need to feed nearly ten billion people, yet farmland is shrinking. One bold answer does not spread outwards — it climbs upwards.\n\nIn a vertical farm, vegetables grow indoors on shelves stacked ten or more layers high. LED lights replace the sun, and computer systems deliver exactly the right amount of water and nutrition to each plant's roots — no soil needed at all. Because the environment is fully controlled, crops grow all year round, untouched by storms, insects or drought.\n\nThe numbers are striking. A vertical farm can produce up to 350 times more food per square metre than a traditional field, while using about 95 percent less water. Salad grown in a city warehouse may reach a nearby supermarket within hours instead of days.\n\nThere is, however, one heavy cost: electricity. Running thousands of lights around the clock is expensive, and critics argue the technology only makes sense where land is scarce and power is clean. Even so, from Singapore to Dubai, the shelves keep rising.",
+    "qs": [
+      {"q":"How do plants get light in a vertical farm?","opts":["Through glass roofs.","From burning fuel.","From LED lights.","Through underground mirrors."],"ans":2,"skill":"细节题：替代关系定位","rat":"\"LED lights replace the sun\" → C。replace 表明\"用什么代替什么\"，是细节题的常考关系词。"},
+      {"q":"Why can crops in vertical farms grow all year round?","opts":["The plants are genetically changed.","Workers guard them day and night.","The environment is fully controlled.","The shelves turn towards the sun."],"ans":2,"skill":"细节题：Because 句","rat":"\"Because the environment is fully controlled, crops grow all year round\" → C。原因直接写在 Because 引导的句子里。"},
+      {"q":"What is the main problem with vertical farms?","opts":["They waste too much water.","They produce less food than fields.","They are far from supermarkets.","They use a lot of electricity."],"ans":3,"skill":"细节题：however 后找问题","rat":"\"There is, however, one heavy cost: electricity\" → D。A、B 与\"省水95%、产量350倍\"相反；C 与\"数小时内到超市\"相反。"},
+      {"q":"Which is the best title for the text?","opts":["LED Lights: A Brief History","Why Farmland Is Shrinking","Vertical Farms: Growing Food Skywards","How to Save Electricity"],"ans":2,"skill":"标题题：不宽不窄","rat":"全文围绕\"垂直农场\"的原理、优势与代价展开，C 恰好覆盖。A、D 只是局部细节（太窄），B 只是引入背景。"}
+    ]
+  },
+  "cloze": {
+    "title": "The Rice in My Bowl",
+    "text": "\"Finish your rice — every grain costs a drop of sweat.\" Grandpa's old saying used to go in one ear and out the other, until our class spent a week at a(n) {1} education base last autumn.\n\nDay one destroyed my romantic picture of farm life. We were to plant rice seedlings in a paddy field. The moment my bare feet sank into the cold {2}, I screamed. Two hours later, my back felt {3}, my legs were shaking, and my crooked row of seedlings looked drunk beside the farmer's ruler-straight {4}.\n\nUncle Zhang, our instructor, worked twice as fast while chatting {5}. \"Tired?\" he laughed. \"Machines do much of the work now, but someone still has to know the land. Science feeds the country, and the {6} feeds science.\" I didn't fully understand him — until the visit to the research station.\n\nThere, young agronomists showed us rice bred to survive salty soil and {7} weather. One researcher, hardly ten years older than us, had spent three years crossing thousands of plants to gain a two percent rise in {8}. \"Two percent sounds small,\" she said, \"but multiply it by a billion bowls, and you feed a {9}.\"\n\nOn the last evening, we cooked rice we had harvested ourselves. I have never tasted anything so {10}. Nobody left a single grain; Grandpa's saying suddenly had {11}.\n\nBack home, I noticed changes in myself. I stopped {12} food. I began reading news about seeds and soil. Labour, I had discovered, is not the opposite of {13}; it is where knowledge grows its roots. My hands blistered for only a week, yet they taught my head what no {14} ever could: respect is easiest to learn {15} the mud.",
+    "qs": [
+      {"opts":["physical","labour","art","science"],"ans":1,"rat":"去的是\"劳动\"教育基地，全文主线。"},
+      {"opts":["mud","water","grass","sand"],"ans":0,"rat":"赤脚陷进冰凉的\"泥\"里，尖叫。"},
+      {"opts":["warm","light","strong","broken"],"ans":3,"rat":"两小时后腰像\"断了\"，累的夸张表达。"},
+      {"opts":["lines","ones","fields","hands"],"ans":0,"rat":"我的歪歪扭扭对比农民尺子般直的\"行列\"。"},
+      {"opts":["angrily","nervously","secretly","easily"],"ans":3,"rat":"张叔速度快一倍还能\"轻松地\"聊天。"},
+      {"opts":["land","machine","city","sky"],"ans":0,"rat":"科学喂养国家，\"土地\"喂养科学。"},
+      {"opts":["sunny","mild","extreme","windy"],"ans":2,"rat":"耐盐碱、抗\"极端\"天气的水稻。"},
+      {"opts":["price","yield","colour","taste"],"ans":1,"rat":"三年杂交换来百分之二的\"产量\"提升。"},
+      {"opts":["family","nation","village","child"],"ans":1,"rat":"乘以十亿碗，就能喂饱一个\"国家\"。"},
+      {"opts":["strange","soft","sweet","plain"],"ans":2,"rat":"自己种的米饭从未如此\"香甜\"。"},
+      {"opts":["rhyme","humour","doubt","weight"],"ans":3,"rat":"爷爷的老话突然有了\"分量\"。"},
+      {"opts":["sharing","cooking","wasting","buying"],"ans":2,"rat":"回家后的改变：不再\"浪费\"食物。"},
+      {"opts":["rest","fun","study","pain"],"ans":2,"rat":"劳动不是\"学习\"的对立面，而是知识扎根处。"},
+      {"opts":["textbook","farmer","exam","holiday"],"ans":0,"rat":"双手教会头脑的，任何\"课本\"都给不了。"},
+      {"opts":["above","in","without","beyond"],"ans":1,"rat":"尊重最容易\"在\"泥土里学会，点题。"}
+    ]
+  },
+  "seven": {
+    "title": "A Farm on Your Balcony",
+    "text": "You do not need a field to grow food; a sunny balcony is farm enough. {1}\n\nStart with the easiest crops. {2} Success in the first month keeps a new farmer farming.\n\nUse deep pots and good soil. {3} Cheap dirt saves ten yuan and costs a harvest.\n\nWater by touch, not by timetable. {4} Roots need to drink and to breathe in turn.\n\nHarvest early and often. {5} The more you cut them, oddly, the more they give — a rule gardeners call the generous circle.",
+    "options": ["Push a finger two centimetres in: water only when it comes out dry.","Leafy greens forgive beginners; tomatoes and peppers test the patient.","Roots are like students — give them room and nutrition, and they surprise you.","Growing your own food changes how you see every meal.","Most balcony vegetables taste best young and tender.","Vegetables grown at home are always free of any insects.","Watering every morning at seven is the golden rule for all plants."],
+    "ans": [3,1,2,0,4],
+    "rats": ["逻辑钩：总起句后需要\"为什么值得做\"——自种食物改变你看每餐的方式。","话题词钩：本段讲从最容易的作物开始，\"叶菜原谅新手\"是清单；下文首月成功呼应。","比喻钩：本段讲深盆好土，\"根像学生，给空间和营养就有惊喜\"点题；下文便宜土的代价对照。","话题词钩：本段讲凭手感浇水，手指探两厘米干了才浇是操作方法；与\"按时间表\"对照。","话题词钩：本段讲早收勤收，\"嫩时最好吃\"给理由；下文越剪越长呼应。"]
+  }
 }

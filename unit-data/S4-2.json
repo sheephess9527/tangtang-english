@@ -49,5 +49,60 @@
     {"q":"His great discovery soon won him fame and ___ all over the world.","opts":["patent","honour","initial","virtual"],"ans":1,"source":"AI生成","rat":"win fame and honour（赢得名声和荣誉）符合语境，fame 取“名望”生义。patent 专利；initial 最初的；virtual 虚拟的，均不符。"},
     {"q":"This scientific ___ has been widely tested and proved correct.","opts":["patent","genius","theory","commitment"],"ans":2,"source":"AI生成","rat":"a scientific theory（科学理论）符合“被广泛验证并证明正确”。patent 专利；genius 天才；commitment 奉献，均不符。"},
     {"q":"A terrible earthquake ___ in that area many years ago.","opts":["was happened","is happened","has been happened","happened"],"ans":3,"source":"AI生成","rat":"happen 是不及物动词，没有被动语态，用一般过去时 happened。was happened、is happened、has been happened 均违反“happen 无被动”规则。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "Zhong Nanshan: A Hero of Our Time",
+    "text": "It is widely acknowledged {1} Dr Zhong Nanshan is one of the most iconic figures in Chinese medicine. Born into a doctor's family, he has been committed to {2} (save) lives for over 60 years. In 2003, when an unknown disease broke out, he made an extraordinary decision: \"Send the most severe patients {3} me.\" His profound knowledge, combined with persistent research, {4} (enable) the country to control the disease at last. In 2020, at the age of 84, he {5} (rush) to Wuhan without hesitation, which moved the whole nation. Countless lives {6} (save) since then thanks to his team's efforts. A true genius never stops learning — even today, he keeps {7} (acknowledge) young doctors' new ideas. His breakthrough in respiratory medicine won him a patent and countless honours, but {8} he values most is patients' trust. Such is his influence {9} thousands of young people have chosen medicine as their career. He proves that a hero is simply an ordinary person with an {10} (influence) sense of duty.",
+    "blanks": [
+      {"hint":"","ans":["that"],"tag":"It is acknowledged that 固定句型"},
+      {"hint":"save","ans":["saving"],"tag":"be committed to + doing"},
+      {"hint":"","ans":["to"],"tag":"send...to（送到我这里）"},
+      {"hint":"enable","ans":["enabled"],"tag":"主语是knowledge（单数），过去时"},
+      {"hint":"rush","ans":["rushed"],"tag":"过去时（2020年）"},
+      {"hint":"save","ans":["have been saved"],"tag":"since then → 完成时被动"},
+      {"hint":"acknowledge","ans":["acknowledging"],"tag":"keep + doing"},
+      {"hint":"","ans":["what"],"tag":"what 主语从句（values 缺宾语）"},
+      {"hint":"","ans":["that"],"tag":"Such is...that 结果从句"},
+      {"hint":"influence","ans":["influential"],"tag":"冠词+___+名词 → 形容词"}
+    ]
+  },
+  "reading": {
+    "title": "The Lady With the Lamp",
+    "genre": "人物传记 · 标志性人物",
+    "text": "When Florence Nightingale told her wealthy English family in the 1840s that she wanted to be a nurse, they were horrified. Nursing then was considered low, dirty work — no job for an educated lady.\n\nShe went anyway. In 1854, during the Crimean War, Nightingale arrived at a military hospital with thirty-eight nurses and found soldiers dying less from wounds than from the hospital itself: dirty water, crowded rooms, rats everywhere. She organized cleaning, fresh food and clean bandages. Within months, the death rate fell from about 42 percent to 2 percent.\n\nAt night, she walked the long dark wards carrying a small lamp, checking on every soldier. The men began calling her \"the Lady with the Lamp\".\n\nYet her greatest weapon was mathematics. Back home, she turned her records into striking charts that even busy politicians could understand at a glance, proving that cleanliness saved lives. Her reports reshaped hospital design across the world.\n\nModern nursing schools, hospital hygiene rules, and the very idea that data can save lives — all trace back to a woman her family once ordered to stay home.",
+    "qs": [
+      {"q":"How did Nightingale's family react to her career choice?","opts":["They proudly supported her.","They were shocked and against it.","They asked her to study maths first.","They sent her to the war."],"ans":1,"skill":"细节题：首段态度词","rat":"\"they were horrified\"，且末段说家人 \"ordered to stay home\" → B。horrified/ordered 都是态度信号词。"},
+      {"q":"What mainly killed the soldiers before her arrival?","opts":["Enemy attacks inside wards.","Shortage of nurses' lamps.","The terrible conditions of the hospital.","The long journey home."],"ans":2,"skill":"细节题：less from...than from","rat":"\"dying less from wounds than from the hospital itself\"——比起伤口，医院本身（脏水、拥挤、老鼠）才是主要死因。这个比较结构是长难句考点。"},
+      {"q":"Why were her charts so powerful?","opts":["They were painted in bright colours.","They showed pictures of the lamp.","They let busy politicians understand the facts at a glance.","They were written in many languages."],"ans":2,"skill":"细节题：that 从句给原因","rat":"\"charts that even busy politicians could understand at a glance, proving that cleanliness saved lives\" → C。她用数据说服决策者，这正是\"数学是最大武器\"的含义。"},
+      {"q":"Which words best describe Nightingale?","opts":["Determined and scientific.","Obedient and quiet.","Wealthy and relaxed.","Famous but careless."],"ans":0,"skill":"品质推断题：事例反推","rat":"不顾家人反对坚持从医=determined；用数据和图表证明结论=scientific。B 与\"她还是去了\"矛盾。品质词逐一找事例支撑。"}
+    ]
+  },
+  "cloze": {
+    "title": "A Letter to My Hero",
+    "text": "Our English teacher's assignment sounded simple: write a letter to a person you {1}, alive or dead, and explain how they changed you. Most of my classmates chose singers or football stars. I chose a woman I had never seen smile in photos: Marie Curie.\n\nMy choice began with a {2} last year, when I nearly quit the science club. My experiment had failed for the fifth time, and I told my teacher I was simply not {3} for science. Instead of comforting me, he handed me a biography. \"Meet someone,\" he said, \"whose lab had a leaking roof.\"\n\nThat night I read how Curie processed tons of rock in a broken shed to obtain one-tenth of a gram of radium; how she {4} the Nobel Prize twice in two different sciences, a record still unmatched; how, during the war, she drove X-ray vans to the front line herself, helping doctors {5} bullets in wounded soldiers.\n\nBut what struck me most was none of these. It was a choice she made: she and her husband {6} to patent radium. \"It belongs to the world,\" she said, giving up a fortune so that treatment could stay {7}. Genius may inspire respect; that decision earned something rarer — {8}.\n\nIn my letter, I confessed my five failures to her. Writing them down, I suddenly saw how {9} they looked beside her four years in the shed. I returned to the club the next week. This spring, our small invention — a water-saving tap — won a city {10}.\n\n\"You changed my definition of talent,\" my letter ended. \"I used to think it was something you {11}. Now I believe it is something you refuse to {12}.\" My teacher read the letter aloud in class. When he finished, my classmate who loved football stars raised his hand: \"Sir, can I {13} my letter?\"\n\nHeroes, our teacher said afterwards, are not people who make us feel {14} — they are people who make us feel capable. A real hero is a door, not a {15}.",
+    "qs": [
+      {"opts":["admire","know","fear","meet"],"ans":0,"rat":"给你\"敬佩\"的人写信，作业要求。"},
+      {"opts":["prize","failure","book","dream"],"ans":1,"rat":"选择居里夫人始于去年一次\"失败\"——实验第五次搞砸。"},
+      {"opts":["old","ready","paid","born"],"ans":3,"rat":"not born for science：觉得自己天生不是学科学的料。"},
+      {"opts":["won","refused","missed","shared"],"ans":0,"rat":"两获诺奖且跨两个学科——\"赢得\"，至今无人打破。"},
+      {"opts":["fire","count","stop","locate"],"ans":3,"rat":"X 光车帮医生\"定位\"伤员体内的子弹。"},
+      {"opts":["agreed","refused","decided","failed"],"ans":1,"rat":"最震撼的选择：\"拒绝\"为镭申请专利。"},
+      {"opts":["secret","affordable","modern","foreign"],"ans":1,"rat":"放弃财富让治疗保持\"可负担\"。"},
+      {"opts":["money","love","fame","prizes"],"ans":1,"rat":"天才赢得敬意，那个决定赢得更稀有的——\"爱戴\"。"},
+      {"opts":["heavy","real","small","many"],"ans":2,"rat":"写下来才发现，五次失败在她棚屋四年面前多么\"渺小\"。"},
+      {"opts":["ticket","award","record","medal"],"ans":1,"rat":"节水龙头小发明赢得市级\"奖项\"。"},
+      {"opts":["buy","have","find","lose"],"ans":1,"rat":"曾以为天赋是你\"拥有\"的东西。"},
+      {"opts":["show","use","doubt","waste"],"ans":3,"rat":"现在相信天赋是你拒绝\"浪费\"的东西。"},
+      {"opts":["read","burn","send","rewrite"],"ans":3,"rat":"足球迷同学举手：我能\"重写\"我的信吗——感染力的证明。"},
+      {"opts":["happy","safe","young","small"],"ans":3,"rat":"英雄不是让我们自觉\"渺小\"的人，与 capable 对比。"},
+      {"opts":["wall","star","mirror","prize"],"ans":0,"rat":"真英雄是一扇门，不是一堵\"墙\"，点题金句。"}
+    ]
+  },
+  "seven": {
+    "title": "Learning From Heroes the Right Way",
+    "text": "Every generation hangs posters of its heroes, yet admiration by itself changes nothing. {1}\n\nStudy the early chapters, not the trophy photos. {2} The beginnings, full of rejection and doubt, are where the usable lessons live.\n\nCopy the method, not the life. {3} What transfers is her discipline, not her schedule.\n\nLet heroes argue with each other. Keep two or three whose strengths differ. {4}\n\nAnd leave room to outgrow them. A good hero is a ladder, not a ceiling. {5}",
+    "options": ["You cannot become Marie Curie by sleeping in a laboratory.","The point of climbing is to reach a place where you can see further than the poster on your wall.","The gap between a fan and a student of greatness is what you do after the admiration.","Fame shows the ending and hides the road.","One teaches you daring, another patience; between them you triangulate your own path.","True heroes never experienced failure or fear.","Choosing one perfect hero and copying everything is wisest."],
+    "ans": [2,3,0,4,1],
+    "rats": ["逻辑钩：仅有崇拜改变不了什么，该句点出分野——粉丝与\"伟大的学生\"差在崇拜之后做什么。","话题词钩：本段讲读\"前几章\"而非领奖照，\"名声展示结局而隐藏道路\"解释原因。","话题词钩：本段讲学方法不学生活，\"睡在实验室成不了居里夫人\"是幽默例证；下文纪律 vs 作息表呼应。","话题词钩：本段讲让英雄互相争论，\"一个教你敢、一个教你耐心，三角定位自己的路\"展开多英雄策略。","比喻钩：梯子不是天花板之后，该句收束——攀爬的意义是看得比墙上海报更远。"]
+  }
 }

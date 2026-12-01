@@ -50,6 +50,7 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 | `og-image.jpg` | 社交分享卡片用图（1200 × 630），不参与首屏加载或 SW 预缓存。 |
 | `robots.txt` / `sitemap.xml` | 搜索爬虫规则与站点地图，由 Cloudflare 直接服务。 |
 | `src/app.jsx` | 应用数据、组件与学习逻辑的编辑入口。 |
+| `src/mock-exam.jsx` | 限时模考：按需组卷、倒计时、判卷和解析。 |
 | `src/unit-data.js` / `unit-data/` | 单元加载器、单元索引和 35 份由 Cloudflare 直接提供的同源静态 JSON。 |
 | `src/main.js` / `src/globals.js` | 打包入口与 React 全局初始化。 |
 | `src/tailwind.css` / `tailwind.config.js` | 样式生成入口、扫描范围和 safelist。 |
@@ -84,10 +85,10 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 | `unit-data/<单元>.json`（原 `UNIT_DB`） | — | **每个单元的学习内容**。每单元含 `title`、`msg`（老师寄语）、`words`（Level1 核心词）、`l2`（Level2 熟词生义/派生）、`grammar`（语法点）、`sentences`（例句）。 |
 | `UNIVERSAL_TIPS` | 330 | **通用**高考解题诀窍：`cloze`(完形3条) / `grammarFill`(语法填空3条) / `reading`(阅读4条)。所有单元共享，渲染在每个单元笔记底部的折叠面板里。 |
 | `WRITING_DB` | 352 | **写作宝典**：`principles`(写作心法5条) + `letters`(8 大类应用文，每类 结构框架+5必背句型+范文) + `xuxie`(读后续写：4技巧 + 情绪5组/动作4组/环境3组素材句)。 |
-| `GRAMMAR_FILL_DB` | 535 | **语法填空整篇仿真**：35 单元 × 1 篇短文 × 10 空。`text` 内 `{1}`–`{10}` 为空位；`blanks[i]` = `{hint(提示词,空串=纯空格), ans(可接受答案数组,小写比对), tag(考点), noChange?(零变化陷阱标记)}`。 |
-| `READING_DB` | 962 | **阅读理解**：全部 35 单元 × 1 篇（约165词）× 4 题，答案分布均衡(A:B:C:D=35:35:35:35)。每篇 `{title, genre(体裁), text(段落用\n\n分隔), qs[4]}`；每题 `{q, opts[4], ans, skill(用的哪条诀窍), rat(解析)}`。体裁覆盖 记叙/广告/新闻/说明/议论/传记/游记/科普/历史。 |
-| `CLOZE_DB` | ~2900 | **完形填空**：35 单元 × 1 篇（约200词情感线记叙文）× 15 空 × 4 选项。`text` 内 `{1}`–`{15}` 为空位；每题 `{opts[4], ans, rat}`，rat 不引用选项字母（便于程序重排均衡答案，A:B:C:D=131:131:131:132）。 |
-| `SEVEN_DB` | ~8360 | **七选五**：35 单元 × 1 篇说明文 × 5 空 + 7 选项（2 个多余）。`{text({1}–{5}), options[7], ans[5](选项下标,无重复), rats[5](钩子讲解)}`。 |
+| 单元 JSON 的 `grammarFill` | — | **语法填空整篇仿真**：35 单元 × 1 篇短文 × 10 空。`text` 内 `{1}`–`{10}` 为空位；`blanks[i]` = `{hint(提示词,空串=纯空格), ans(可接受答案数组,小写比对), tag(考点), noChange?(零变化陷阱标记)}`。 |
+| 单元 JSON 的 `reading` | — | **阅读理解**：全部 35 单元 × 1 篇（约165词）× 4 题，答案分布均衡(A:B:C:D=35:35:35:35)。每篇 `{title, genre(体裁), text(段落用\n\n分隔), qs[4]}`；每题 `{q, opts[4], ans, skill(用的哪条诀窍), rat(解析)}`。体裁覆盖 记叙/广告/新闻/说明/议论/传记/游记/科普/历史。 |
+| 单元 JSON 的 `cloze` | — | **完形填空**：35 单元 × 1 篇（约200词情感线记叙文）× 15 空 × 4 选项。`text` 内 `{1}`–`{15}` 为空位；每题 `{opts[4], ans, rat}`，rat 不引用选项字母（便于程序重排均衡答案，A:B:C:D=131:131:131:132）。 |
+| 单元 JSON 的 `seven` | — | **七选五**：35 单元 × 1 篇说明文 × 5 空 + 7 选项（2 个多余）。`{text({1}–{5}), options[7], ans[5](选项下标,无重复), rats[5](钩子讲解)}`。 |
 | `EXAM_TIPS_DB` | — | **每个单元专属**的解题诀窍。结构：`{ 'B1-1': { examTips:[{t,r,eg}×3], readingTips:[{t,r}×2] }, ... }`。35 单元，每单元 **3 条题型诀窍 + 2 条阅读诀窍**，与该单元的语法考点和课文体裁绑定。 |
 | 单元 JSON 的 `questions`（原 `QUESTION_BANK`） | — | **题库**：35 单元 × 20 题 = 700 题选择题。每题 `{q, opts[4], ans(正确项下标), source, rat(解析)}`。答案分布均匀(A:B:C:D≈175:175:175:175)。 |
 | `SRS_INTERVALS` | 3519 | 间隔重复(Leitner 5 盒)的天数间隔 `[0,1,3,7,15]`，index = box-1。 |
@@ -103,22 +104,25 @@ Cloudflare Workers 静态资源直接服务仓库根目录（`assets.directory: 
 
 ---
 
-## 6. 主要组件（都是函数组件，定义在 `src/app.jsx` 内）
+## 6. 主要组件（除 `MockExam` 外，定义在 `src/app.jsx` 内）
 
 | 组件 | 行号(约) | 职责 |
 |---|---|---|
 | `LoginScreen` | 3384 | 密码登录（见红线 §2）。 |
 | `FlashcardCarousel` | 3431 | 互动卡片（3D 翻卡）。"不知道"的词会进 SRS 队列；结束有"去单词闯关测一测"按钮（`onGoPractice`）。 |
 | `VocabDrill` | 3523 | **单词闯关**：基于间隔重复(SRS)的练习。默认**智能模式**——按单词记忆等级(盒级)自动走"记忆阶梯"`VOCAB_LADDER`：盒1 看词选义 → 盒2 看义选词 → 盒3 例句填空 → 盒4 拼写 → 盒5 听写（题型在 buildDeck 时冻结为 `_qt`，答错本组内退回最基础题型重练）。也可手动切 选择/拼写/听写。带记忆等级 5 点可视化。传入 `globalItems` 时变身**跨单元"今日复习"**模式（词条带 `_uk`）。答对升盒、答错回 1 盒。 |
-| `GrammarFill` | 3715 | **语法填空整篇仿真**：渲染 `GRAMMAR_FILL_DB[unitKey]`，行内输入框 + 交卷判分（多答案容错、大小写不敏感）+ 错空解析（正确答案+考点标签）。`onFinish(score)` 回写 `userData.grammarFill` 并打卡。 |
-| `ReadingView` | 3841 | **阅读理解**：渲染 `READING_DB[unitKey]`，整篇+4题选择，交卷后每题显示解析+"💡用的哪条诀窍"标签。成绩存 `userData.reading`。 |
-| `ClozeView` | ~11390 | **完形填空**：渲染 `CLOZE_DB[unitKey]`，15 空 × 4 词选项，选中的词实时填入原文；交卷判分 + 错空线索解析。成绩存 `userData.cloze`。 |
-| `SevenView` | ~11480 | **七选五**：渲染 `SEVEN_DB[unitKey]`，正文空位与选项字母双向联动（选项标注被哪个空使用），交卷后标出多余项 + 按"三钩子"讲解。成绩存 `userData.seven`。 |
+| `GrammarFill` | — | **语法填空整篇仿真**：渲染单元的 `grammarFill`，行内输入框 + 交卷判分（多答案容错、大小写不敏感）+ 错空解析（正确答案+考点标签）。`onFinish(score)` 回写 `userData.grammarFill` 并打卡。 |
+| `ReadingView` | — | **阅读理解**：渲染单元的 `reading`，整篇+4题选择，交卷后每题显示解析+"💡用的哪条诀窍"标签。成绩存 `userData.reading`。 |
+| `ClozeView` | — | **完形填空**：渲染单元的 `cloze`，15 空 × 4 词选项，选中的词实时填入原文；交卷判分 + 错空线索解析。成绩存 `userData.cloze`。 |
+| `SevenView` | — | **七选五**：渲染单元的 `seven`，正文空位与选项字母双向联动（选项标注被哪个空使用），交卷后标出多余项 + 按"三钩子"讲解。成绩存 `userData.seven`。 |
+| `MockExam` | — | **限时模考**：在 `src/mock-exam.jsx` 复用当前单元四类题库，题库加载后开始计时。交卷后展示得分、正确率与逐题解析，已答错题进入当前账号错题库。 |
 | `WritingView` | — | **写作宝典**：渲染 `WRITING_DB`（应用文模板/读后续写/写作心法 三个子页），句子可点读。 |
 | `App` | 3908 | 根组件。登录、导航、所有 tab 的渲染与状态。含：打卡(`stampCheckin(c,kind)`分类计数嵌在各 setter 里)、连续天数(`streakDays`)、今日活动量(`todayAct`)、跨单元到期词(`dueReviewItems`)、到期错题(`dueMistakes`)、数据导出导入(`exportUserData`/`importUserData`)。 |
 
-### 导航 tab（`navItems`，约 line 4428）
+### 导航 tab（`navItems`）
 `today`(今日任务，**登录默认落地页**) · `notes`(核心笔记) · `vocab`(单词闯关) · `grammarfill`(语法填空) · `cloze`(完形填空) · `seven`(七选五) · `reading`(阅读理解) · `gaokao`(重点练习→真题模式 `gaokaoquiz`) · `writing`(写作宝典) · `cards`(互动卡片) · `mistakes`(错题库) · `mastery`(进度，内含**弱点诊断**与**妈妈督学报告**)。另有不在导航里的 `review`(今日复习，由今日任务/笔记/闯关页入口进入)。
+
+限时模考（`mockexam`）位于桌面侧栏或手机抽屉「练一练」。选 10 / 15 / 20 分钟，分别练 16 / 23 / 34 题；短档的语法和完形只留部分空，阅读和七选五保留整组。到时自动交卷，切换站内板块不暂停；刷新、关闭或退出登录会清空本轮。每题 1 分，正确率按整卷计算；未答题计零分但不入错题库，模考不改各单项练习成绩。
 
 ### 错题 SRS（记忆曲线）
 错题项带 `srsBox / srsDue / cleared`：做错入库 3 天后到期 → 错题练习答对进 7 天档 → 再答对 `cleared:true` 归档"已攻克"；答错任何一次重回 3 天档。错题练习的题目经 `mistakeId` 关联回写。旧数据无 `srsDue` 视为已到期。
@@ -275,6 +279,8 @@ npm run test:sw
 > 开发者寄语："找准单词记忆、短语掌握、句型掌握、阅读找答案的诀窍，反复利用好网站，就能快速提分。" 请带着"帮一个真实的高一学生提分"的目标来做每一处改动。
 
 ## 15. 更新日志
+
+- **2026-12-01 · 限时模考（优化项 13）**：新增四题型限时练习、到时自动交卷、逐题解析和错题库同步（重复错题重置回炉，不重复建卡）。将现有四类文章题库原样移入按需读取的单元 JSON，缩小初始脚本，保持离线支持和严格 CSP，不新增服务。
 
 - **2026-12-01 · 站点地图与无脚本提示（优化项 11）**：将 `sitemap.xml` 的首页 `lastmod` 更新为 2026-12-01；首页在 JavaScript 禁用时显示中文提示，引导访客启用 JavaScript 并刷新，或换用新版浏览器。
 

@@ -49,5 +49,60 @@
     {"q":"Although ___ with many challenges, she quickly adapted to the new place.","opts":["facing","faced","face","to face"],"ans":1,"source":"AI生成","rat":"be faced with（面临）为被动，省略句中用过去分词 faced。facing 后不接 with；face、to face 形式不符，均不符。"},
     {"q":"Her warm ___ for teaching made every class lively and interesting.","opts":["enthusiastic","enthusiastically","enthusiasm","enthusiast"],"ans":2,"source":"AI生成","rat":"enthusiasm（名词：热情）派生自 enthusiastic，one's enthusiasm for（对……的热情）。enthusiastic 形容词；enthusiastically 副词；enthusiast 爱好者，均不作此名词。"},
     {"q":"By ___ in the exchange program, she gained a better view of the world.","opts":["participate","participated","to participate","participating"],"ans":3,"source":"AI生成","rat":"介词 By 后接动名词 participating（通过参加）。participate 原形；participated 过去式；to participate 不定式，均不符“介词+doing”。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "Bridging Two Cultures",
+    "text": "{1} (encourage) by her parents, Xie Lei went to study in the UK last year. At first, she found it hard to adapt {2} the new environment. {3} (face) with a totally different teaching style, she once doubted herself. Her tutor advised her to participate {4} class discussions actively instead of just listening. She also joined a host family, {5} helped her understand British culture better. Gradually, she qualified {6} an excellent exchange student. \"Studying abroad is a complex but {7} (reward) journey,\" she recalled. \"You must be ambitious, and more {8} (important), stay true to yourself.\" Now she is engaged {9} building a bridge between the two cultures, motivating more students {10} (chase) their dreams.",
+    "blanks": [
+      {"hint":"encourage","ans":["encouraged"],"tag":"句首-ed作状语（被鼓励）"},
+      {"hint":"","ans":["to"],"tag":"adapt to 固定搭配"},
+      {"hint":"face","ans":["faced"],"tag":"(Being) faced with 固定表达"},
+      {"hint":"","ans":["in"],"tag":"participate in 固定搭配"},
+      {"hint":"","ans":["which"],"tag":"非限制性定语从句指代这件事"},
+      {"hint":"","ans":["as"],"tag":"qualify as（成为合格的…）"},
+      {"hint":"reward","ans":["rewarding"],"tag":"-ing 表引发感受的性质（有回报的）"},
+      {"hint":"important","ans":["importantly"],"tag":"more importantly 插入语"},
+      {"hint":"","ans":["in"],"tag":"be engaged in 固定搭配"},
+      {"hint":"chase","ans":["to chase"],"tag":"motivate sb to do"}
+    ]
+  },
+  "reading": {
+    "title": "A Table for Two Cultures",
+    "genre": "记叙文 · 跨文化交流",
+    "text": "When 17-year-old Lin Yue arrived in Chile as an exchange student, she carried a suitcase of gifts and a head full of worries. Her host family greeted her with warm hugs — the first surprise for a girl used to polite handshakes.\n\nThe early weeks were a bumpy road. At dinner, the family chatted loudly, interrupted each other and laughed until the plates shook, while Lin ate in careful silence. Her host mother worried the girl was unhappy; Lin worried she was being rude by saying too little. The misunderstanding might have grown, but one evening, Lin decided to cook. She made dumplings, and as the family folded the little parcels together — most of them bursting open in the pot — the kitchen filled with laughter that needed no translation.\n\nFood opened the door that language could not. By the end of the year, Lin was interrupting cheerfully like a local, and her host mother had learned to make a proper dumpling fold.\n\n\"I went to teach them about China,\" Lin wrote home, \"and ended up learning how many ways there are to be a family.\"",
+    "qs": [
+      {"q":"What surprised Lin Yue when she first arrived?","opts":["The heavy suitcase.","The warm hugs.","The loud music.","The cold weather."],"ans":1,"skill":"细节题：the first surprise 定位","rat":"\"greeted her with warm hugs — the first surprise\" → B。破折号后直接点明这是第一个意外。"},
+      {"q":"Why did the host mother worry about Lin at first?","opts":["Lin ate too much at dinner.","Lin refused to cook dumplings.","Lin seemed unhappy because she was so quiet.","Lin criticized the family's manners."],"ans":2,"skill":"细节题：双向误会各找各的","rat":"\"Her host mother worried the girl was unhappy\"——因为 Lin 安静地吃饭。两边的担心不同（妈妈怕她不开心/Lin 怕自己失礼），别弄混主体。"},
+      {"q":"The underlined phrase \"a bumpy road\" suggests the early weeks were ______.","opts":["full of car trips","difficult and uncomfortable","smooth and happy","busy with schoolwork"],"ans":1,"skill":"猜词题：看下文举例","rat":"下文全是尴尬场景（一家人大笑、Lin 沉默、互相担心）——\"颠簸的路\"比喻开头的不顺利。A 按字面理解，典型错误。"},
+      {"q":"What did Lin learn from her year in Chile?","opts":["Chilean food is better than Chinese food.","Language is the only bridge between cultures.","Family life can take many different forms.","Teaching is easier than learning."],"ans":2,"skill":"主旨题：末段引语","rat":"结尾她的信：\"learning how many ways there are to be a family\" → C。B 与\"Food opened the door that language could not\"相反。"}
+    ]
+  },
+  "cloze": {
+    "title": "The Roommate I Almost Hated",
+    "text": "When I arrived at the international summer school in Singapore, I prayed for a quiet roommate. I got Diego from Mexico — a boy who talked to everyone, hugged strangers, and played the guitar at {1}.\n\nOur first week was a silent {2}. He found me cold because I knocked before entering our own room and ate lunch {3} a book. I found him rude because he borrowed my kettle without {4} and turned our room into a concert hall. One night I finally exploded: \"Can you respect my {5}?\" He looked genuinely shocked: \"But we are friends! In my home, friends share {6}!\"\n\nThe next day, our teacher happened to give a lecture on cultural differences. She drew two circles: in some cultures, she explained, friendship means opening your space wide and fast; in others, trust is built {7}, layer by layer, like tea slowly getting {8}. \"Neither is wrong,\" she said. \"They are two different {9} of showing warmth.\"\n\nDiego and I exchanged an awkward {10}. That evening, he knocked — for the first time — and asked, \"Tea time? Your way: quiet, one hour, no {11}.\" I laughed and let him in. We talked, properly, until midnight.\n\nThe rest of the summer, we met each other {12}. He learned that my closed door was not a closed {13}; I learned that his loudness was simply love with the volume turned up. At the airport, this time it was I who {14} first — a real, long hug.\n\nBack home, my mother asked what I had learned in Singapore. \"Grammar,\" I said, \"and something bigger: don't measure others' hearts with your own {15}.\"",
+    "qs": [
+      {"opts":["dawn","midnight","lunch","will"],"ans":1,"rat":"在\"半夜\"弹吉他——室友矛盾的起点。"},
+      {"opts":["peace","game","film","war"],"ans":3,"rat":"第一周是一场无声的\"战争\"。"},
+      {"opts":["without","on","about","behind"],"ans":3,"rat":"躲在书\"后面\"吃午饭，他眼中的冷淡。"},
+      {"opts":["asking","paying","looking","thinking"],"ans":0,"rat":"不\"问\"就借我的水壶，我眼中的无礼。"},
+      {"opts":["privacy","study","sleep","music"],"ans":0,"rat":"爆发点：请尊重我的\"隐私\"。"},
+      {"opts":["nothing","money","rooms","everything"],"ans":3,"rat":"他真心震惊：朋友之间分享\"一切\"！"},
+      {"opts":["quickly","blindly","loudly","slowly"],"ans":3,"rat":"另一些文化里信任\"慢慢\"建立。"},
+      {"opts":["cold","strong","sweet","expensive"],"ans":1,"rat":"像茶慢慢变\"浓\"，比喻信任加深。"},
+      {"opts":["costs","signs","ways","tests"],"ans":2,"rat":"两种不同的表达温暖的\"方式\"，都不算错。"},
+      {"opts":["glance","gift","letter","seat"],"ans":0,"rat":"课上俩人交换了一个尴尬的\"眼神\"。"},
+      {"opts":["tea","guitar","talk","book"],"ans":1,"rat":"按你的方式：安静、一小时、不弹\"吉他\"。"},
+      {"opts":["rarely","again","halfway","online"],"ans":2,"rat":"meet each other halfway 各退一步/相向而行。"},
+      {"opts":["door","mind","window","heart"],"ans":3,"rat":"关上的门不等于关上的\"心\"。"},
+      {"opts":["hugged","cried","left","spoke"],"ans":0,"rat":"机场告别，这次是我先\"拥抱\"——成长的闭环。"},
+      {"opts":["ruler","eyes","hand","words"],"ans":0,"rat":"别用自己的\"尺子\"丈量别人的心，点题。"}
+    ]
+  },
+  "seven": {
+    "title": "Before You Go Abroad",
+    "text": "A plane ticket moves your body across a border; preparation moves your mind. {1}\n\nLearn the unwritten rules first. {2} Knowing them in advance turns landmines into small talk.\n\nPack your own culture too. {3} You will be a curious object as often as a curious observer.\n\nRehearse being misunderstood. Your politest sentence may come out wrong. {4}\n\nFinally, promise yourself one \"yes\" a day. {5} Growth abroad hides inside the invitations you almost declined.",
+    "options": ["Accept the meal you cannot name, the game you cannot play, the seat beside a stranger.","When it happens, reach for curiosity before offence: ask, do not assume.","Every country has rules nobody prints: how loud to speak, when to arrive, what jokes travel.","Photos of your hometown and a handful of small gifts open more doors than perfect grammar.","Without it, you may spend a term abroad without ever truly arriving.","Living abroad means abandoning your own culture completely.","Booking hotels early is the only preparation that matters."],
+    "ans": [4,2,3,1,0],
+    "rats": ["对照钩：机票移动身体 vs 准备移动头脑，该句补充后果——没有准备，人在国外心未抵达。","话题词钩：本段讲\"不成文的规则\"，音量/守时/玩笑清单是展开；下文\"提前知道\"呼应。","话题词钩：本段讲带上自己的文化，家乡照片和小礼物是具体行李；呼应\"被好奇观察\"。","逻辑钩：本段讲预演被误解，该句给应对——先好奇后恼怒，问而不猜。","话题词钩：本段讲每天一个 yes，接受叫不出名的菜、不会玩的游戏是展开；下文 invitations 呼应。"]
+  }
 }

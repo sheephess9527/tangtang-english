@@ -49,5 +49,60 @@
     {"q":"The doctor will ___ your eyes to find out what the problem is.","opts":["skip","examine","consult","repeat"],"ans":1,"source":"AI生成","rat":"examine 取“检查/查看”的生义，examine your eyes（检查眼睛）。skip 跳过；consult 咨询；repeat 重复，均不符。"},
     {"q":"For this serious illness, you'd better see a ___ rather than a common doctor.","opts":["surgery","tobacco","specialist","discipline"],"ans":2,"source":"AI生成","rat":"specialist 取“专家/专科医生”的生义，see a specialist（看专科医生）。surgery 手术；tobacco 烟草；discipline 纪律，均不符。"},
     {"q":"It is high time that we ___ a more active and healthy lifestyle.","opts":["choose","will choose","choosing","chose"],"ans":3,"source":"AI生成","rat":"It is high time that 从句谓语用一般过去时 chose（虚拟语气）。choose 原形；will choose 将来时；choosing 动名词，均不符该结构。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "Saying Goodbye to Bad Habits",
+    "text": "It is high time that we {1} (talk) about healthy lifestyles. My uncle used to be addicted {2} smoking and alcohol. The doctor warned that if he didn't quit, his health would suffer {3} (serious). What made things worse was his negative attitude — he doubted {4} he could ever succeed. Then a dynamic change happened: his daughter was born. He decided to make a {5} (decide) at once. The first weeks were the toughest, and he had to repeat one sentence to himself: \"Self-discipline {6} (reward) me in the end.\" Whenever he wanted a cigarette, he chewed gum {7} (instead). Half a year later, he had lost weight, and his mental state improved {8} (obvious). The whole family felt proud of {9} he had achieved. His story proves that quitting a bad habit is hard, but sticking to it makes you {10} (strong) than before.",
+    "blanks": [
+      {"hint":"talk","ans":["talked","should talk"],"tag":"It is high time that + 过去式"},
+      {"hint":"","ans":["to"],"tag":"be addicted to（to是介词）"},
+      {"hint":"serious","ans":["seriously"],"tag":"修饰动词用副词"},
+      {"hint":"","ans":["whether","if"],"tag":"宾语从句：是否"},
+      {"hint":"decide","ans":["decision"],"tag":"make a decision 固定搭配"},
+      {"hint":"reward","ans":["will reward"],"tag":"将来时（最终会回报我）"},
+      {"hint":"instead","ans":["instead"],"tag":"副词位置（作状语）","noChange":true},
+      {"hint":"obvious","ans":["obviously"],"tag":"修饰动词用副词"},
+      {"hint":"","ans":["what"],"tag":"介词后缺宾语用 what 从句"},
+      {"hint":"strong","ans":["stronger"],"tag":"than 前用比较级"}
+    ]
+  },
+  "reading": {
+    "title": "The 20-Minute Medicine",
+    "genre": "说明文 · 健康生活",
+    "text": "What if a single free medicine could lift your mood, sharpen your memory and protect your heart — with no side effects? Doctors say it exists. It is called a walk.\n\nResearchers at Stanford University found that walking, especially outdoors, boosts creative thinking by an average of 60 percent compared with sitting. Another large study followed adults for eleven years and reported that just 20 minutes of brisk walking a day cut the risk of early death by as much as 30 percent.\n\nWhy does something so simple work so well? Walking increases blood flow to the brain, releases chemicals that calm anxiety, and — unlike harder sports — almost never injures anyone. It also breaks the sitting habit, which scientists now compare to smoking in its long-term harm.\n\nExperts offer three tips for turning steps into medicine. Walk briskly enough to breathe faster but still talk. Choose green places when possible, since trees appear to double the calming effect. Above all, make it daily: a walk you actually take beats a workout you keep planning.",
+    "qs": [
+      {"q":"What did the Stanford researchers find about walking?","opts":["It cures heart disease.","It works only indoors.","It replaces all medicine.","It boosts creative thinking."],"ans":3,"skill":"细节题：研究对应结论","rat":"\"walking... boosts creative thinking by an average of 60 percent\" → D。两个研究结论不同（创造力/早逝风险），问哪个研究就对应哪个结论。"},
+      {"q":"What does the text compare long-term sitting to?","opts":["Walking slowly.","Smoking.","Hard sports.","Sleeping too much."],"ans":1,"skill":"细节题：compare to 定位","rat":"\"the sitting habit, which scientists now compare to smoking in its long-term harm\" → B。比较关系（A 被比作 B）是细节题常客。"},
+      {"q":"Which walk best follows the experts' advice?","opts":["A daily brisk walk in the park.","A monthly five-hour hike in the gym.","A slow midnight walk while eating.","A fast run that leaves you unable to talk."],"ans":0,"skill":"建议应用题：逐条匹配","rat":"三条建议：快走但能说话、选绿色环境、每天坚持。A 全部满足。B 违反 daily；D 违反\"仍能说话\"的强度标准。"},
+      {"q":"What is the main purpose of the text?","opts":["To sell walking shoes.","To introduce the benefits of walking and how to walk well.","To criticize people who sit.","To report a new hospital treatment."],"ans":1,"skill":"写作目的题：看文体结构","rat":"文章先讲益处（两项研究）再给做法（三条建议），是典型的\"介绍+建议\"说明文 → to inform/introduce。A、D 无中生有；C 语气不符。"}
+    ]
+  },
+  "cloze": {
+    "title": "The 11 P.M. Contract",
+    "text": "By last October, my nights had a fixed pattern: homework till ten, then \"just one episode\" till one in the morning. I wore my dark circles like a badge of {1} — didn't everyone say staying up late meant working hard?\n\nThe bill arrived in November. I dozed off during a maths test, caught three colds in one {2}, and snapped at my best friend over nothing. The school doctor measured my blood pressure, looked at me, and asked one {3} question: \"When did you last wake up feeling actually {4}?\" I couldn't remember.\n\nShe didn't lecture me. Instead, she handed me a sheet titled \"Sleep {5}\" and asked me to record, for one week, when I slept, what I did before bed, and how I felt the next day. The data didn't lie: every crossed midnight was followed by a {6} day.\n\nThen came our deal — she called it a {7}, signed by both of us. Phone out of the bedroom at 10:30; lights off by 11:00; no {8} within two hours of sleep; if I broke a rule, I had to jog three laps at dawn. \"Don't rely on willpower,\" she said. \"Rely on {9}. Make the good choice the easy one.\"\n\nThe first week, I lay in the dark feeling the world was having fun {10} me. But by week three, mornings stopped hurting. My headaches faded; the maths formulas seemed to enter my brain and actually {11}. Even my temper improved — my friend said I was \"back\".\n\nLast month, our biology class learned why: sleep is when the brain {12} the day's memories and clears its waste. Staying up late to study, our teacher joked, is like pouring water into a bottle without a {13}.\n\nI still love the quiet of night. But now I love mornings {14}. Health, I've learned, is not the opposite of hard work — it is what makes hard work {15}.",
+    "qs": [
+      {"opts":["honour","shame","luck","youth"],"ans":0,"rat":"把黑眼圈当\"荣誉\"徽章——熬夜=努力的错觉。"},
+      {"opts":["month","night","class","year"],"ans":0,"rat":"一个\"月\"感冒三次，代价清单之一。"},
+      {"opts":["funny","simple","hard","rude"],"ans":1,"rat":"校医只问了一个\"简单\"的问题，却直击要害。"},
+      {"opts":["hungry","rested","late","busy"],"ans":1,"rat":"上一次醒来感觉真正\"精力充沛\"是什么时候？"},
+      {"opts":["Rules","Test","Diary","Party"],"ans":2,"rat":"记录一周睡眠的表格：睡眠\"日记\"。"},
+      {"opts":["lucky","free","grey","new"],"ans":2,"rat":"数据不说谎：每个过午夜都跟着一个\"灰暗\"的白天。"},
+      {"opts":["secret","contract","joke","lesson"],"ans":1,"rat":"双方签字的约定——\"契约\"，呼应标题。"},
+      {"opts":["water","talking","walking","screens"],"ans":3,"rat":"睡前两小时不碰\"屏幕\"，睡眠卫生要点。"},
+      {"opts":["luck","parents","coffee","system"],"ans":3,"rat":"别靠意志力，靠\"机制\"：让好选择变容易。"},
+      {"opts":["for","without","like","beside"],"ans":1,"rat":"躺在黑暗里觉得全世界\"撇下我\"在狂欢。"},
+      {"opts":["leave","hide","fly","stay"],"ans":3,"rat":"公式进了脑子并且真的\"留住了\"。"},
+      {"opts":["files","deletes","burns","sells"],"ans":0,"rat":"睡眠时大脑\"归档\"记忆、清理废物。"},
+      {"opts":["label","bottom","cap","handle"],"ans":1,"rat":"熬夜学习=往没有\"底\"的瓶子里倒水。"},
+      {"opts":["too","less","once","only"],"ans":0,"rat":"依然爱夜的安静，但现在\"也\"爱早晨。"},
+      {"opts":["famous","painful","endless","possible"],"ans":3,"rat":"健康是让努力成为\"可能\"的东西，点题。"}
+    ]
+  },
+  "seven": {
+    "title": "Winning Back Your Sleep",
+    "text": "Teenagers need about nine hours of sleep; most get six and call it normal. {1}\n\nGive your day a landing runway. {2} Bodies are not laptops; they cannot shut down in one click.\n\nMake the bedroom a single-purpose room. {3} When beds host homework and videos, brains forget what beds are for.\n\nPut the phone to bed first — outside your door. {4} Willpower at midnight is the weakest willpower of the day.\n\nProtect mornings to protect nights. {5} Sunlight before eight tells the body clock when \"day one\" begins, and the clock sets bedtime accordingly.",
+    "options": ["The costs hide in plain sight: weaker memory, wilder moods and slower reactions.","Spend the last thirty minutes with paper, water and dim light.","Sleep in it, and do everything else somewhere else.","An alarm across the room defeats the snooze button every time.","A screen within reach wins every argument against a tired brain.","Weekend lie-ins repair all weekday sleep debt completely.","Falling asleep in class proves a student works hard."],
+    "ans": [0,1,2,4,3],
+    "rats": ["逻辑钩：\"六小时当正常\"之后，该句揭示隐形代价——记忆、情绪、反应，总起问题。","比喻钩：本段讲\"着陆跑道\"，最后三十分钟纸质+饮水+暗光是跑道内容；下文\"身体不是笔记本\"呼应。","话题词钩：本段讲卧室单一用途，\"只睡觉，其他都去别处\"是规则本身。","话题词钩：本段讲手机先睡门外，\"够得着的屏幕赢下与疲惫大脑的每次争论\"解释原因。","话题词钩：本段讲保护早晨，\"闹钟放房间对面击败贪睡键\"是配套做法；下文晨光校准生物钟承接。"]
+  }
 }

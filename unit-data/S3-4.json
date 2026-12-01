@@ -49,5 +49,60 @@
     {"q":"The explorers went through great ___ before they were finally rescued.","opts":["resolution","hardship","expedition","candidate"],"ans":1,"source":"AI生成","rat":"hardship（艰难/困苦）符合“探险者历经艰苦终获救”。resolution 决心；expedition 探险；candidate 候选人，均不符。"},
     {"q":"Lost in the desert, the travellers felt cold, hungry and ___.","opts":["qualified","assigned","miserable","boarded"],"ans":2,"source":"AI生成","rat":"miserable（痛苦的/凄惨的）符合“迷失沙漠，又冷又饿又凄惨”。qualified 合格的；assigned 被分配的；boarded 登上的，均不符。"},
     {"q":"The captain was seen ___ the last passenger off the sinking ship.","opts":["help","helping","helped","to help"],"ans":3,"source":"AI生成","rat":"see sb do 变被动时省略的 to 要还原，故 was seen to help。help、helped 不符被动；helping 虽可表进行，但强调完整动作时 to help 更准确，均不如 to help。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "Shackleton's Great Rescue",
+    "text": "In 1914, explorer Ernest Shackleton led an expedition to the Antarctic. But his ship was crushed by ice, {1} (leave) 27 men on the frozen sea. Shackleton made every man {2} (believe) one thing: nobody would be abandoned. The crew watched their leader {3} (give) his own food to the weak, which built up their courage. He managed {4} (sail) 1,300 kilometres in a small lifeboat to seek help — by no means {5} an easy task in the stormy ocean. When he finally reached the whaling station, he didn't rest; he turned {6} to be more determined than ever, organizing rescue attempt after attempt. It took four tries, but every single man survived, {7} turned the failed expedition into a legend of endurance. As one crew member wrote, they persevered because their leader let them {8} (see) hope every day. His resolution and {9} (qualify) as a leader still teach us today: when facing adversity, what matters most is the courage never {10} (surrender).",
+    "blanks": [
+      {"hint":"leave","ans":["leaving"],"tag":"现在分词作结果状语"},
+      {"hint":"believe","ans":["believe"],"tag":"make sb do（省to，零变化陷阱）","noChange":true},
+      {"hint":"give","ans":["give","giving"],"tag":"watch sb do/doing","noChange":true},
+      {"hint":"sail","ans":["to sail"],"tag":"manage to do（设法成功做到）"},
+      {"hint":"","ans":["was it","was that"],"tag":"by no means 句首 → 倒装"},
+      {"hint":"","ans":["out"],"tag":"turn out 固定搭配（结果是）"},
+      {"hint":"","ans":["which"],"tag":"非限制性定语从句指代整件事"},
+      {"hint":"see","ans":["see"],"tag":"let sb do（省to，零变化陷阱）","noChange":true},
+      {"hint":"qualify","ans":["qualification","qualifications"],"tag":"并列名词（and 连接）"},
+      {"hint":"surrender","ans":["to surrender"],"tag":"courage to do（不定式作定语）"}
+    ]
+  },
+  "reading": {
+    "title": "The Boy Who Caught the Wind",
+    "genre": "记叙文 · 逆境与勇气",
+    "text": "In 2001, a terrible drought struck Malawi. Fourteen-year-old William Kamkwamba watched his family's maize field die, and with it, the money for his school fees. He was forced to drop out.\n\nBut William refused to drop out of learning. In a small library nearby, he found a physics book with a picture that seized his imagination: a windmill. Wind, the book said, could be turned into electricity. His village had no electricity — but it had plenty of wind.\n\nUsing a broken bicycle, plastic pipes, and parts collected from a junkyard, William began to build. Neighbours laughed and called him crazy; his mother worried he had lost his mind. Weeks later, a strange tower of rubbish stood beside his house. William climbed up, connected a small bulb — and light flickered on. The laughter died into amazed silence.\n\nThe windmill soon charged mobile phones and pumped water for the whole village. News spread, scholarships followed, and the boy who could not pay school fees eventually studied at an American university. \"I tried, and I made it,\" he told a cheering audience years later. \"Whatever happens, don't give up.\"",
+    "qs": [
+      {"q":"Why did William leave school?","opts":["His family could not pay the fees after the drought.","He disliked physics.","The school was destroyed.","He wanted to build windmills."],"ans":0,"skill":"细节题：因果链开头","rat":"旱灾→玉米死→没钱交学费→辍学。\"the money for his school fees. He was forced to drop out\" → A。D 时间顺序颠倒。"},
+      {"q":"How did the neighbours first react to William's project?","opts":["They offered him tools.","They reported him to the police.","They asked him to teach them.","They laughed and thought him crazy."],"ans":3,"skill":"心理变化题：转折前的状态","rat":"\"Neighbours laughed and called him crazy\" → D。后文灯亮后\"laughter died into amazed silence\"——先嘲笑后惊叹，转折点是灯亮那一刻。"},
+      {"q":"What happened right after William connected the bulb?","opts":["The tower fell down.","The village lost power.","The light came on.","His mother stopped him."],"ans":2,"skill":"细节题：破折号后是结果","rat":"\"connected a small bulb — and light flickered on\" → C。记叙文高潮常用破折号引出关键结果。"},
+      {"q":"What does William's story mainly show?","opts":["Perseverance and learning can turn adversity around.","Libraries should be bigger.","Droughts can be prevented by windmills.","Junkyards are full of treasure."],"ans":0,"skill":"主旨题：末段引语升华","rat":"辍学仍坚持自学、被嘲笑仍坚持建造，结尾点题 \"don't give up\" → A。B、D 是细节；C 因果错误（风车不能防旱灾）。"}
+    ]
+  },
+  "cloze": {
+    "title": "The Storm on Mount Hua",
+    "text": "The weather app promised sunshine, and the first three hours of our hike were exactly that. Then, near the halfway pavilion, the sky {1} its mind. Clouds rolled in like spilled ink, and within minutes rain was falling {2}.\n\nOur group of six {3} under a rock overhang. That was when we heard it — a thin cry from the slope below. \"Someone's {4}!\" Uncle Lei, our most experienced member, was already unpacking the rope.\n\nA young hiker had slipped off the wet trail and slid into a ditch, his ankle twisted at an ugly angle, his phone {5} somewhere in the mud. He had been shouting for an hour, he sobbed, and we were the first to {6}.\n\n\"Nobody plays hero alone,\" Uncle Lei ordered. \"We work as one {7} or not at all.\" He fixed the rope around a pine; Teacher Gao and I pulled; the strongest two went down. Rain kept {8} our shouts, so we invented signals — one tug for stop, two for {9}. My arms screamed, the rope tore my palms, but each tug from below felt like a {10} beating in my hands.\n\nForty minutes later, the hiker lay safely under the overhang, wrapped in our spare {11} and drinking hot tea from Uncle Lei's flask. When the rescue team arrived at dusk, the rain had softened into {12}.\n\nOn the way down, I asked Uncle Lei if he had ever been afraid. \"Every single time,\" he said. \"Fear is a good {13} — it keeps you careful. Courage isn't the absence of fear; it's fear that has learned to tie a {14}.\"\n\nI framed no photo from that trip; none was taken. But something hangs in my memory instead: six headlamps in the grey rain, moving as one — the brightest {15} I have ever seen on a mountain.",
+    "qs": [
+      {"opts":["made up","lost","changed","spoke"],"ans":2,"rat":"天空\"改变\"了主意，天气骤变拟人化。"},
+      {"opts":["gently","behind","in sheets","at last"],"ans":2,"rat":"几分钟内大雨\"倾盆\"（in sheets）。"},
+      {"opts":["met","slept","sang","sheltered"],"ans":3,"rat":"一行六人在岩石下\"避雨\"。"},
+      {"opts":["in trouble","joking","singing","ahead"],"ans":0,"rat":"坡下传来微弱呼救——有人\"遇险\"了。"},
+      {"opts":["lost","ringing","charged","new"],"ans":0,"rat":"脚踝扭伤，手机\"丢\"进泥里，孤立无援。"},
+      {"opts":["fall","answer","leave","climb"],"ans":1,"rat":"他喊了一小时，我们是第一批\"回应\"的人。"},
+      {"opts":["team","man","rope","line"],"ans":0,"rat":"\"没人独自逞英雄\"——要么作为一个\"团队\"行动。"},
+      {"opts":["carrying","repeating","swallowing","guiding"],"ans":2,"rat":"雨声不断\"吞没\"喊声，才发明拉绳信号。"},
+      {"opts":["stop","help","rest","pull"],"ans":3,"rat":"信号对仗：一下停，两下\"拉\"。"},
+      {"opts":["heart","drum","clock","bell"],"ans":0,"rat":"绳上的每次拉动像一颗\"心脏\"在掌心跳动。"},
+      {"opts":["rope","clothes","map","tent"],"ans":1,"rat":"裹上备用\"衣物\"、喝上热茶。"},
+      {"opts":["a storm","thunder","ice","a mist"],"ans":3,"rat":"救援队黄昏赶到时，大雨已化作\"薄雾\"。"},
+      {"opts":["enemy","friend","story","teacher"],"ans":3,"rat":"恐惧是一位好\"老师\"——它让你谨慎。"},
+      {"opts":["knot","shoe","record","score"],"ans":0,"rat":"勇气是学会了打\"绳结\"的恐惧，点题金句。"},
+      {"opts":["star","light","fire","hope"],"ans":1,"rat":"灰雨中六盏头灯如一体移动——山上最亮的\"光\"。"}
+    ]
+  },
+  "seven": {
+    "title": "Training Your Bounce-Back Muscle",
+    "text": "Some people crumble after a failed exam; others return stronger within a week. The difference has a name — resilience — {1}\n\nChange the question you ask first. {2} The first question freezes you in the past; the second points forward.\n\nShrink the disaster to its real size. {3} Write the fact down in one plain sentence, and the monster usually shrinks with it.\n\nBorrow strength on purpose. {4} Resilient people are not lonely rocks; they are well-connected bridges.\n\nAnd keep a \"survived it\" list. {5} Reading it during the next storm reminds you that storms, in your personal history, have a one hundred percent pass rate.",
+    "options": ["Instead of \"Why me?\", train yourself to ask \"What now?\"","and, like a muscle, it grows with the right training.","Talk to someone who has failed the same way and come through.","Every difficulty you have ever finished belongs on that page.","A bad grade feels like the end of the world mainly when it stays a feeling.","Truly strong people never feel discouraged at all.","Avoiding all challenges is the safest way to stay confident."],
+    "ans": [1,0,4,2,3],
+    "rats": ["语法钩：破折号后需要补全句子——\"它像肌肉，训练就会生长\"，同时定下全文\"训练\"主线。","话题词钩：本段讲换问题，\"从 Why me 到 What now\"正是那两个问题；下文\"第一个冻结第二个向前\"指代。","话题词钩：本段讲把灾难缩到实际大小，\"坏成绩停留为情绪时才像末日\"解释机制；下文写成一句话呼应。","话题词钩：本段讲有意借力，\"找同样跌倒又走出来的人聊\"是做法；下文\"桥而非孤石\"呼应。","代词钩：上句说记\"挺过来了\"清单，该句定义清单内容——每一个你完成过的困难；下文 that page 指代。"]
+  }
 }

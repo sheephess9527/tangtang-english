@@ -49,5 +49,60 @@
     {"q":"Cutting down too many trees will ___ the homes of wild animals.","opts":["dangerous","endanger","danger","dangerously"],"ans":1,"source":"AI生成","rat":"endanger（动词：使遭危险）派生自 danger/dangerous，符合“危及野生动物的家园”。dangerous 形容词；danger 名词；dangerously 副词，均不能作谓语动词。"},
     {"q":"The ___ killed several elephants illegally for their ivory.","opts":["hunt","hunted","hunters","hunting"],"ans":2,"source":"AI生成","rat":"hunter（猎人，人）派生自 hunt，作主语指人。hunt 动词；hunted 过去分词；hunting 动名词，均不作主语指人。"},
     {"q":"Quiet, please! The lions ___ by the workers in the cage right now.","opts":["are feeding","feed","have fed","are being fed"],"ans":3,"source":"AI生成","rat":"right now 表此刻，lions 是被喂，用现在进行时被动 are being fed。are feeding 主动；feed 一般现在；have fed 完成时，均不符。"}
-  ]
+  ],
+  "grammarFill": {
+    "title": "Saving the Tibetan Antelope",
+    "text": "The Tibetan antelope is a species living on the plateau. Years ago, its number dropped {1} (sharp) because of illegal hunting, and its habitat {2} (destroy) at that time. It is high time that we {3} (take) action. Luckily, a nature reserve {4} (set) up right now to give them a safer home. Thanks to these {5} (effect) measures, the number is recovering. However, some other species are still in danger of becoming {6} (extinction). Scientists warn that it is {7} (legal) to hunt wild animals, and whoever breaks the law will be punished. The alarm {8} (ring) — we must reduce the threat {9} human activities cause. Only by living in harmony with wildlife {10} we build a beautiful planet.",
+    "blanks": [
+      {"hint":"sharp","ans":["sharply"],"tag":"修饰动词用副词"},
+      {"hint":"destroy","ans":["was being destroyed","was destroyed"],"tag":"过去(进行)被动"},
+      {"hint":"take","ans":["took","should take"],"tag":"It is high time that + 过去式"},
+      {"hint":"set","ans":["is being set"],"tag":"现在进行时被动（right now）"},
+      {"hint":"effect","ans":["effective"],"tag":"名词前用形容词"},
+      {"hint":"extinction","ans":["extinct"],"tag":"become + 形容词"},
+      {"hint":"legal","ans":["illegal"],"tag":"否定前缀 il-（语义：违法）"},
+      {"hint":"ring","ans":["is ringing","has rung"],"tag":"警钟正在敲响"},
+      {"hint":"","ans":["that","which"],"tag":"定语从句作宾语（threat 被 cause）"},
+      {"hint":"","ans":["can"],"tag":"Only+状语句首 → 部分倒装"}
+    ]
+  },
+  "reading": {
+    "title": "Good News for the Giant Panda",
+    "genre": "新闻 · 野生动物保护",
+    "text": "For many years, the giant panda sat sadly on the world's endangered species list. Now there is good news: its status has been improved from \"endangered\" to \"vulnerable\", which means the risk of dying out is lower than before.\n\nThe change did not happen by luck. Since the 1980s, China has set up 67 panda reserves and connected forests so that pandas can travel safely to find food and partners. Farmers around the reserves were paid to protect bamboo instead of cutting it. Thanks to these measures, the number of wild pandas rose from about 1,100 in the 1980s to more than 1,800 today.\n\nStill, scientists warn against relaxing. Climate change may destroy large areas of bamboo in the coming decades. \"The panda's future depends on its habitat,\" says researcher Li Sheng. \"Protecting it is a race that never really ends.\"",
+    "qs": [
+      {"q":"What does the word \"vulnerable\" in Paragraph 1 suggest?","opts":["Pandas are completely safe now.","Pandas are still at risk, but less than before.","Pandas have disappeared from the wild.","Pandas are more endangered than ever."],"ans":1,"skill":"猜词题：看破折号/which后的解释","rat":"which 从句直接解释：\"the risk of dying out is lower than before\"——仍有风险但降低了。A 走极端（completely safe 原文没说）；C、D 与原文相反。"},
+      {"q":"How did China help wild pandas find food and partners?","opts":["By feeding them in zoos.","By linking forests together.","By paying farmers to plant trees.","By moving pandas to new countries."],"ans":1,"skill":"细节题：措施逐条核对","rat":"原文 \"connected forests so that pandas can travel safely to find food and partners\"，B 是同义改写（link = connect）。C 偷换细节：付钱给农民是为了保护竹子，不是种树。"},
+      {"q":"What does the underlined word \"it\" in the last paragraph refer to?","opts":["The panda.","The bamboo.","Climate change.","The panda's habitat."],"ans":3,"skill":"指代题：代入检验找指代对象","rat":"\"The panda's future depends on its habitat. Protecting it...\"——往前找单复数一致、意思上讲得通的名词 habitat，代入验证：\"保护栖息地是一场没有终点的赛跑\"，通顺，所以 it 指 habitat。指代题要靠代入检验，不能只挑最近的名词——有时更近的名词是干扰项。"},
+      {"q":"What is the scientists' attitude towards the panda's future?","opts":["Fully relaxed.","Totally hopeless.","Completely uninterested.","Carefully hopeful."],"ans":3,"skill":"态度题：转折后是真态度","rat":"好消息之后有转折 \"Still, scientists warn against relaxing\"——有成绩但不能放松，即\"谨慎乐观\"。A 与 warn 矛盾；B 与前文好消息矛盾。"}
+    ]
+  },
+  "cloze": {
+    "title": "The Bird on My Balcony",
+    "text": "One rainy morning, I found a small bird lying on my balcony, one wing bent at a strange {1}. It must have hit the glass wall of our building. My first thought was to {2} it inside, but Mum stopped me. \"Wild animals aren't toys,\" she said. \"Let's do it {3}.\"\n\nWe called the city wildlife centre, and a volunteer taught us how to make a {4} box with soft cloth and air holes. \"Don't feed it milk or bread,\" she warned. \"Human food can {5} wild birds. And keep the box {6} — stress hurts them more than hunger.\"\n\nFor two days, the bird stayed in our quiet study. Through a small gap I sometimes {7} it standing calmly in the dark. On the third day, the volunteer came to {8} its wing. \"Good news,\" she smiled. \"It's a young grass finch, and the wing is only bruised. You did everything {9}.\"\n\nA week later came the moment of {10}. We carried the box to the park and opened it. The little bird hopped out, tested its wings, then shot into the sky like an {11}. I felt a strange mixture of loss and {12}.\n\n\"Will it remember us?\" I asked. \"Probably not,\" Mum laughed, \"but that was never the {13}.\" She was right. We didn't help it to be {14}; we helped because a life, however small, deserves a second {15}. On my desk now sits a bird-shaped paper clip — a quiet reminder of that rainy morning.",
+    "qs": [
+      {"opts":["speed","colour","angle","time"],"ans":2,"rat":"翅膀弯成奇怪的\"角度\"，暗示受伤。"},
+      {"opts":["throw","push","drive","bring"],"ans":3,"rat":"第一反应是把它\"带\"进屋，被妈妈拦下。"},
+      {"opts":["quickly","secretly","happily","properly"],"ans":3,"rat":"野生动物不是玩具，要\"正确地\"做——引出打电话求助。"},
+      {"opts":["music","recovery","lunch","toy"],"ans":1,"rat":"软布+气孔：做一个\"康复\"箱。"},
+      {"opts":["feed","attract","save","harm"],"ans":3,"rat":"警告：人类食物会\"伤害\"野鸟。"},
+      {"opts":["open","quiet","bright","warm"],"ans":1,"rat":"与下文 stress 呼应：保持箱子\"安静\"。"},
+      {"opts":["heard","caught","drew","saw"],"ans":3,"rat":"从缝隙里\"看见\"它安静地站着。"},
+      {"opts":["check","cut","clean","paint"],"ans":0,"rat":"志愿者第三天来\"检查\"翅膀。"},
+      {"opts":["fast","right","alone","again"],"ans":1,"rat":"好消息+夸奖：你们做得都\"对\"。"},
+      {"opts":["goodbye","danger","silence","truth"],"ans":0,"rat":"一周后到了\"告别\"的时刻——去公园放飞。"},
+      {"opts":["egg","apple","arrow","hour"],"ans":2,"rat":"试翅后\"像箭一样\"射向天空。"},
+      {"opts":["anger","fear","joy","regret"],"ans":2,"rat":"失落与\"喜悦\"交织的复杂心情。"},
+      {"opts":["problem","plan","point","end"],"ans":2,"rat":"它记不记得我们从来不是\"重点\"。"},
+      {"opts":["thanked","praised","remembered","seen"],"ans":2,"rat":"帮它不是为了被\"记住\"。"},
+      {"opts":["home","meal","chance","name"],"ans":2,"rat":"再小的生命也值得第二次\"机会\"，点题。"}
+    ]
+  },
+  "seven": {
+    "title": "Helping City Wildlife",
+    "text": "You don't need a jungle to meet wild animals; balconies and parks are full of small neighbours. {1}\n\nStart with water, not food. {2} A shallow dish, refreshed daily, helps birds through hot days better than any bread.\n\nSpeaking of bread — please put it away. {3} If you want to feed birds, buy proper seed mixes instead.\n\nMake your windows visible. {4} A few stickers on the glass can save dozens of small lives a year.\n\nFinally, learn to leave \"orphans\" alone. {5} Watch from a distance first; its parents are usually nearby, waiting for you to leave.",
+    "options": ["Human food fills their stomachs but starves their bodies.","Feeding them wrongly, however, often harms the very animals we love.","Birds cannot see clean glass and fly into it at full speed.","A young bird on the ground is usually learning to fly, not abandoned.","Clean water is the gift city animals need most and receive least.","All wild animals in cities carry dangerous diseases.","Cats should be encouraged to hunt more birds."],
+    "ans": [1,4,0,2,3],
+    "rats": ["转折钩：开头说处处有野生邻居，however 转折——好心喂错反而害了它们，引出全文主题。","话题词钩：本段主题 water not food，该句解释水最缺；下文 shallow dish 具体化。","话题词钩：本段劝收起面包，该句给理由——填肚子却饿身体（营养空洞）。","逻辑钩：本段讲\"让窗户可见\"，该句解释为什么——鸟看不见玻璃会撞；下文贴纸是对策。","逻辑钩：本段讲别捡\"孤儿\"，该句纠正误解——落地幼鸟在学飞；下文\"父母在附近\"呼应。"]
+  }
 }
